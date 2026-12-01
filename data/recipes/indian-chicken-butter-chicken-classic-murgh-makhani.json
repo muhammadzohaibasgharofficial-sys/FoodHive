@@ -51,13 +51,13 @@
   "servings": 4,
   "difficulty": "Medium",
   "cuisine": "Indian",
-  "image1": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBCdXR0ZXIlMjBDaGlja2VuJTIwQ2xhc3NpYyUyMEluZGlhbiUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzkyNDU0NzMwfDA&ixlib=rb-4.1.0&q=85",
-  "image2": "https://images.unsplash.com/photo-1631452180539-96aca7d48617?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxhdXRoZW50aWMlMjBCdXR0ZXIlMjBDaGlja2VuJTIwQ2xhc3NpYyUyMEluZGlhbiUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzkyNDU0NzMwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-  "description": "Butter Chicken, or Murgh Makhani, is a classic Indian dish featuring tender chicken simmered in a rich, creamy tomato-based sauce. This beloved recipe balances subtle sweetness with aromatic spices, creating a truly irresistible culinary experience. Perfect for a comforting family meal or a special occasion, it pairs wonderfully with naan or basmati rice.",
+  "image1": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBCdXR0ZXIlMjBDaGlja2VuJTIwQ2xhc3NpYyUyMEluZGlhbiUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk2MTQ4MDU3fDA&ixlib=rb-4.1.0&q=85",
+  "image2": "https://images.unsplash.com/photo-1631452180539-96aca7d48617?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxhdXRoZW50aWMlMjBCdXR0ZXIlMjBDaGlja2VuJTIwQ2xhc3NpYyUyMEluZGlhbiUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk2MTQ4MDU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "description": "Butter Chicken, or Murgh Makhani, is a classic Indian dish known for its rich, creamy tomato-based sauce. Tender chicken pieces are simmered in a velvety gravy infused with aromatic spices, butter, and cream, offering a deliciously mild yet flavorful experience. It's a beloved comfort food, perfect with naan or rice, and a staple in Indian cuisine.",
   "ingredients": [
     {
-      "item": "Boneless, skinless chicken thighs or breasts",
-      "amount": "700g",
+      "item": "Chicken thighs, boneless, skinless",
+      "amount": "500g",
       "notes": "cut into 1-inch pieces"
     },
     {
@@ -67,8 +67,13 @@
     },
     {
       "item": "Ginger-garlic paste",
-      "amount": "2 tbsp",
-      "notes": "freshly made if possible"
+      "amount": "1 tbsp",
+      "notes": "divided"
+    },
+    {
+      "item": "Kashmiri red chili powder",
+      "amount": "1 tsp",
+      "notes": "for color and mild heat"
     },
     {
       "item": "Turmeric powder",
@@ -76,14 +81,44 @@
       "notes": ""
     },
     {
-      "item": "Red chili powder",
-      "amount": "1 tsp",
-      "notes": "or Kashmiri chili powder for color"
+      "item": "Garam masala",
+      "amount": "1/2 tsp",
+      "notes": "divided"
     },
     {
-      "item": "Garam masala",
-      "amount": "1 tsp",
+      "item": "Salt",
+      "amount": "to taste",
       "notes": ""
+    },
+    {
+      "item": "Lemon juice",
+      "amount": "1 tbsp",
+      "notes": ""
+    },
+    {
+      "item": "Unsalted butter",
+      "amount": "4 tbsp",
+      "notes": "divided"
+    },
+    {
+      "item": "Onion",
+      "amount": "1 medium",
+      "notes": "finely chopped"
+    },
+    {
+      "item": "Crushed tomatoes",
+      "amount": "400g can",
+      "notes": "or pureed fresh tomatoes"
+    },
+    {
+      "item": "Cashews",
+      "amount": "1/4 cup",
+      "notes": "soaked in warm water for 15 min"
+    },
+    {
+      "item": "Green chilies",
+      "amount": "1-2",
+      "notes": "slit, optional"
     },
     {
       "item": "Cumin powder",
@@ -96,57 +131,22 @@
       "notes": ""
     },
     {
-      "item": "Salt",
-      "amount": "1 tsp",
-      "notes": "or to taste"
+      "item": "Sugar or honey",
+      "amount": "1-2 tsp",
+      "notes": "to balance acidity"
     },
     {
-      "item": "Butter",
-      "amount": "4 tbsp",
-      "notes": "divided"
-    },
-    {
-      "item": "Vegetable oil",
-      "amount": "2 tbsp",
-      "notes": ""
-    },
-    {
-      "item": "Onion",
-      "amount": "1 medium",
-      "notes": "finely chopped"
-    },
-    {
-      "item": "Tomato puree or crushed tomatoes",
-      "amount": "400g can",
-      "notes": ""
-    },
-    {
-      "item": "Cashews",
-      "amount": "1/4 cup",
-      "notes": "soaked in warm water for 15 mins"
-    },
-    {
-      "item": "Water or chicken broth",
-      "amount": "1/2 cup",
-      "notes": "as needed"
-    },
-    {
-      "item": "Heavy cream",
-      "amount": "1/2 cup",
-      "notes": "or whipping cream"
-    },
-    {
-      "item": "Fenugreek leaves (Kasuri Methi)",
+      "item": "Kasoori Methi (dried fenugreek leaves)",
       "amount": "1 tsp",
       "notes": "crushed"
     },
     {
-      "item": "Sugar",
-      "amount": "1 tsp",
-      "notes": "optional, to balance tang"
+      "item": "Heavy cream",
+      "amount": "1/4 cup",
+      "notes": "plus extra for garnish"
     },
     {
-      "item": "Fresh cilantro",
+      "item": "Fresh coriander",
       "amount": "2 tbsp",
       "notes": "chopped, for garnish"
     }
@@ -155,38 +155,38 @@
     {
       "step": 1,
       "title": "Marinate the Chicken",
-      "text": "In a large bowl, combine the chicken pieces with plain yogurt, 1 tablespoon of ginger-garlic paste, 1/2 teaspoon turmeric powder, 1/2 teaspoon red chili powder, 1/2 teaspoon garam masala, 1/2 teaspoon cumin powder, 1/2 teaspoon coriander powder, and 1/2 teaspoon salt. Mix well to ensure the chicken is evenly coated. Cover the bowl and refrigerate for at least 30 minutes, or preferably 2-4 hours, for best flavor.",
-      "time": "30 min"
+      "text": "In a large bowl, combine chicken pieces with yogurt, 1/2 tbsp ginger-garlic paste, Kashmiri red chili powder, turmeric, 1/4 tsp garam masala, salt, and lemon juice. Mix well, cover, and refrigerate for at least 30 minutes, or preferably 2-4 hours.",
+      "time": "5 min"
     },
     {
       "step": 2,
-      "title": "Cook the Marinated Chicken",
-      "text": "Heat 1 tablespoon of butter and 1 tablespoon of vegetable oil in a large pan or Dutch oven over medium-high heat. Add the marinated chicken pieces in a single layer, working in batches if necessary to avoid overcrowding. Cook for 5-7 minutes, turning occasionally, until the chicken is lightly browned and partially cooked. Remove the chicken from the pan and set aside.",
-      "time": "10 min"
+      "title": "Cook the Chicken",
+      "text": "Heat 1 tbsp butter in a large pan or skillet over medium-high heat. Add the marinated chicken pieces and cook in batches until lightly browned and cooked through, about 5-7 minutes per batch. Set aside.",
+      "time": "7 min"
     },
     {
       "step": 3,
-      "title": "Prepare the Sauce Base",
-      "text": "In the same pan, add the remaining 2 tablespoons of butter and 1 tablespoon of vegetable oil. Once melted, add the finely chopped onion and cook until softened and translucent, about 5-7 minutes. Add the remaining 1 tablespoon of ginger-garlic paste and cook for another minute until fragrant. Stir in the remaining 1/2 teaspoon red chili powder, 1/2 teaspoon garam masala, 1/2 teaspoon cumin powder, and 1/2 teaspoon coriander powder. Cook for 30 seconds, stirring constantly.",
+      "title": "Prepare the Gravy Base",
+      "text": "In the same pan, add 2 tbsp butter. Once melted, add the chopped onion and cook until softened and translucent, about 5-7 minutes. Add the remaining 1/2 tbsp ginger-garlic paste and green chilies (if using), and cook for another minute until fragrant.",
       "time": "8 min"
     },
     {
       "step": 4,
-      "title": "Simmer and Blend the Sauce",
-      "text": "Pour in the tomato puree or crushed tomatoes. Add the soaked cashews (drained) and 1/2 teaspoon salt. Bring the mixture to a simmer, then reduce heat, cover, and cook for 10-15 minutes, allowing the flavors to meld and the tomatoes to cook down. Carefully transfer the sauce mixture to a blender or use an immersion blender to blend until completely smooth. Strain the sauce through a fine-mesh sieve back into the pan for an extra silky texture, pressing solids through.",
-      "time": "15 min"
+      "title": "Simmer the Tomato Sauce",
+      "text": "Stir in the crushed tomatoes, cumin powder, and coriander powder. Bring to a simmer, then add the soaked cashews (drained). Cook for 10-12 minutes, stirring occasionally, until the sauce thickens and the oil starts to separate. Remove from heat and let it cool slightly.",
+      "time": "12 min"
     },
     {
       "step": 5,
-      "title": "Combine Chicken and Sauce",
-      "text": "Return the blended sauce to the pan over medium-low heat. Add the partially cooked chicken pieces back into the sauce. Stir well to coat the chicken. If the sauce is too thick, add 1/4 to 1/2 cup of water or chicken broth to reach your desired consistency. Bring to a gentle simmer, then cover and cook for another 10-15 minutes, or until the chicken is fully cooked through and tender, stirring occasionally.",
-      "time": "15 min"
+      "title": "Blend the Gravy",
+      "text": "Carefully transfer the cooled tomato-cashew mixture to a blender. Blend until very smooth. For an extra velvety texture, pass the blended gravy through a fine-mesh sieve back into the pan. This step ensures no cashew or onion bits remain.",
+      "time": "3 min"
     },
     {
       "step": 6,
-      "title": "Finish and Serve",
-      "text": "Stir in the heavy cream, 1 tablespoon of butter, and the crushed fenugreek leaves (Kasuri Methi). Add sugar if using, to balance the tanginess of the tomatoes. Simmer for another 2-3 minutes, ensuring the sauce is heated through but not boiled after adding cream. Garnish generously with fresh chopped cilantro. Serve hot with warm naan bread, roti, or steamed basmati rice.",
-      "time": "5 min"
+      "title": "Finish the Butter Chicken",
+      "text": "Return the pan with the smooth gravy to medium-low heat. Add the cooked chicken pieces, remaining 1/4 tsp garam masala, sugar or honey, and crushed kasoori methi. Stir well and simmer for 5-7 minutes, allowing the flavors to meld. Stir in the heavy cream and the last 1 tbsp of butter. Heat through gently without boiling. Garnish with fresh cream and chopped coriander before serving.",
+      "time": "7 min"
     }
   ],
   "nutritionTable": {
@@ -201,36 +201,36 @@
   },
   "tags": [
     "Indian",
-    "chicken",
-    "authentic",
-    "traditional",
-    "creamy",
-    "tomato",
-    "comfort food",
-    "Murgh Makhani"
+    "Makhani",
+    "Chicken",
+    "Curry",
+    "Creamy",
+    "Tomato",
+    "Classic",
+    "Comfort Food"
   ],
   "tips": [
-    "For a truly authentic taste, marinate the chicken overnight. This allows the spices to deeply penetrate the meat, making it incredibly tender and flavorful.",
-    "Crushing Kasuri Methi (dried fenugreek leaves) between your palms just before adding it to the sauce releases its unique aroma and is crucial for authentic Butter Chicken flavor.",
-    "Always add cream and final butter at the very end and avoid boiling the sauce afterwards to prevent the cream from splitting and maintain its velvety texture."
+    "For an exceptionally smooth and restaurant-quality gravy, always pass the blended tomato-cashew mixture through a fine-mesh sieve. This removes any fibrous bits and ensures a velvety texture.",
+    "Adjust the level of sweetness with sugar or honey to balance the acidity of the tomatoes. For a richer flavor, consider adding a pinch of freshly grated nutmeg along with the garam masala.",
+    "Butter Chicken tastes even better the next day as the flavors deepen. Store leftovers in an airtight container in the refrigerator for up to 3 days. Reheat gently on the stovetop."
   ],
   "rating": 4.8,
   "reviews": 312,
-  "article": "Butter Chicken Classic Murgh Makhani is a beloved Indian Chicken Recipes dish enjoyed across Indian. This authentic recipe brings traditional flavors to your kitchen.",
+  "article": "Butter Chicken Classic Murgh Makhani: A Culinary Masterpiece from India\n\nThere are few dishes that evoke the rich, aromatic tapestry of Indian cuisine quite like Butter Chicken. Known in its original Hindi as Murgh Makhani, this creamy, tomato-based chicken curry has captivated palates worldwide, becoming a staple in Indian restaurants and home kitchens alike. Its universal appeal lies in its perfect balance of tangy, sweet, and subtly spicy flavors, all enveloped in a velvety smooth sauce. If you're ready to dive into the heart of Indian comfort food, mastering the Butter Chicken Classic Murgh Makhani is an essential journey.\n\n## What is Butter Chicken Classic Murgh Makhani?\n\nAt its core, Butter Chicken Classic Murgh Makhani is a tender chicken dish cooked in a rich, tomato and cashew-based gravy, finished with butter and cream. Originating in Delhi in the 1950s, it's often attributed to the Moti Mahal restaurant, which sought to utilize leftover tandoori chicken by simmering it in a fresh tomato gravy. The result was a revelation: a milder, sweeter, and incredibly luxurious curry that quickly gained widespread popularity. Unlike many other Indian curries, Murgh Makhani is characterized by its distinct lack of overt heat, making it approachable for all spice tolerances. Its signature vibrant orange hue comes from a combination of tomatoes, Kashmiri chili powder (which provides color rather than intense heat), and sometimes a touch of food coloring in commercial preparations. The magic happens through slow cooking, allowing the flavors to meld beautifully, creating a sauce that is both comforting and deeply satisfying.\n\n## Ingredients You Need\n\nCrafting an authentic Butter Chicken Classic Murgh Makhani requires a thoughtful selection of ingredients. Here's what you'll need to bring this iconic dish to life:\n\n**For the Chicken Marinade:**\n*   1.5 lbs boneless, skinless chicken thighs or breasts, cut into 1-inch pieces\n*   1/2 cup plain full-fat yogurt\n*   1 tbsp ginger-garlic paste\n*   1 tsp red chili powder (Kashmiri for color, or regular for a kick)\n*   1/2 tsp turmeric powder\n*   1/2 tsp garam masala\n*   1/2 tsp salt\n*   1 tbsp lemon juice\n\n**For the Makhani Gravy:**\n*   2 tbsp unsalted butter (plus more for finishing)\n*   1 tbsp oil (vegetable or canola)\n*   2 large onions, finely chopped or puréed\n*   1 tbsp ginger-garlic paste\n*   1 tsp red chili powder\n*   1/2 tsp turmeric powder\n*   1/2 tsp garam masala\n*   1/2 tsp coriander powder\n*   1/4 tsp fenugreek leaves (kasoori methi), crushed\n*   1 (28 oz) can crushed tomatoes or 4-5 large fresh tomatoes, puréed\n*   1/2 cup raw cashews, soaked in hot water for 30 minutes (or 1/4 cup cashew paste)\n*   1/2 cup water (or chicken broth)\n*   1/2 cup heavy cream (plus more for garnish)\n*   1-2 tbsp sugar (to balance acidity)\n*   Salt to taste\n\n## Step-by-Step Instructions\n\nCreating the perfect Butter Chicken Classic Murgh Makhani is a process, but a rewarding one. Follow these steps for a truly memorable meal:\n\n1.  **Marinate the Chicken:** In a large bowl, combine all chicken marinade ingredients. Add the chicken pieces, ensuring they are fully coated. Cover and refrigerate for at least 30 minutes, or ideally 2-4 hours, or even overnight for maximum flavor.\n2.  **Cook the Chicken:** Heat a large skillet or non-stick pan over medium-high heat with a tablespoon of oil. Once hot, add the marinated chicken pieces in a single layer, working in batches if necessary to avoid overcrowding. Cook until lightly charred and cooked through, about 5-7 minutes per side. Remove and set aside.\n3.  **Prepare the Gravy Base:** In the same pan (add more oil/butter if needed), reduce heat to medium. Add 2 tablespoons of butter and 1 tablespoon of oil. Once butter is melted, add the chopped or puréed onions and sauté until softened and translucent, about 8-10 minutes.\n4.  **Aromatics and Spices:** Add the ginger-garlic paste and cook for another minute until fragrant. Stir in the red chili powder, turmeric powder, garam masala, and coriander powder. Sauté for 30 seconds, stirring constantly to prevent burning.\n5.  **Tomatoes and Cashews:** Pour in the crushed tomatoes (or fresh purée). Add the soaked and drained cashews. Stir well, bring to a simmer, then cover and cook for 15-20 minutes, stirring occasionally, until the tomatoes have cooked down and the oil begins to separate from the mixture. This is crucial for depth of flavor.\n6.  **Blend the Gravy:** Carefully transfer the entire gravy mixture to a blender. Blend until completely smooth and creamy. If necessary, add a little water to help it blend. For an extra silken texture, you can pass the blended sauce through a fine-mesh sieve.\n7.  **Combine and Simmer:** Return the blended gravy to the pan. Add the cooked chicken, 1/2 cup of water (or broth), and the crushed kasoori methi. Bring to a gentle simmer.\n8.  **Finish the Dish:** Stir in the heavy cream and sugar. Add salt to taste. Let it simmer gently for another 5-10 minutes, allowing the flavors to meld and the chicken to absorb the sauce.\n9.  **Final Touch:** Just before serving, stir in an additional tablespoon of unsalted butter (or more, to your preference) until melted and incorporated. This is the \"butter\" in Butter Chicken Classic Murgh Makhani.\n\n## Pro Tips for the Best Results\n\nAchieving the perfect Butter Chicken Classic Murgh Makhani requires attention to detail. Here are some tips to elevate your dish:\n\n*   **Marination is Key:** Don't skimp on marinating time. The yogurt tenderizes the chicken, and the spices infuse it with flavor, making the final dish incredibly juicy and tender.\n*   **Char the Chicken:** Whether you pan-fry or grill the chicken, getting a slight char adds a smoky depth that mimics the tandoor flavor.\n*   **Cook Down the Tomatoes:** Allowing the tomato-cashew mixture to cook thoroughly until the oil separates is essential. This process deepens the flavor and removes any raw tomato taste.\n*   **Blend Thoroughly:** A truly smooth gravy is a hallmark of good Murgh Makhani. Blend until there are no visible cashew or onion pieces. Straining is optional but highly recommended for restaurant-quality texture.\n*   **Balance Flavors:** Taste your gravy before the final simmer. The sugar helps balance the acidity of the tomatoes, and salt brings out all the other flavors. Adjust as needed.\n*   **Kasoori Methi (Fenugreek Leaves):** Don't skip this! Crushing the dried fenugreek leaves between your palms before adding them releases their unique, slightly bitter, and aromatic flavor that is quintessential to Murgh Makhani.\n*   **Good Quality Ingredients:** Fresh, ripe tomatoes (if using instead of canned), good quality butter, and fresh cream make a noticeable difference in the final taste of your Butter Chicken Classic Murgh Makhani.\n\n## Serving Suggestions\n\nButter Chicken Classic Murgh Makhani is a star on its own, but it truly shines when paired with traditional Indian accompaniments.\n\n*   **Naan Bread:** Soft, chewy naan (plain, garlic, or butter naan) is perfect for scooping up every last drop of the rich gravy.\n*   **Basmati Rice:** Steamed basmati rice or jeera (cumin) rice provides a fluffy contrast and absorbs the sauce beautifully.\n*   **Raita:** A cooling yogurt-based dip, such as cucumber raita, offers a refreshing counterpoint to the richness of the curry.\n*   **Fresh Salad:** A simple kachumber salad (diced cucumbers, tomatoes, onions with lemon and cilantro) adds a fresh, crisp element.\n*   **Garnish:** A swirl of fresh cream, a sprinkle of chopped fresh cilantro, and a sliver of ginger make for a beautiful and aromatic presentation.\n\n## Variations and Substitutions\n\nWhile the traditional Butter Chicken Classic Murgh Makhani is perfect as is, there are many ways to adapt it to your dietary needs or personal preferences:\n\n*   **Vegetarian Murgh Makhani:** Substitute the chicken with paneer (Indian cheese), tofu, or even mixed vegetables like cauliflower and peas for a delicious vegetarian alternative.\n*   **Dairy-Free:** Use coconut cream instead of heavy cream, and a plant-based butter alternative. Ensure your yogurt for the marinade is also dairy-free.\n*   **Spicier Version:** If you prefer more heat, increase the amount of red chili powder or add a pinch of cayenne pepper or finely chopped green chilies to the gravy.\n*   **Smoky Flavor:** For an extra smoky touch, you can use a small piece of charcoal (burnt over an open flame) in a small bowl placed in the curry. Drizzle a little oil over the charcoal, cover immediately, and let it infuse for a few minutes.\n*   **Nut-Free:** If you have a cashew allergy, you can substitute the cashews with sunflower seeds, melon seeds, or blanched almonds for a similar thickening and creamy effect.\n\nEmbark on your culinary journey and master the art of Butter Chicken Classic Murgh Makhani today! This beloved dish promises a comforting and unforgettable dining experience that will transport your taste buds straight to the heart of India.",
   "jsonLdSchema": {
     "@context": "https://schema.org",
     "@type": "Recipe",
     "name": "Butter Chicken Classic Murgh Makhani",
     "description": "Learn how to make authentic Butter Chicken Classic Murgh Makhani. This easy Indian recipe includes step-by-step instructions, tips, and serving ideas.",
     "image": [
-      "https://images.unsplash.com/photo-1565557623262-b51c2513a641?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBCdXR0ZXIlMjBDaGlja2VuJTIwQ2xhc3NpYyUyMEluZGlhbiUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzkyNDU0NzMwfDA&ixlib=rb-4.1.0&q=85",
-      "https://images.unsplash.com/photo-1631452180539-96aca7d48617?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxhdXRoZW50aWMlMjBCdXR0ZXIlMjBDaGlja2VuJTIwQ2xhc3NpYyUyMEluZGlhbiUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzkyNDU0NzMwfDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1565557623262-b51c2513a641?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBCdXR0ZXIlMjBDaGlja2VuJTIwQ2xhc3NpYyUyMEluZGlhbiUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk2MTQ4MDU3fDA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1631452180539-96aca7d48617?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxhdXRoZW50aWMlMjBCdXR0ZXIlMjBDaGlja2VuJTIwQ2xhc3NpYyUyMEluZGlhbiUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk2MTQ4MDU3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "author": {
       "@type": "Organization",
       "name": "FoodHive World"
     },
-    "datePublished": "2026-10-20T00:30:37.003Z",
+    "datePublished": "2026-12-01T18:02:08.949Z",
     "prepTime": "PT20M",
     "cookTime": "PT35M",
     "totalTime": "PT55M",
@@ -248,58 +248,58 @@
       "calories": "380 kcal"
     },
     "recipeIngredient": [
-      "700g Boneless, skinless chicken thighs or breasts",
+      "500g Chicken thighs, boneless, skinless",
       "1/2 cup Plain yogurt",
-      "2 tbsp Ginger-garlic paste",
+      "1 tbsp Ginger-garlic paste",
+      "1 tsp Kashmiri red chili powder",
       "1/2 tsp Turmeric powder",
-      "1 tsp Red chili powder",
-      "1 tsp Garam masala",
+      "1/2 tsp Garam masala",
+      "to taste Salt",
+      "1 tbsp Lemon juice",
+      "4 tbsp Unsalted butter",
+      "1 medium Onion",
+      "400g can Crushed tomatoes",
+      "1/4 cup Cashews",
+      "1-2 Green chilies",
       "1 tsp Cumin powder",
       "1 tsp Coriander powder",
-      "1 tsp Salt",
-      "4 tbsp Butter",
-      "2 tbsp Vegetable oil",
-      "1 medium Onion",
-      "400g can Tomato puree or crushed tomatoes",
-      "1/4 cup Cashews",
-      "1/2 cup Water or chicken broth",
-      "1/2 cup Heavy cream",
-      "1 tsp Fenugreek leaves (Kasuri Methi)",
-      "1 tsp Sugar",
-      "2 tbsp Fresh cilantro"
+      "1-2 tsp Sugar or honey",
+      "1 tsp Kasoori Methi (dried fenugreek leaves)",
+      "1/4 cup Heavy cream",
+      "2 tbsp Fresh coriander"
     ],
     "recipeInstructions": [
       {
         "@type": "HowToStep",
         "name": "Marinate the Chicken",
-        "text": "In a large bowl, combine the chicken pieces with plain yogurt, 1 tablespoon of ginger-garlic paste, 1/2 teaspoon turmeric powder, 1/2 teaspoon red chili powder, 1/2 teaspoon garam masala, 1/2 teaspoon cumin powder, 1/2 teaspoon coriander powder, and 1/2 teaspoon salt. Mix well to ensure the chicken is evenly coated. Cover the bowl and refrigerate for at least 30 minutes, or preferably 2-4 hours, for best flavor."
+        "text": "In a large bowl, combine chicken pieces with yogurt, 1/2 tbsp ginger-garlic paste, Kashmiri red chili powder, turmeric, 1/4 tsp garam masala, salt, and lemon juice. Mix well, cover, and refrigerate for at least 30 minutes, or preferably 2-4 hours."
       },
       {
         "@type": "HowToStep",
-        "name": "Cook the Marinated Chicken",
-        "text": "Heat 1 tablespoon of butter and 1 tablespoon of vegetable oil in a large pan or Dutch oven over medium-high heat. Add the marinated chicken pieces in a single layer, working in batches if necessary to avoid overcrowding. Cook for 5-7 minutes, turning occasionally, until the chicken is lightly browned and partially cooked. Remove the chicken from the pan and set aside."
+        "name": "Cook the Chicken",
+        "text": "Heat 1 tbsp butter in a large pan or skillet over medium-high heat. Add the marinated chicken pieces and cook in batches until lightly browned and cooked through, about 5-7 minutes per batch. Set aside."
       },
       {
         "@type": "HowToStep",
-        "name": "Prepare the Sauce Base",
-        "text": "In the same pan, add the remaining 2 tablespoons of butter and 1 tablespoon of vegetable oil. Once melted, add the finely chopped onion and cook until softened and translucent, about 5-7 minutes. Add the remaining 1 tablespoon of ginger-garlic paste and cook for another minute until fragrant. Stir in the remaining 1/2 teaspoon red chili powder, 1/2 teaspoon garam masala, 1/2 teaspoon cumin powder, and 1/2 teaspoon coriander powder. Cook for 30 seconds, stirring constantly."
+        "name": "Prepare the Gravy Base",
+        "text": "In the same pan, add 2 tbsp butter. Once melted, add the chopped onion and cook until softened and translucent, about 5-7 minutes. Add the remaining 1/2 tbsp ginger-garlic paste and green chilies (if using), and cook for another minute until fragrant."
       },
       {
         "@type": "HowToStep",
-        "name": "Simmer and Blend the Sauce",
-        "text": "Pour in the tomato puree or crushed tomatoes. Add the soaked cashews (drained) and 1/2 teaspoon salt. Bring the mixture to a simmer, then reduce heat, cover, and cook for 10-15 minutes, allowing the flavors to meld and the tomatoes to cook down. Carefully transfer the sauce mixture to a blender or use an immersion blender to blend until completely smooth. Strain the sauce through a fine-mesh sieve back into the pan for an extra silky texture, pressing solids through."
+        "name": "Simmer the Tomato Sauce",
+        "text": "Stir in the crushed tomatoes, cumin powder, and coriander powder. Bring to a simmer, then add the soaked cashews (drained). Cook for 10-12 minutes, stirring occasionally, until the sauce thickens and the oil starts to separate. Remove from heat and let it cool slightly."
       },
       {
         "@type": "HowToStep",
-        "name": "Combine Chicken and Sauce",
-        "text": "Return the blended sauce to the pan over medium-low heat. Add the partially cooked chicken pieces back into the sauce. Stir well to coat the chicken. If the sauce is too thick, add 1/4 to 1/2 cup of water or chicken broth to reach your desired consistency. Bring to a gentle simmer, then cover and cook for another 10-15 minutes, or until the chicken is fully cooked through and tender, stirring occasionally."
+        "name": "Blend the Gravy",
+        "text": "Carefully transfer the cooled tomato-cashew mixture to a blender. Blend until very smooth. For an extra velvety texture, pass the blended gravy through a fine-mesh sieve back into the pan. This step ensures no cashew or onion bits remain."
       },
       {
         "@type": "HowToStep",
-        "name": "Finish and Serve",
-        "text": "Stir in the heavy cream, 1 tablespoon of butter, and the crushed fenugreek leaves (Kasuri Methi). Add sugar if using, to balance the tanginess of the tomatoes. Simmer for another 2-3 minutes, ensuring the sauce is heated through but not boiled after adding cream. Garnish generously with fresh chopped cilantro. Serve hot with warm naan bread, roti, or steamed basmati rice."
+        "name": "Finish the Butter Chicken",
+        "text": "Return the pan with the smooth gravy to medium-low heat. Add the cooked chicken pieces, remaining 1/4 tsp garam masala, sugar or honey, and crushed kasoori methi. Stir well and simmer for 5-7 minutes, allowing the flavors to meld. Stir in the heavy cream and the last 1 tbsp of butter. Heat through gently without boiling. Garnish with fresh cream and chopped coriander before serving."
       }
     ]
   },
-  "publishedAt": "2026-10-20T00:30:37.003Z"
+  "publishedAt": "2026-12-01T18:02:08.950Z"
 }
