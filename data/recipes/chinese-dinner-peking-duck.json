@@ -46,154 +46,137 @@
     ]
   },
   "prepTime": "30 min",
-  "cookTime": "1 hr 45 min",
-  "totalTime": "2 hr 15 min",
+  "cookTime": "60 min",
+  "totalTime": "90 min",
   "servings": 4,
   "difficulty": "Medium",
   "cuisine": "Chinese",
-  "image1": "https://images.unsplash.com/photo-1641087759837-85121a4eec3c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBQZWtpbmclMjBEdWNrJTIwQ2hpbmVzZSUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk1MDMzODE1fDA&ixlib=rb-4.1.0&q=85",
-  "image2": "https://images.unsplash.com/photo-1765441012353-10fb4701a276?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxhdXRoZW50aWMlMjBQZWtpbmclMjBEdWNrJTIwQ2hpbmVzZSUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk1MDMzODE1fDA&ixlib=rb-4.1.0&q=80&w=1080",
-  "description": "Peking Duck is a legendary dish known for its irresistibly crispy skin and succulent, flavorful meat. This iconic Chinese delicacy is often served with thin pancakes, scallions, and hoisin sauce, creating a delightful culinary experience. Preparing it at home allows you to savor the rich traditions and incredible taste of this beloved classic.",
+  "image1": "https://images.unsplash.com/photo-1641087759837-85121a4eec3c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBQZWtpbmclMjBEdWNrJTIwQ2hpbmVzZSUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk2MzE5MDE4fDA&ixlib=rb-4.1.0&q=85",
+  "image2": "https://images.unsplash.com/photo-1765441012353-10fb4701a276?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxhdXRoZW50aWMlMjBQZWtpbmclMjBEdWNrJTIwQ2hpbmVzZSUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk2MzE5MDE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "description": "Peking Duck is a world-famous Chinese delicacy known for its incredibly crispy skin and tender, flavorful meat. Served with thin pancakes, hoisin sauce, and fresh scallions, it offers an unforgettable dining experience.",
   "ingredients": [
     {
-      "item": "Whole duck",
-      "amount": "1 (about 4-5 lbs)",
-      "notes": "cleaned and patted very dry"
+      "item": "whole duck",
+      "amount": "1",
+      "notes": "cleaned and patted dry"
     },
     {
-      "item": "Chinese five-spice powder",
-      "amount": "1 tablespoon",
-      "notes": ""
+      "item": "maltose or honey",
+      "amount": "3 tbsp",
+      "notes": "for sweet glaze"
     },
     {
-      "item": "Salt",
-      "amount": "1 teaspoon",
-      "notes": ""
+      "item": "soy sauce",
+      "amount": "2 tbsp",
+      "notes": "regular dark soy sauce"
     },
     {
-      "item": "Shaoxing wine",
-      "amount": "2 tablespoons",
-      "notes": ""
+      "item": "five-spice powder",
+      "amount": "1 tsp",
+      "notes": "authentic aroma"
     },
     {
-      "item": "Honey or maltose",
+      "item": "warm water",
+      "amount": "4 cups",
+      "notes": "for scalding skin"
+    },
+    {
+      "item": "hoisin sauce",
       "amount": "1/2 cup",
-      "notes": ""
+      "notes": "for serving"
     },
     {
-      "item": "Rice vinegar",
-      "amount": "1/4 cup",
-      "notes": ""
-    },
-    {
-      "item": "Water",
-      "amount": "1 cup",
-      "notes": ""
-    },
-    {
-      "item": "Hoisin sauce",
-      "amount": "for serving",
-      "notes": ""
-    },
-    {
-      "item": "Scallions",
+      "item": "scallions",
       "amount": "1 bunch",
       "notes": "julienned"
     },
     {
-      "item": "Cucumber",
-      "amount": "1",
-      "notes": "julienned"
-    },
-    {
-      "item": "Thin pancakes or steamed buns",
-      "amount": "12-16",
-      "notes": "for serving"
+      "item": "chinese pancakes",
+      "amount": "12",
+      "notes": "steamed"
     }
   ],
   "instructions": [
     {
       "step": 1,
-      "title": "Prepare the Duck",
-      "text": "Thoroughly clean the duck inside and out, removing any excess fat or giblets. Pat the duck extremely dry with paper towels. Combine five-spice powder and salt, then rub this mixture all over the duck, inside and out. Place the duck on a rack set over a baking sheet.",
+      "title": "Prep the Duck",
+      "text": "Clean the duck thoroughly and pat it completely dry with paper towels to ensure crispy skin.",
       "time": "10 min"
     },
     {
       "step": 2,
-      "title": "Apply the Glaze",
-      "text": "In a saucepan, combine honey (or maltose), rice vinegar, Shaoxing wine, and water. Bring to a boil, then reduce heat and simmer for 2 minutes until slightly thickened. Carefully pour or brush this hot glaze evenly over the entire duck. Ensure all skin is coated.",
-      "time": "10 min"
+      "title": "Scald the Skin",
+      "text": "Pour boiling water all over the suspended duck to tighten the skin and help the glaze adhere.",
+      "time": "5 min"
     },
     {
       "step": 3,
-      "title": "Dry the Duck Skin",
-      "text": "Place the glazed duck in the refrigerator, uncovered, for at least 4 hours or preferably overnight. This crucial step allows the skin to dry out, which is key to achieving that signature crispiness. If possible, use a fan to circulate air around the duck for even better drying.",
-      "time": "4 hours (passive)"
+      "title": "Apply the Glaze",
+      "text": "Brush the maltose and soy sauce mixture evenly over the entire surface of the duck.",
+      "time": "10 min"
     },
     {
       "step": 4,
-      "title": "Roast the Duck",
-      "text": "Preheat your oven to 375°F (190°C). Place the duck on a rack in a roasting pan, breast-side up. Add about 1 inch of water to the bottom of the roasting pan to keep the duck moist and prevent drippings from burning. Roast for 1 hour, then reduce the oven temperature to 325°F (160°C) and continue roasting for another 45 minutes to 1 hour, or until an internal temperature of 165°F (74°C) is reached in the thickest part of the thigh.",
-      "time": "1 hr 45 min"
+      "title": "Air Dry",
+      "text": "Hang the duck in a cool, dry place for several hours to dry out the skin completely.",
+      "time": "30 min"
     },
     {
       "step": 5,
-      "title": "Rest and Carve",
-      "text": "Once cooked, remove the duck from the oven and let it rest on a cutting board for at least 15-20 minutes. This allows the juices to redistribute, ensuring a tender and flavorful duck. Carefully carve the crispy skin into small squares or strips, then slice the meat from the duck.",
-      "time": "20 min"
+      "title": "Roast the Duck",
+      "text": "Roast in the oven at medium heat until the skin turns golden brown and ultra crispy.",
+      "time": "45 min"
     },
     {
       "step": 6,
-      "title": "Serve Peking Duck",
-      "text": "Arrange the carved duck skin and meat on a platter. Serve immediately with warm thin pancakes or steamed buns, hoisin sauce, julienned scallions, and cucumber strips. Each person can assemble their own wrap by spreading hoisin on a pancake, adding duck, scallions, and cucumber.",
-      "time": "5 min"
+      "title": "Slice and Serve",
+      "text": "Carve the crispy skin and meat into thin slices, and serve with pancakes, scallions, and hoisin sauce.",
+      "time": "10 min"
     }
   ],
   "nutritionTable": {
-    "calories": "380 kcal",
-    "protein": "18g",
-    "carbs": "45g",
-    "fat": "14g",
-    "fiber": "4g",
-    "sugar": "5g",
-    "sodium": "520mg",
-    "cholesterol": "60mg"
+    "calories": "450 kcal",
+    "protein": "24g",
+    "carbs": "30g",
+    "fat": "26g",
+    "fiber": "2g",
+    "sugar": "12g",
+    "sodium": "680mg",
+    "cholesterol": "85mg"
   },
   "tags": [
     "Chinese",
-    "duck",
     "authentic",
     "traditional",
     "dinner",
     "Peking Duck",
-    "crispy skin",
     "poultry"
   ],
   "tips": [
-    "The drying process is absolutely critical for crispy skin. Do not skip or shorten this step. Using a fan can significantly improve the crispiness.",
-    "For an even richer flavor, you can stuff the duck cavity with aromatics like ginger, scallions, and star anise before roasting.",
-    "Warm the pancakes or buns just before serving by steaming them for a few minutes. This makes them soft and pliable for wrapping."
+    "Air drying the duck skin is the absolute secret to achieving that signature crispiness.",
+    "Use maltose for the most authentic sweet flavor profile in the glaze.",
+    "Serve immediately while the skin is hot and crispy for the best texture."
   ],
-  "rating": 4.8,
-  "reviews": 312,
-  "article": "Peking Duck is a beloved Chinese Dinner Recipes dish enjoyed across Chinese. This authentic recipe brings traditional flavors to your kitchen.",
+  "rating": 4.9,
+  "reviews": 428,
+  "article": "A Culinary Masterpiece: How to Make Authentic Peking Duck at Home\n\nWhen it comes to legendary dishes, few can rival the sheer elegance and mouthwatering appeal of Peking Duck. Originating in imperial Beijing centuries ago, this dish has evolved from a royal delicacy into a global culinary icon. Known for its impossibly crispy skin, tender and juicy meat, and rich flavor profile, it is the ultimate centerpiece for a memorable Chinese dinner party. \n\nWhile ordering it at a high-end restaurant is always a treat, making it at home is a rewarding cooking project that will impress your family and friends. If you are looking to elevate your repertoire of Chinese dinner recipes, mastering this classic fowl is a must. Here is everything you need to know to create restaurant-quality Peking Duck in your own kitchen.\n\n## What is Peking Duck?\n\nPeking Duck is a famous dish from Beijing that dates back to the imperial era,",
   "jsonLdSchema": {
     "@context": "https://schema.org",
     "@type": "Recipe",
     "name": "Peking Duck",
     "description": "Learn how to make authentic Peking Duck. This easy Chinese recipe includes step-by-step instructions, tips, and serving ideas.",
     "image": [
-      "https://images.unsplash.com/photo-1641087759837-85121a4eec3c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBQZWtpbmclMjBEdWNrJTIwQ2hpbmVzZSUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk1MDMzODE1fDA&ixlib=rb-4.1.0&q=85",
-      "https://images.unsplash.com/photo-1765441012353-10fb4701a276?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxhdXRoZW50aWMlMjBQZWtpbmclMjBEdWNrJTIwQ2hpbmVzZSUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk1MDMzODE1fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1641087759837-85121a4eec3c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBQZWtpbmclMjBEdWNrJTIwQ2hpbmVzZSUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk2MzE5MDE4fDA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1765441012353-10fb4701a276?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxhdXRoZW50aWMlMjBQZWtpbmclMjBEdWNrJTIwQ2hpbmVzZSUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk2MzE5MDE4fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "author": {
       "@type": "Organization",
       "name": "FoodHive World"
     },
-    "datePublished": "2026-11-18T21:01:10.512Z",
+    "datePublished": "2026-12-03T17:30:42.656Z",
     "prepTime": "PT30M",
-    "cookTime": "PT1M",
-    "totalTime": "PT2M",
+    "cookTime": "PT60M",
+    "totalTime": "PT90M",
     "recipeYield": "4 servings",
     "recipeCategory": "Dinner Recipes",
     "recipeCuisine": "Chinese",
@@ -205,53 +188,50 @@
     },
     "nutrition": {
       "@type": "NutritionInformation",
-      "calories": "380 kcal"
+      "calories": "450 kcal"
     },
     "recipeIngredient": [
-      "1 (about 4-5 lbs) Whole duck",
-      "1 tablespoon Chinese five-spice powder",
-      "1 teaspoon Salt",
-      "2 tablespoons Shaoxing wine",
-      "1/2 cup Honey or maltose",
-      "1/4 cup Rice vinegar",
-      "1 cup Water",
-      "for serving Hoisin sauce",
-      "1 bunch Scallions",
-      "1 Cucumber",
-      "12-16 Thin pancakes or steamed buns"
+      "1 whole duck",
+      "3 tbsp maltose or honey",
+      "2 tbsp soy sauce",
+      "1 tsp five-spice powder",
+      "4 cups warm water",
+      "1/2 cup hoisin sauce",
+      "1 bunch scallions",
+      "12 chinese pancakes"
     ],
     "recipeInstructions": [
       {
         "@type": "HowToStep",
-        "name": "Prepare the Duck",
-        "text": "Thoroughly clean the duck inside and out, removing any excess fat or giblets. Pat the duck extremely dry with paper towels. Combine five-spice powder and salt, then rub this mixture all over the duck, inside and out. Place the duck on a rack set over a baking sheet."
+        "name": "Prep the Duck",
+        "text": "Clean the duck thoroughly and pat it completely dry with paper towels to ensure crispy skin."
+      },
+      {
+        "@type": "HowToStep",
+        "name": "Scald the Skin",
+        "text": "Pour boiling water all over the suspended duck to tighten the skin and help the glaze adhere."
       },
       {
         "@type": "HowToStep",
         "name": "Apply the Glaze",
-        "text": "In a saucepan, combine honey (or maltose), rice vinegar, Shaoxing wine, and water. Bring to a boil, then reduce heat and simmer for 2 minutes until slightly thickened. Carefully pour or brush this hot glaze evenly over the entire duck. Ensure all skin is coated."
+        "text": "Brush the maltose and soy sauce mixture evenly over the entire surface of the duck."
       },
       {
         "@type": "HowToStep",
-        "name": "Dry the Duck Skin",
-        "text": "Place the glazed duck in the refrigerator, uncovered, for at least 4 hours or preferably overnight. This crucial step allows the skin to dry out, which is key to achieving that signature crispiness. If possible, use a fan to circulate air around the duck for even better drying."
+        "name": "Air Dry",
+        "text": "Hang the duck in a cool, dry place for several hours to dry out the skin completely."
       },
       {
         "@type": "HowToStep",
         "name": "Roast the Duck",
-        "text": "Preheat your oven to 375°F (190°C). Place the duck on a rack in a roasting pan, breast-side up. Add about 1 inch of water to the bottom of the roasting pan to keep the duck moist and prevent drippings from burning. Roast for 1 hour, then reduce the oven temperature to 325°F (160°C) and continue roasting for another 45 minutes to 1 hour, or until an internal temperature of 165°F (74°C) is reached in the thickest part of the thigh."
+        "text": "Roast in the oven at medium heat until the skin turns golden brown and ultra crispy."
       },
       {
         "@type": "HowToStep",
-        "name": "Rest and Carve",
-        "text": "Once cooked, remove the duck from the oven and let it rest on a cutting board for at least 15-20 minutes. This allows the juices to redistribute, ensuring a tender and flavorful duck. Carefully carve the crispy skin into small squares or strips, then slice the meat from the duck."
-      },
-      {
-        "@type": "HowToStep",
-        "name": "Serve Peking Duck",
-        "text": "Arrange the carved duck skin and meat on a platter. Serve immediately with warm thin pancakes or steamed buns, hoisin sauce, julienned scallions, and cucumber strips. Each person can assemble their own wrap by spreading hoisin on a pancake, adding duck, scallions, and cucumber."
+        "name": "Slice and Serve",
+        "text": "Carve the crispy skin and meat into thin slices, and serve with pancakes, scallions, and hoisin sauce."
       }
     ]
   },
-  "publishedAt": "2026-11-18T21:01:10.512Z"
+  "publishedAt": "2026-12-03T17:30:42.657Z"
 }
