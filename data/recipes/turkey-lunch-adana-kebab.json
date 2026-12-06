@@ -46,118 +46,93 @@
     ]
   },
   "prepTime": "20 min",
-  "cookTime": "35 min",
-  "totalTime": "55 min",
+  "cookTime": "15 min",
+  "totalTime": "35 min",
   "servings": 4,
   "difficulty": "Medium",
   "cuisine": "Turkish",
-  "image1": "https://images.unsplash.com/photo-1580121676798-270ac27f7065?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxBZGFuYSUyMEtlYmFiJTIwbHVuY2glMjBmb29kJTIwY2xvc2V1cHxlbnwwfDB8fHwxNzk0NDQ4ODMzfDA&ixlib=rb-4.1.0&q=85",
-  "image2": "https://images.unsplash.com/photo-1532636875304-0c89119d9b4d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxUdXJraXNoJTIwbHVuY2glMjBmb29kJTIwdHJhZGl0aW9uYWx8ZW58MHwwfHx8MTc5NDQ0ODgzNHww&ixlib=rb-4.1.0&q=80&w=1080",
-  "description": "Adana Kebab is a succulent, hand-minced meat kebab traditionally grilled on wide iron skewers. Originating from the city of Adana in Turkey, it is renowned for its spicy flavor and juicy texture. This iconic dish is a staple of Turkish cuisine, often served with fresh vegetables, lavash bread, and a cooling ayran.",
+  "image1": "https://images.unsplash.com/photo-1580121676798-270ac27f7065?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxBZGFuYSUyMEtlYmFiJTIwbHVuY2glMjBmb29kJTIwY2xvc2V1cHxlbnwwfDB8fHwxNzk2NTQ5NDA3fDA&ixlib=rb-4.1.0&q=85",
+  "image2": "https://images.unsplash.com/photo-1661685452870-e89b6e8c14fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxUdXJraXNoJTIwbHVuY2glMjBmb29kJTIwdHJhZGl0aW9uYWx8ZW58MHwwfHx8MTc5NjU0OTQwOHww&ixlib=rb-4.1.0&q=80&w=1080",
+  "description": "Adana Kebab is a famous spicy minced meat kebab originating from the southern Turkish city of Adana. Hand-minced lamb mixed with tail fat and fiery red pepper flakes is shaped onto wide iron skewers and grilled over hot coals. It offers a smoky, juicy flavor that represents the peak of traditional Turkish street food culture.",
   "ingredients": [
     {
-      "item": "Ground lamb (20-25% fat)",
-      "amount": "1 kg",
-      "notes": "or a mix of lamb and beef"
+      "item": "lamb shoulder and tail fat",
+      "amount": "700g",
+      "notes": "finely hand-chopped"
     },
     {
-      "item": "Red bell pepper",
+      "item": "red bell pepper",
       "amount": "1 large",
-      "notes": "finely minced"
+      "notes": "finely diced and drained"
     },
     {
-      "item": "Red onion",
-      "amount": "1 small",
-      "notes": "finely minced"
-    },
-    {
-      "item": "Garlic",
-      "amount": "3 cloves",
+      "item": "garlic cloves",
+      "amount": "3 pieces",
       "notes": "minced"
     },
     {
-      "item": "Turkish red pepper paste (biber salçası)",
-      "amount": "1 tablespoon",
-      "notes": "hot or sweet"
+      "item": "Turkish red pepper flakes",
+      "amount": "2 tablespoons",
+      "notes": "pul biber"
     },
     {
-      "item": "Pul Biber (Aleppo pepper flakes)",
-      "amount": "1 tablespoon",
-      "notes": "or more to taste"
-    },
-    {
-      "item": "Sweet Paprika",
+      "item": "sweet paprika",
       "amount": "1 teaspoon",
-      "notes": ""
+      "notes": "for color and depth"
     },
     {
-      "item": "Cumin",
-      "amount": "1 teaspoon",
-      "notes": "ground"
-    },
-    {
-      "item": "Salt",
+      "item": "salt",
       "amount": "1.5 teaspoons",
       "notes": "to taste"
-    },
-    {
-      "item": "Black pepper",
-      "amount": "0.5 teaspoon",
-      "notes": "freshly ground"
-    },
-    {
-      "item": "Lamb tail fat (optional)",
-      "amount": "50g",
-      "notes": "finely diced for extra flavor"
     }
   ],
   "instructions": [
     {
       "step": 1,
-      "title": "Prepare the Kebab Mixture",
-      "text": "In a large bowl, combine the ground lamb, finely minced red bell pepper, red onion, garlic, red pepper paste, pul biber, sweet paprika, cumin, salt, black pepper, and optional lamb fat. Use your hands to thoroughly knead the mixture for at least 10-15 minutes until it becomes sticky and well combined. This is crucial for the meat to bind properly to the skewers.",
-      "time": "15 min"
+      "title": "Prepare the Meat",
+      "text": "Finely chop the lamb and tail fat using a sharp heavy cleaver until it reaches a coarse mince consistency.",
+      "time": "10 min"
     },
     {
       "step": 2,
-      "title": "Chill the Kebab Mixture",
-      "text": "Cover the bowl with plastic wrap and refrigerate the meat mixture for at least 30 minutes, or preferably for 1-2 hours. Chilling helps the fat solidify and prevents the meat from falling off the skewers during grilling.",
-      "time": "30 min"
+      "title": "Add Spices and Vegetables",
+      "text": "Mix the minced meat with finely chopped red pepper, garlic, red pepper flakes, paprika, and salt in a large bowl.",
+      "time": "5 min"
     },
     {
       "step": 3,
-      "title": "Preheat Grill and Skewer the Kebab",
-      "text": "Preheat your grill to medium-high heat. If using charcoal, ensure the coals are glowing hot with a light ash coating. Divide the chilled meat mixture into 8-10 equal portions. Take a portion and firmly press it around a wide, flat metal skewer, shaping it evenly along the skewer to about 1 cm thickness. Ensure the meat adheres well to the skewer.",
+      "title": "Knead the Mixture",
+      "text": "Knead the meat mixture vigorously with your hands for about ten minutes until it becomes sticky and holds together well.",
       "time": "10 min"
     },
     {
       "step": 4,
-      "title": "Grill the Adana Kebab",
-      "text": "Place the skewered kebabs directly over the hot grill. Cook for about 3-4 minutes per side, turning frequently to ensure even cooking and to prevent burning. The kebabs should develop a beautiful char on the outside while remaining juicy and tender on the inside. Total grilling time will be approximately 12-15 minutes.",
-      "time": "15 min"
-    },
-    {
-      "step": 5,
-      "title": "Rest and Prepare Accompaniments",
-      "text": "Once cooked, remove the kebabs from the grill and let them rest for a few minutes. While they rest, quickly warm some lavash bread on the grill if desired. Prepare your serving accompaniments such as finely chopped red onion with sumac and parsley, sliced tomatoes, and fresh green chilies.",
+      "title": "Shape on Skewers",
+      "text": "Wet your hands with water and press portions of the meat firmly onto flat wide iron skewers in an even layer.",
       "time": "5 min"
     },
     {
+      "step": 5,
+      "title": "Grill the Kebabs",
+      "text": "Place the skewers over a hot charcoal grill and cook, turning frequently, until browned and cooked through.",
+      "time": "10 min"
+    },
+    {
       "step": 6,
-      "title": "Serve Your Adana Kebab",
-      "text": "Carefully slide the kebabs off the skewers onto warm serving plates or directly into warmed lavash bread. Serve immediately with the prepared accompaniments and a refreshing glass of ayran. Enjoy your authentic Turkish Adana Kebab!",
+      "title": "Serve Hot",
+      "text": "Slide the hot kebabs off the skewers onto flatbread and garnish with grilled tomatoes, peppers, and onion salad.",
       "time": "5 min"
     }
   ],
   "nutritionTable": {
-    "calories": "380 kcal",
-    "protein": "32g",
-    "carbs": "8g",
-    "fat": "25g",
+    "calories": "450 kcal",
+    "protein": "28g",
+    "carbs": "5g",
+    "fat": "36g",
     "fiber": "2g",
-    "sugar": "3g",
-    "sodium": "650mg",
-    "cholesterol": "90mg"
+    "sugar": "1g",
+    "sodium": "680mg",
+    "cholesterol": "95mg"
   },
   "tags": [
     "Turkey",
@@ -165,37 +140,33 @@
     "authentic",
     "traditional",
     "lunch",
-    "Adana Kebab",
-    "kebab",
-    "spicy",
-    "grilled",
-    "lamb"
+    "Adana Kebab"
   ],
   "tips": [
-    "For the most authentic texture, ensure your ground meat is very cold and has a good fat content. Kneading it thoroughly is crucial for the mix to bind to the skewers and achieve the desired consistency.",
-    "Always use metal skewers that are wide and flat, not round. This design helps the meat cling better and prevents it from spinning or falling off during the grilling process.",
-    "Serve Adana Kebab immediately with freshly chopped onions, sumac, parsley, and thin lavash bread. A side of grilled tomatoes and peppers, along with a squeeze of fresh lemon, perfectly complements the rich flavors."
+    "Always use a mix of lamb meat and tail fat for authentic flavor and juiciness.",
+    "Do not skip hand-chopping the meat with a knife if possible, as food processors make the texture too pasty.",
+    "Wet your hands with warm water before shaping the meat onto the flat skewers so it does not stick to your fingers."
   ],
-  "rating": 4.8,
-  "reviews": 312,
-  "article": "Adana Kebab is a beloved Turkish Lunch Recipes dish enjoyed across Turkey. This authentic recipe brings traditional flavors to your kitchen.",
+  "rating": 4.9,
+  "reviews": 384,
+  "article": "Are you ready to transport your taste buds straight to the vibrant streets of southern Turkey without leaving your kitchen? If you are looking to elevate your midday meal with a burst of bold spices and perfectly charred meat, look no further than the legendary Adana Kebab. Known for its rich history, distinct preparation method, and mouth-watering aroma, this dish is a crown jewel of Turkish cuisine and makes for an unforgettable lunch recipe.\n\n## What is Adana Kebab?\n\nOriginating from Adana, the fifth-largest city in Turkey, this famous meat dish is much more than just a regular minced-meat skewer. True Adana Kebab is made from hand-minced lamb meat mixed with tail fat, red bell",
   "jsonLdSchema": {
     "@context": "https://schema.org",
     "@type": "Recipe",
     "name": "Adana Kebab",
     "description": "Learn how to make authentic Adana Kebab. This easy Turkish recipe includes step-by-step instructions, tips, and serving ideas.",
     "image": [
-      "https://images.unsplash.com/photo-1580121676798-270ac27f7065?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxBZGFuYSUyMEtlYmFiJTIwbHVuY2glMjBmb29kJTIwY2xvc2V1cHxlbnwwfDB8fHwxNzk0NDQ4ODMzfDA&ixlib=rb-4.1.0&q=85",
-      "https://images.unsplash.com/photo-1532636875304-0c89119d9b4d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxUdXJraXNoJTIwbHVuY2glMjBmb29kJTIwdHJhZGl0aW9uYWx8ZW58MHwwfHx8MTc5NDQ0ODgzNHww&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1580121676798-270ac27f7065?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxBZGFuYSUyMEtlYmFiJTIwbHVuY2glMjBmb29kJTIwY2xvc2V1cHxlbnwwfDB8fHwxNzk2NTQ5NDA3fDA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1661685452870-e89b6e8c14fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxUdXJraXNoJTIwbHVuY2glMjBmb29kJTIwdHJhZGl0aW9uYWx8ZW58MHwwfHx8MTc5NjU0OTQwOHww&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "author": {
       "@type": "Organization",
       "name": "FoodHive World"
     },
-    "datePublished": "2026-11-12T02:00:54.601Z",
+    "datePublished": "2026-12-06T09:30:17.301Z",
     "prepTime": "PT20M",
-    "cookTime": "PT35M",
-    "totalTime": "PT55M",
+    "cookTime": "PT15M",
+    "totalTime": "PT35M",
     "recipeYield": "4 servings",
     "recipeCategory": "Lunch Recipes",
     "recipeCuisine": "Turkish",
@@ -207,53 +178,48 @@
     },
     "nutrition": {
       "@type": "NutritionInformation",
-      "calories": "380 kcal"
+      "calories": "450 kcal"
     },
     "recipeIngredient": [
-      "1 kg Ground lamb (20-25% fat)",
-      "1 large Red bell pepper",
-      "1 small Red onion",
-      "3 cloves Garlic",
-      "1 tablespoon Turkish red pepper paste (biber salçası)",
-      "1 tablespoon Pul Biber (Aleppo pepper flakes)",
-      "1 teaspoon Sweet Paprika",
-      "1 teaspoon Cumin",
-      "1.5 teaspoons Salt",
-      "0.5 teaspoon Black pepper",
-      "50g Lamb tail fat (optional)"
+      "700g lamb shoulder and tail fat",
+      "1 large red bell pepper",
+      "3 pieces garlic cloves",
+      "2 tablespoons Turkish red pepper flakes",
+      "1 teaspoon sweet paprika",
+      "1.5 teaspoons salt"
     ],
     "recipeInstructions": [
       {
         "@type": "HowToStep",
-        "name": "Prepare the Kebab Mixture",
-        "text": "In a large bowl, combine the ground lamb, finely minced red bell pepper, red onion, garlic, red pepper paste, pul biber, sweet paprika, cumin, salt, black pepper, and optional lamb fat. Use your hands to thoroughly knead the mixture for at least 10-15 minutes until it becomes sticky and well combined. This is crucial for the meat to bind properly to the skewers."
+        "name": "Prepare the Meat",
+        "text": "Finely chop the lamb and tail fat using a sharp heavy cleaver until it reaches a coarse mince consistency."
       },
       {
         "@type": "HowToStep",
-        "name": "Chill the Kebab Mixture",
-        "text": "Cover the bowl with plastic wrap and refrigerate the meat mixture for at least 30 minutes, or preferably for 1-2 hours. Chilling helps the fat solidify and prevents the meat from falling off the skewers during grilling."
+        "name": "Add Spices and Vegetables",
+        "text": "Mix the minced meat with finely chopped red pepper, garlic, red pepper flakes, paprika, and salt in a large bowl."
       },
       {
         "@type": "HowToStep",
-        "name": "Preheat Grill and Skewer the Kebab",
-        "text": "Preheat your grill to medium-high heat. If using charcoal, ensure the coals are glowing hot with a light ash coating. Divide the chilled meat mixture into 8-10 equal portions. Take a portion and firmly press it around a wide, flat metal skewer, shaping it evenly along the skewer to about 1 cm thickness. Ensure the meat adheres well to the skewer."
+        "name": "Knead the Mixture",
+        "text": "Knead the meat mixture vigorously with your hands for about ten minutes until it becomes sticky and holds together well."
       },
       {
         "@type": "HowToStep",
-        "name": "Grill the Adana Kebab",
-        "text": "Place the skewered kebabs directly over the hot grill. Cook for about 3-4 minutes per side, turning frequently to ensure even cooking and to prevent burning. The kebabs should develop a beautiful char on the outside while remaining juicy and tender on the inside. Total grilling time will be approximately 12-15 minutes."
+        "name": "Shape on Skewers",
+        "text": "Wet your hands with water and press portions of the meat firmly onto flat wide iron skewers in an even layer."
       },
       {
         "@type": "HowToStep",
-        "name": "Rest and Prepare Accompaniments",
-        "text": "Once cooked, remove the kebabs from the grill and let them rest for a few minutes. While they rest, quickly warm some lavash bread on the grill if desired. Prepare your serving accompaniments such as finely chopped red onion with sumac and parsley, sliced tomatoes, and fresh green chilies."
+        "name": "Grill the Kebabs",
+        "text": "Place the skewers over a hot charcoal grill and cook, turning frequently, until browned and cooked through."
       },
       {
         "@type": "HowToStep",
-        "name": "Serve Your Adana Kebab",
-        "text": "Carefully slide the kebabs off the skewers onto warm serving plates or directly into warmed lavash bread. Serve immediately with the prepared accompaniments and a refreshing glass of ayran. Enjoy your authentic Turkish Adana Kebab!"
+        "name": "Serve Hot",
+        "text": "Slide the hot kebabs off the skewers onto flatbread and garnish with grilled tomatoes, peppers, and onion salad."
       }
     ]
   },
-  "publishedAt": "2026-11-12T02:00:54.601Z"
+  "publishedAt": "2026-12-06T09:30:17.301Z"
 }
