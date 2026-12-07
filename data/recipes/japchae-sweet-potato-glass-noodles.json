@@ -21,7 +21,7 @@
     ],
     "lowCompetitionKeywords": [
       "homemade Japchae Sweet Potato Glass Noodles recipe",
-      "Korean glass noodles Japchae dish"
+      "Korean glass noodle recipe Japchae"
     ],
     "searchIntent": "informational",
     "h1": "Authentic Japchae Sweet Potato Glass Noodles Recipe",
@@ -34,12 +34,12 @@
       "Variations and Substitutions"
     ],
     "imageFilename": "japchae-sweet-potato-glass-noodles.jpg",
-    "imageAlt": "Freshly made Japchae Sweet Potato Glass Noodles garnished with sesame seeds",
-    "imageCaption": "A delicious plate of homemade Japchae Sweet Potato Glass Noodles ready to serve.",
+    "imageAlt": "Freshly cooked Japchae Sweet Potato Glass Noodles tossed with vegetables and sesame seeds",
+    "imageCaption": "A delicious bowl of homemade Japchae Sweet Potato Glass Noodles ready to serve.",
     "internalLinks": [
       {
         "anchor": "explore more pasta and noodle recipes",
-        "url": "/categories/pasta"
+        "url": "/categories/pasta-and-noodles"
       },
       {
         "anchor": "browse traditional Korean recipes",
@@ -53,9 +53,9 @@
   "servings": 4,
   "difficulty": "Medium",
   "cuisine": "Korean",
-  "image1": "https://images.unsplash.com/photo-1583032015879-e5022cb87c3b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBKYXBjaGFlJTIwU3dlZXQlMjBQb3RhdG8lMjBLb3JlYW4lMjBmb29kJTIwcGhvdG9ncmFwaHl8ZW58MHwwfHx8MTc5NjM1Njg0NHww&ixlib=rb-4.1.0&q=85",
-  "image2": "https://images.unsplash.com/photo-1574653853037-350acd8b0bc9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxKYXBjaGFlJTIwU3dlZXQlMjBQb3RhdG8lMjBLb3JlYW4lMjBkaXNoJTIwdHJhZGl0aW9uYWx8ZW58MHwwfHx8MTc5NjM1Njg0NHww&ixlib=rb-4.1.0&q=80&w=1080",
-  "description": "Japchae Sweet Potato Glass Noodles is a beloved Korean classic featuring chewy sweet potato starch noodles tossed with an array of colorful vegetables and seasoned beef. Every bite delivers a harmonious balance of sweet, savory, and sesame-infused flavors that represent the heart of Korean celebratory cooking.",
+  "image1": "https://images.unsplash.com/photo-1583032015879-e5022cb87c3b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBKYXBjaGFlJTIwU3dlZXQlMjBQb3RhdG8lMjBLb3JlYW4lMjBmb29kJTIwcGhvdG9ncmFwaHl8ZW58MHwwfHx8MTc5NjYwNzAxMHww&ixlib=rb-4.1.0&q=85",
+  "image2": "https://images.unsplash.com/photo-1574653853037-350acd8b0bc9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxKYXBjaGFlJTIwU3dlZXQlMjBQb3RhdG8lMjBLb3JlYW4lMjBkaXNoJTIwdHJhZGl0aW9uYWx8ZW58MHwwfHx8MTc5NjYwNzAxMHww&ixlib=rb-4.1.0&q=80&w=1080",
+  "description": "Japchae Sweet Potato Glass Noodles is a beloved Korean classic featuring chewy glass noodles tossed with tender beef and a colorful array of crisp vegetables. Seasoned with savory soy sauce and aromatic sesame oil, every bite offers a perfect balance of sweet and nutty flavors.",
   "ingredients": [
     {
       "item": "sweet potato glass noodles",
@@ -63,7 +63,7 @@
       "notes": "dangmyeon"
     },
     {
-      "item": "beef sirloin",
+      "item": "beef flank steak",
       "amount": "150g",
       "notes": "cut into thin strips"
     },
@@ -78,13 +78,13 @@
       "notes": "julienned"
     },
     {
-      "item": "shiitake mushrooms",
-      "amount": "5 pieces",
+      "item": "onion",
+      "amount": "1 medium",
       "notes": "sliced"
     },
     {
-      "item": "onion",
-      "amount": "1 medium",
+      "item": "shiitake mushrooms",
+      "amount": "5 pieces",
       "notes": "sliced"
     },
     {
@@ -93,14 +93,14 @@
       "notes": "divided"
     },
     {
-      "item": "sesame oil",
-      "amount": "2 tablespoons",
-      "notes": "pure"
-    },
-    {
       "item": "sugar",
       "amount": "2 tablespoons",
       "notes": "brown or white"
+    },
+    {
+      "item": "sesame oil",
+      "amount": "2 tablespoons",
+      "notes": "for aroma"
     },
     {
       "item": "garlic",
@@ -111,44 +111,49 @@
       "item": "toasted sesame seeds",
       "amount": "1 tablespoon",
       "notes": "for garnish"
+    },
+    {
+      "item": "cooking oil",
+      "amount": "2 tablespoons",
+      "notes": "vegetable oil"
     }
   ],
   "instructions": [
     {
       "step": 1,
       "title": "Soak the Noodles",
-      "text": "Soak the sweet potato glass noodles in warm water for about 30 minutes until softened, then drain well.",
+      "text": "Soak the sweet potato glass noodles in warm water for about 30 minutes until softened, then drain well and cut them in half with kitchen shears.",
       "time": "30 min"
     },
     {
       "step": 2,
-      "title": "Prepare and Season Beef",
-      "text": "Marinate the beef strips with soy sauce, minced garlic, and a pinch of sugar for 15 minutes.",
-      "time": "15 min"
+      "title": "Marinate the Beef",
+      "text": "In a small bowl, mix the sliced beef with one tablespoon of soy sauce, a pinch of garlic, and a drizzle of sesame oil. Let it marinate for 10 minutes.",
+      "time": "10 min"
     },
     {
       "step": 3,
-      "title": "Sauté the Vegetables",
-      "text": "Stir-fry each vegetable separately in a pan with a little oil and salt until tender-crisp, then set aside.",
+      "title": "Cook the Vegetables",
+      "text": "Sauté the onions, carrots, and mushrooms separately in a skillet with a little oil and salt until tender-crisp. Transfer them to a large mixing bowl.",
       "time": "10 min"
     },
     {
       "step": 4,
-      "title": "Cook the Beef and Mushrooms",
-      "text": "Cook the marinated beef and sliced shiitake mushrooms in the same pan until fully browned and aromatic.",
-      "time": "5 min"
+      "title": "Cook the Beef and Noodles",
+      "text": "Stir-fry the marinated beef until fully cooked and set aside. In the same pan, boil the softened glass noodles in a mixture of water and soy sauce until absorbed and chewy.",
+      "time": "8 min"
     },
     {
       "step": 5,
-      "title": "Boil and Toss Noodles",
-      "text": "Boil the soaked noodles for 5 minutes, drain, cut slightly with kitchen shears, and simmer briefly in soy sauce and sugar.",
+      "title": "Toss and Combine",
+      "text": "Add the cooked noodles, beef, and blanched spinach to the large bowl with the vegetables. Pour over the remaining soy sauce, sugar, and sesame oil.",
       "time": "5 min"
     },
     {
       "step": 6,
-      "title": "Combine and Serve",
-      "text": "Combine all cooked ingredients in a large bowl, drizzle with sesame oil, toss thoroughly, and garnish with sesame seeds.",
-      "time": "5 min"
+      "title": "Garnish and Serve",
+      "text": "Mix everything thoroughly using your hands or tongs to ensure even seasoning. Garnish with toasted sesame seeds and serve warm or at room temperature.",
+      "time": "2 min"
     }
   ],
   "nutritionTable": {
@@ -163,34 +168,34 @@
   },
   "tags": [
     "Korean",
-    "Korean",
     "authentic",
     "traditional",
     "pasta",
-    "Japchae Sweet Potato Glass Noodles"
+    "Japchae Sweet Potato Glass Noodles",
+    "noodles"
   ],
   "tips": [
-    "Cut the noodles with kitchen shears before tossing so they are easier to eat with chopsticks.",
-    "Stir-fry vegetables from lightest color to darkest color to avoid staining.",
+    "Cut the glass noodles after soaking so they are easier to eat with chopsticks.",
+    "Cook each vegetable separately to maintain their distinct colors and fresh textures.",
     "Add a splash of sesame oil right before serving to elevate the rich nutty aroma."
   ],
   "rating": 4.8,
   "reviews": 312,
-  "article": "If you are looking to explore the vibrant and comforting world of Korean cuisine, there is one dish that should immediately jump to the top of your must-try list. Known for its gorgeous glossy appearance, delightful chewy texture, and harmonious balance of savory, sweet, and nutty flavors, this iconic dish is a staple at Korean celebrations, holidays, and everyday dinner tables alike. At the heart of this dish is a very specific type of noodle that gives it its signature texture. Let us dive into the wonderful world of Japchae Sweet Potato Glass Noodles and learn how to make them to perfection right in your own kitchen.\n\n## What is Japchae Sweet Potato Glass Noodles?\n\nJapchae is a beloved classic in Korean cooking. Traditionally served during special occasions like birthdays, weddings, and the Lunar New Year, it has since captured the hearts of food lovers worldwide. When people talk about this dish, they are referring to a stir-fry of vegetables, meat (or mushrooms), and translucent noodles tossed in a slightly sweet and savory soy-based sauce. \n\nThe star of the show is the Japchae Sweet Potato Glass Noodles, known in Korea as dangmyeon. Unlike Italian pasta or standard wheat noodles, these Asian noodles are made entirely from sweet potato starch. When cooked, they transform from a stiff, greyish-brown strand into a glistening, translucent, and delightfully chewy noodle that absorbs flavors brilliantly. Despite the name, they do not taste sweet on their own; rather, their neutral flavor profile makes them the ultimate sponge for rich sesame oil, garlic, and soy sauce dressings.\n\n## Ingredients You Need\n\nMaking authentic Japchae Sweet Potato Glass Noodles requires a trip to your local Asian supermarket or a quick online order, but the ingredients are generally accessible and keep well in the pantry.\n\nFor the Noodles and Sauce:\n- 8 oz (225g) Japchae Sweet Potato Glass Noodles\n- 1/4 cup soy sauce\n- 3 tablespoons brown sugar or honey\n- 2 tablespoons toasted sesame oil\n- 3 cloves garlic, minced\n- 1 tablespoon toasted sesame seeds\n\nFor the Vegetables and Protein:\n- 1 medium onion, sliced thin\n- 1 large carrot, cut into matchsticks\n- 1 red bell pepper, sliced thin\n- 3 cups fresh spinach\n- 1 bunch of shiitake or button mushrooms, sliced\n- 5 oz (140g) flank steak, sirloin, or firm tofu, cut into thin strips\n- 2 tablespoons vegetable oil for cooking\n- Salt and black pepper to taste\n\n## Step-by-Step Instructions\n\nWhile making Japchae may look intimidating because of the number of components, the process is actually quite straightforward. The secret is cooking each ingredient separately to preserve its individual texture and vibrant color.\n\n1. Prepare the Noodles: Bring a large pot of water to a boil. Add the Japchae Sweet Potato Glass Noodles and cook according to the package instructions, usually about 6 to 7 minutes until they are soft and chewy. Drain well and rinse briefly with cold water. Using kitchen shears, snip the noodles a few times so they are easier to eat with chopsticks. Toss them with 1 tablespoon of the sesame oil to prevent sticking.\n\n2. Mix the Sauce: In a small bowl, whisk together the soy sauce, brown sugar (or honey), minced garlic, remaining sesame oil, and a pinch of black pepper until the sugar dissolves.\n\n3. Sauté the Vegetables and Protein: Heat a little vegetable oil in a large skillet or wok over medium heat. Cook the spinach first with a pinch of salt until just wilted, then squeeze out the excess moisture and set aside. Next, sauté the onions, carrots, bell peppers, and mushrooms separately, seasoning each with a tiny pinch of salt until tender-crisp. Finally, cook your protein of choice until fully browned.\n\n4. Combine and Toss: In a large mixing bowl or back in your wide skillet, combine the cooked noodles, all the sautéed vegetables, and the protein. Pour the prepared sauce over the mixture. \n\n5. Finish and Serve: Toss everything gently over low heat for about 2 minutes until the noodles absorb the sauce and the dish is heated through. Garnish generously with toasted sesame seeds before serving warm or at room temperature.\n\n## Pro Tips for the Best Results\n\nTo elevate your homemade Japchae Sweet Potato Glass Noodles from good to restaurant-quality, keep these expert tips in mind.\n\nDo not skip the cutting step: Sweet potato noodles are famously long and stretchy. Snipping them with scissors before mixing ensures you can actually pick up a bite-sized portion without wrestling with a massive tangle.\n\nCook ingredients separately: It might be tempting to throw everything into the wok at once to save time, but cooking the vegetables individually keeps their colors vibrant and prevents them from getting soggy. \n\nTaste and adjust: Sweet potato noodles absorb sauce quickly. If you find the dish a bit bland after mixing, feel free to add a splash more soy sauce or a drizzle of sesame oil to amp up the flavor.\n\n## Serving Suggestions\n\nJapchae is traditionally served as a side dish (banchan) in a larger Korean meal, but its inclusion of vegetables, noodles, and protein makes it substantial enough to be enjoyed as a main course. Pair it with a steaming bowl of white or brown rice and some spicy kimchi for contrast. It is also fantastic served alongside grilled meats like Korean BBQ bulgogi or galbi. \n\nOne of the best things about this dish is that it tastes just as delicious at room temperature as it does hot, making it a wonderful addition to potlucks, picnics, and packed lunches.\n\n## Variations and Substitutions\n\nFeel free to customize this recipe based on your dietary preferences and what you have in your refrigerator. \n\nMake it vegetarian or vegan: Simply omit the meat and substitute sliced firm tofu, or load up on extra mushrooms like king oyster, portobello, or enoki for a deeply savory, plant-based meal.\n\nAdd extra greens: If you have Asian chives, bok choy, or Swiss chard on hand, they make fantastic additions to the vegetable mix.\n\nSpice it up: While traditional Japchae is not a spicy dish, you can easily give it a Korean kick by adding a teaspoon of gochujang (Korean chili paste) or a pinch of red pepper flakes to the sauce mixture. \n\nEmbracing the art of making Japchae Sweet Potato Glass Noodles is a rewarding culinary adventure that brings the comforting, savory flavors of Korea straight to your dining table. With a little bit of prep and a lot of love, you will master this classic dish in no time.",
+  "article": "If you are looking to explore the vibrant world of Korean cuisine, there is one dish that should immediately jump to the top of your must-try list. Celebrated for its mesmerizing textures and deeply savory-sweet flavor profile, this classic noodle dish is a staple at Korean celebrations, holidays, and everyday dinner tables alike. At the very heart of this beloved dish are **Japchae Sweet Potato Glass Noodles**, unique noodles that transform into a translucent, delightfully chewy masterpiece when cooked. \n\nWhether you are already a fan of Korean food or completely new to Asian culinary arts, making this dish at home is easier and more rewarding than you might think. Let us dive into everything you need to know to master this iconic Korean classic.\n\n## What is Japchae Sweet Potato Glass Noodles?\n\nTo understand the dish, you first have to understand the noodles themselves. Unlike Italian pasta or standard wheat noodles, **Japchae Sweet Potato Glass Noodles** (known as *dangmyeon* in Korean) are made entirely from sweet potato starch and water. When dry, they look like hard, grayish-brown sticks. However, once boiled and tossed with sauce, they turn translucent, glossy, and take on a mesmerizing \"glass-like\" appearance. \n\nBeyond their stunning look, these noodles have an incredible texture. They are prized for their bouncy, chewy, and slightly slippery bite—a texture that food lovers in Korea refer to as *jilgeut* in a good way, offering a delightful resistance to the teeth. Unlike wheat noodles that can become mushy, sweet potato glass noodles hold up remarkably well, soaking up a savory-sweet soy-and-sesame sauce while retaining their signature elasticity.\n\n## Ingredients You Need\n\nMaking authentic Korean glass noodle stir-fry requires a few specific ingredients, most of which are easily found at your local Asian supermarket or online. \n\nFor the base:\n- **Japchae Sweet Potato Glass Noodles**: About 8 to 10 ounces of dried *dangmyeon*.\n- **Spinach**: One bunch, blanched and squeezed dry.\n- **Carrots**: One medium carrot, julienned.\n- **Shiitake Mushrooms**: Fresh shiitake or wood ear mushrooms, sliced thinly.\n- **Onion**: One medium yellow onion, sliced.\n- **Bell Pepper**: Red or yellow bell pepper for a pop of color and sweetness.\n- **Protein**: Traditionally optional, but sliced beef flank steak or firm tofu are popular additions.\n\nFor the Sauce:\n- **Soy Sauce**: Low-sodium works best so you can control the saltiness.\n- **Sesame Oil**: High-quality toasted sesame oil is non-negotiable for that authentic aroma.\n- **Sugar or Brown Sugar**: To balance the savory notes.\n- **Garlic**: Minced, for a punch of aromatic depth.\n- **Toasted Sesame Seeds**: For garnish.\n\n## Step-by-Step Instructions\n\nCreating this dish is a labor of love, but the process is straightforward. The secret is that traditional recipes cook each vegetable separately to preserve their individual colors and textures, though a simplified one-pan method also works wonderfully for busy weeknights.\n\n1. **Boil the Noodles**: Bring a large pot of water to a boil. Add the **Japchae Sweet Potato Glass Noodles** and cook according to the package instructions (usually about 6 to 7 minutes). Drain them thoroughly and rinse with cold water. Using kitchen shears, cut the noodles a few times so they are easier to eat with chopsticks.\n2. **Prep and Cook the Vegetables**: Sauté your onions, carrots, mushrooms, and bell peppers in a skillet with a little bit of neutral oil and a pinch of salt until tender-crisp. Remove them from the pan and set them aside in a large mixing bowl. Blanch your spinach separately, squeeze out excess water, and season with a dash of sesame oil and salt.\n3. **Make the Sauce**: In a small saucepan, combine the soy sauce, sugar, and minced garlic. Simmer for about a minute until the sugar dissolves completely. \n4. **Toss It All Together**: Return the drained noodles to your large pot or wok over low heat. Pour the prepared sauce and a generous drizzle of toasted sesame oil over the noodles. Toss continuously for 2 to 3 minutes until the noodles absorb the sauce and turn a rich, glossy brown.\n5. **Combine and Serve**: Add all your cooked vegetables to the noodles. Gently mix everything together until well combined. Garnish heavily with toasted sesame seeds and serve warm or at room temperature.\n\n## Pro Tips for the Best Results\n\nAchieving restaurant-quality results at home is all about mastering a few small details. First, do not skip cutting the noodles! Because sweet potato glass noodles are exceptionally long and springy, failing to snip them with kitchen shears will result in a tangled mess that is nearly impossible to serve or eat gracefully.\n\nSecond, pay close attention to your sesame oil. Always use 100% pure toasted sesame oil rather than plain sesame oil. The toasted variety delivers that distinct, nutty fragrance that defines authentic Korean cooking. Finally, remember that this dish is just as delicious at room temperature as it is hot. In fact, many Koreans prefer it slightly cooled, making it a fantastic dish to prepare ahead of time for gatherings or meal prep.\n\n## Serving Suggestions\n\nIn traditional Korean culture, this noodle dish is rarely eaten as a standalone meal. Instead, it is served as a celebratory centerpiece surrounded by a spread of side dishes known as *banchan*, alongside a warm bowl of steamed white rice. \n\nIf you are hosting a dinner party, pair your creation with Korean BBQ bulgogi, spicy cucumber salad, and fermented kimchi. The earthy, savory, and slightly sweet flavor profile of the noodles acts as a wonderful palate cleanser and harmonizes beautifully with spicy or heavily spiced main courses. \n\n## Variations and Substitutions\n\nOne of the greatest things about this recipe is its incredible versatility. While the traditional vegetable medley includes spinach, carrots, and mushrooms, you can easily adapt the dish to clear out your refrigerator. Feel free to substitute bell peppers with zucchini, add crisp sugar snap peas, or toss in some thinly sliced cabbage.\n\nIf you are following a plant-based or vegetarian lifestyle, making this dish is a breeze. Simply omit any meat proteins and rely entirely on nutrient-dense mushrooms and tofu for texture and substance. Because **Japchae Sweet Potato Glass Noodles** are naturally gluten-free (made entirely from sweet potato starch), you can easily make the entire dish gluten-free simply by ensuring your soy sauce is replaced with certified gluten-free tamari. \n\nBy keeping these simple tips and substitutions in mind, you are ready to bring the vibrant flavors of Korea straight to your home kitchen. Enjoy the delicious, chewy comfort of this timeless classic!",
   "jsonLdSchema": {
     "@context": "https://schema.org",
     "@type": "Recipe",
     "name": "Japchae Sweet Potato Glass Noodles",
     "description": "Learn how to make authentic Japchae Sweet Potato Glass Noodles at home with this easy, step-by-step recipe. Packed with savory flavor and vibrant veggies!",
     "image": [
-      "https://images.unsplash.com/photo-1583032015879-e5022cb87c3b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBKYXBjaGFlJTIwU3dlZXQlMjBQb3RhdG8lMjBLb3JlYW4lMjBmb29kJTIwcGhvdG9ncmFwaHl8ZW58MHwwfHx8MTc5NjM1Njg0NHww&ixlib=rb-4.1.0&q=85",
-      "https://images.unsplash.com/photo-1574653853037-350acd8b0bc9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxKYXBjaGFlJTIwU3dlZXQlMjBQb3RhdG8lMjBLb3JlYW4lMjBkaXNoJTIwdHJhZGl0aW9uYWx8ZW58MHwwfHx8MTc5NjM1Njg0NHww&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1583032015879-e5022cb87c3b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBKYXBjaGFlJTIwU3dlZXQlMjBQb3RhdG8lMjBLb3JlYW4lMjBmb29kJTIwcGhvdG9ncmFwaHl8ZW58MHwwfHx8MTc5NjYwNzAxMHww&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1574653853037-350acd8b0bc9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxKYXBjaGFlJTIwU3dlZXQlMjBQb3RhdG8lMjBLb3JlYW4lMjBkaXNoJTIwdHJhZGl0aW9uYWx8ZW58MHwwfHx8MTc5NjYwNzAxMHww&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "author": {
       "@type": "Organization",
       "name": "FoodHive World"
     },
-    "datePublished": "2026-12-04T04:00:58.099Z",
+    "datePublished": "2026-12-07T01:30:19.709Z",
     "prepTime": "PT20M",
     "cookTime": "PT35M",
     "totalTime": "PT55M",
@@ -209,49 +214,50 @@
     },
     "recipeIngredient": [
       "250g sweet potato glass noodles",
-      "150g beef sirloin",
+      "150g beef flank steak",
       "200g spinach",
       "1 medium carrot",
-      "5 pieces shiitake mushrooms",
       "1 medium onion",
+      "5 pieces shiitake mushrooms",
       "4 tablespoons soy sauce",
-      "2 tablespoons sesame oil",
       "2 tablespoons sugar",
+      "2 tablespoons sesame oil",
       "3 cloves garlic",
-      "1 tablespoon toasted sesame seeds"
+      "1 tablespoon toasted sesame seeds",
+      "2 tablespoons cooking oil"
     ],
     "recipeInstructions": [
       {
         "@type": "HowToStep",
         "name": "Soak the Noodles",
-        "text": "Soak the sweet potato glass noodles in warm water for about 30 minutes until softened, then drain well."
+        "text": "Soak the sweet potato glass noodles in warm water for about 30 minutes until softened, then drain well and cut them in half with kitchen shears."
       },
       {
         "@type": "HowToStep",
-        "name": "Prepare and Season Beef",
-        "text": "Marinate the beef strips with soy sauce, minced garlic, and a pinch of sugar for 15 minutes."
+        "name": "Marinate the Beef",
+        "text": "In a small bowl, mix the sliced beef with one tablespoon of soy sauce, a pinch of garlic, and a drizzle of sesame oil. Let it marinate for 10 minutes."
       },
       {
         "@type": "HowToStep",
-        "name": "Sauté the Vegetables",
-        "text": "Stir-fry each vegetable separately in a pan with a little oil and salt until tender-crisp, then set aside."
+        "name": "Cook the Vegetables",
+        "text": "Sauté the onions, carrots, and mushrooms separately in a skillet with a little oil and salt until tender-crisp. Transfer them to a large mixing bowl."
       },
       {
         "@type": "HowToStep",
-        "name": "Cook the Beef and Mushrooms",
-        "text": "Cook the marinated beef and sliced shiitake mushrooms in the same pan until fully browned and aromatic."
+        "name": "Cook the Beef and Noodles",
+        "text": "Stir-fry the marinated beef until fully cooked and set aside. In the same pan, boil the softened glass noodles in a mixture of water and soy sauce until absorbed and chewy."
       },
       {
         "@type": "HowToStep",
-        "name": "Boil and Toss Noodles",
-        "text": "Boil the soaked noodles for 5 minutes, drain, cut slightly with kitchen shears, and simmer briefly in soy sauce and sugar."
+        "name": "Toss and Combine",
+        "text": "Add the cooked noodles, beef, and blanched spinach to the large bowl with the vegetables. Pour over the remaining soy sauce, sugar, and sesame oil."
       },
       {
         "@type": "HowToStep",
-        "name": "Combine and Serve",
-        "text": "Combine all cooked ingredients in a large bowl, drizzle with sesame oil, toss thoroughly, and garnish with sesame seeds."
+        "name": "Garnish and Serve",
+        "text": "Mix everything thoroughly using your hands or tongs to ensure even seasoning. Garnish with toasted sesame seeds and serve warm or at room temperature."
       }
     ]
   },
-  "publishedAt": "2026-12-04T04:00:58.099Z"
+  "publishedAt": "2026-12-07T01:30:19.709Z"
 }
