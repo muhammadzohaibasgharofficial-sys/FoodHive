@@ -46,128 +46,121 @@
     ]
   },
   "prepTime": "20 min",
-  "cookTime": "15 min",
-  "totalTime": "35 min",
+  "cookTime": "35 min",
+  "totalTime": "55 min",
   "servings": 4,
-  "difficulty": "Easy",
+  "difficulty": "Medium",
   "cuisine": "Japanese",
-  "image1": "https://images.unsplash.com/photo-1680137248903-7af5d51a3350?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxTaGlybyUyME1pc28lMjBTb3VwJTIwSmFwYW5lc2UlMjBkaXNoJTIwdHJhZGl0aW9uYWx8ZW58MHwwfHx8MTc5NTE3OTY3OXww&ixlib=rb-4.1.0&q=85",
-  "image2": "https://images.unsplash.com/photo-1763470260582-894ae15f43bb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxTaGlybyUyME1pc28lMjBTb3VwJTIwSmFwYW5lc2UlMjBkaXNoJTIwdHJhZGl0aW9uYWx8ZW58MHwwfHx8MTc5NTE3OTY3OXww&ixlib=rb-4.1.0&q=80&w=1080",
-  "description": "Shiro Miso Soup Classic is a comforting and fundamental dish in Japanese cuisine, celebrated for its delicate, slightly sweet, and umami-rich flavor. Made with a light white miso paste and dashi broth, it typically features silken tofu and rehydrated wakame seaweed. This simple yet profoundly satisfying soup is a staple, often served alongside nearly every Japanese meal.",
+  "image1": "https://images.unsplash.com/photo-1680137248903-7af5d51a3350?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxTaGlybyUyME1pc28lMjBTb3VwJTIwSmFwYW5lc2UlMjBkaXNoJTIwdHJhZGl0aW9uYWx8ZW58MHwwfHx8MTc5NjcwNjA2NXww&ixlib=rb-4.1.0&q=85",
+  "image2": "https://images.unsplash.com/photo-1763470260582-894ae15f43bb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxTaGlybyUyME1pc28lMjBTb3VwJTIwSmFwYW5lc2UlMjBkaXNoJTIwdHJhZGl0aW9uYWx8ZW58MHwwfHx8MTc5NjcwNjA2NXww&ixlib=rb-4.1.0&q=80&w=1080",
+  "description": "Shiro Miso Soup Classic is a gentle, comforting staple of traditional Japanese dining. Featuring delicate white miso paste and classic umami-rich dashi broth, it warms the soul and complements any meal.",
   "ingredients": [
     {
-      "item": "Water",
+      "item": "Dashi broth",
       "amount": "4 cups",
-      "notes": "for dashi broth"
+      "notes": "Japanese soup stock"
     },
     {
-      "item": "Dashi granules (hondashi)",
-      "amount": "2 tsp",
-      "notes": "or 4 cups homemade dashi"
-    },
-    {
-      "item": "Shiro miso paste (white miso)",
-      "amount": "4-6 tbsp",
-      "notes": "adjust to taste"
+      "item": "Shiro white miso paste",
+      "amount": "3 tablespoons",
+      "notes": "gently fermented"
     },
     {
       "item": "Silken tofu",
-      "amount": "1 block (12-14 oz)",
-      "notes": "cut into 1/2 inch cubes"
+      "amount": "1 cup",
+      "notes": "diced into small cubes"
     },
     {
-      "item": "Dried wakame seaweed",
-      "amount": "2 tbsp",
+      "item": "Wakame seaweed",
+      "amount": "2 tablespoons",
       "notes": "rehydrated"
     },
     {
       "item": "Green onions",
       "amount": "2 stalks",
-      "notes": "thinly sliced for garnish"
+      "notes": "finely chopped"
     }
   ],
   "instructions": [
     {
       "step": 1,
-      "title": "Prepare the Dashi Broth",
-      "text": "In a medium pot, bring 4 cups of water to a gentle boil. Reduce heat to low and add 2 teaspoons of dashi granules. Stir until the granules are fully dissolved, creating a flavorful dashi broth. Keep the broth warm over very low heat, ensuring it does not boil aggressively.",
+      "title": "Prepare the Dashi",
+      "text": "Bring the dashi broth to a gentle simmer in a medium saucepan over medium heat.",
       "time": "5 min"
     },
     {
       "step": 2,
-      "title": "Rehydrate Wakame",
-      "text": "While the dashi is warming, place 2 tablespoons of dried wakame seaweed in a small bowl. Cover with cold water and let it rehydrate for about 5 minutes. Once softened, drain the water thoroughly and gently squeeze out any excess moisture from the wakame. Set aside.",
+      "title": "Rehydrate Seaweed",
+      "text": "Soak the dried wakame seaweed in a small bowl of warm water until soft, then drain thoroughly.",
       "time": "5 min"
     },
     {
       "step": 3,
-      "title": "Prepare the Tofu",
-      "text": "Carefully open the block of silken tofu and drain any excess water. Using a sharp knife, cut the tofu into small, uniform cubes, approximately 1/2 inch in size. Be gentle as silken tofu is very delicate and can break apart easily. Set the cubed tofu aside.",
-      "time": "3 min"
+      "title": "Add Tofu",
+      "text": "Gently add the cubed silken tofu into the simmering dashi broth and cook for two minutes.",
+      "time": "2 min"
     },
     {
       "step": 4,
-      "title": "Add Tofu and Wakame to Broth",
-      "text": "Increase the heat under the dashi broth to medium-low. Gently add the cubed silken tofu and the rehydrated wakame seaweed to the broth. Let it simmer gently for about 2-3 minutes, allowing the ingredients to warm through without boiling.",
-      "time": "3 min"
+      "title": "Incorporate Wakame",
+      "text": "Add the rehydrated wakame seaweed into the soup pot, letting it warm through evenly.",
+      "time": "2 min"
     },
     {
       "step": 5,
-      "title": "Dissolve the Miso Paste",
-      "text": "Crucially, remove the pot from the heat or reduce it to the absolute lowest setting before adding the miso. In a small bowl, scoop out 4-6 tablespoons of shiro miso paste. Ladle a small amount of the warm dashi broth into the bowl with the miso and whisk it until the miso is fully dissolved into a smooth paste. This prevents lumps and preserves the miso's delicate flavor.",
-      "time": "2 min"
+      "title": "Dissolve Miso",
+      "text": "Place the shiro miso paste in a ladle, scoop some broth into it, stir to dissolve completely, and mix back into the pot.",
+      "time": "3 min"
     },
     {
       "step": 6,
-      "title": "Combine and Serve",
-      "text": "Pour the dissolved miso mixture back into the pot with the dashi, tofu, and wakame. Stir gently to combine everything. Do not boil the soup after adding the miso, as boiling will diminish its flavor and nutritional value. Ladle the warm Shiro Miso Soup into individual serving bowls and garnish generously with thinly sliced green onions before serving immediately.",
-      "time": "2 min"
+      "title": "Garnish and Serve",
+      "text": "Remove the soup from heat immediately before it boils, ladle into bowls, top with chopped green onions, and serve hot.",
+      "time": "3 min"
     }
   ],
   "nutritionTable": {
-    "calories": "95 kcal",
-    "protein": "7g",
-    "carbs": "10g",
-    "fat": "3g",
+    "calories": "120 kcal",
+    "protein": "8g",
+    "carbs": "12g",
+    "fat": "4g",
     "fiber": "2g",
-    "sugar": "4g",
-    "sodium": "520mg",
+    "sugar": "3g",
+    "sodium": "650mg",
     "cholesterol": "0mg"
   },
   "tags": [
     "Japanese",
-    "soup",
     "authentic",
     "traditional",
-    "miso",
-    "Shiro Miso Soup Classic",
-    "vegetarian"
+    "soups",
+    "Shiro Miso Soup Classic"
   ],
   "tips": [
-    "Always dissolve miso paste in a small amount of broth separately before adding it to the main pot to ensure a smooth, lump-free soup.",
-    "Never boil miso soup after adding the miso paste. High heat destroys the beneficial probiotics and delicate flavor of the miso.",
-    "For an extra layer of umami, consider using homemade dashi made from kombu and katsuobushi (bonito flakes) instead of dashi granules."
+    "Never let white miso soup boil after adding the paste or you will destroy its delicate aroma and beneficial enzymes.",
+    "Use high quality dashi granules or make homemade kombu and bonito dashi for the best authentic flavor.",
+    "Adjust the amount of miso paste to suit your personal salt preference."
   ],
   "rating": 4.8,
   "reviews": 312,
-  "article": "Discover the comforting embrace of Japanese culinary tradition with Shiro Miso Soup Classic. This deceptively simple yet profoundly flavorful dish is more than just a soup; it's a staple, a source of warmth, and a testament to the elegant balance of Japanese cuisine. Whether you're a seasoned chef or a home cook eager to explore new flavors, mastering the art of Shiro Miso Soup Classic is a rewarding journey into the heart of Japanese comfort food. Its gentle umami, coupled with its light and nourishing qualities, makes it a perfect accompaniment to almost any meal, or a soothing standalone dish.\n\n## What is Shiro Miso Soup Classic?\nAt its core, Shiro Miso Soup Classic is a traditional Japanese soup made primarily from dashi (a savory broth) and miso paste, typically accompanied by small cubes of tofu, rehydrated wakame seaweed, and thinly sliced scallions. The \"Shiro\" in Shiro Miso refers to white miso paste, which is known for its lighter color, sweeter taste, and lower sodium content compared to darker varieties like red (aka) miso. This sweetness comes from a higher proportion of koji (a fermentation starter) and a shorter fermentation period, resulting in a milder, more delicate flavor profile that appeals to a wide range of palates.\n\nThe essence of this soup lies in the harmony of its few, high-quality ingredients. Dashi provides the foundational umami, miso paste adds depth and probiotic benefits, and the additions of tofu and wakame contribute texture and nutrition. It's a dish celebrated for its simplicity, its health benefits (rich in probiotics, protein, and minerals), and its incredible versatility. Shiro Miso Soup Classic is a daily presence in Japanese households, served at breakfast, lunch, and dinner, embodying the philosophy of wholesome, balanced eating.\n\n## Ingredients You Need\nCrafting an authentic Shiro Miso Soup Classic requires just a handful of key ingredients, each playing a vital role in its distinctive flavor and texture.\n*   **Dashi Broth:** This is the soul of miso soup. Traditionally made from kombu (dried kelp) and katsuobushi (dried bonito flakes), dashi provides a subtle yet profound umami base. For convenience, instant dashi granules are widely available and work well, though a homemade dashi will always yield the richest flavor.\n*   **Shiro Miso Paste:** This is the star ingredient. Look for a high-quality white miso paste. Its light color and sweet, mild flavor are characteristic of Shiro Miso Soup Classic. Ensure it's fresh for the best probiotic benefits and taste.\n*   **Silken Tofu:** Cubed silken tofu adds a delicate, smooth texture and a boost of protein. While silken is traditional, medium-firm tofu can also be used if you prefer a slightly chewier texture.\n*   **Dried Wakame Seaweed:** When rehydrated, wakame expands significantly, offering a soft, slightly chewy texture and a wealth of minerals. A small amount goes a long way.\n*   **Green Onions (Scallions):** Thinly sliced green onions are used as a fresh garnish, providing a mild oniony bite and a vibrant splash of color.\n\nOptional additions can include thinly sliced mushrooms (shiitake or enoki), daikon radish, or aburaage (fried tofu pouches) for added depth and texture.\n\n## Step-by-Step Instructions\nMaking Shiro Miso Soup Classic is a quick and straightforward process once you have your ingredients ready.\n\n1.  **Prepare the Dashi:** If making dashi from scratch, combine kombu and water, bring to a simmer, remove kombu, then add katsuobushi. Simmer briefly, then strain. If using instant dashi, dissolve the granules in hot water according to package directions. You'll typically need 3-4 cups of dashi for a standard batch of soup.\n2.  **Add Solid Ingredients:** Bring the dashi to a gentle simmer over medium heat. Add the cubed tofu and the rehydrated wakame seaweed (if using dried wakame, ensure it's fully rehydrated and squeezed of excess water). Simmer for 1-2 minutes, allowing the ingredients to warm through.\n3.  **Dissolve Miso Paste:** This is the most crucial step. *Turn off the heat or remove the pot from the burner.* Ladle a small amount of the hot dashi into a separate bowl or a miso strainer. Add 2-3 tablespoons of shiro miso paste to this liquid and whisk or stir until it is completely dissolved and smooth.\n4.  **Incorporate Miso into Soup:** Gently pour the dissolved miso mixture back into the main pot of dashi. Stir well to combine. It is vital not to boil the soup once the miso has been added, as high heat can destroy the beneficial probiotics in the miso and diminish its delicate flavor.\n5.  **Garnish and Serve:** Ladle the hot Shiro Miso Soup Classic into individual serving bowls. Garnish generously with thinly sliced green onions. Serve immediately and enjoy the fresh, comforting flavors.\n\n## Pro Tips for the Best Results\nAchieving the perfect bowl of Shiro Miso Soup Classic is all about paying attention to a few key details.\n\n*   **Quality Ingredients Matter:** The flavor of your soup is directly proportional to the quality of your dashi and miso. Invest in good quality shiro miso paste and, if possible, make dashi from scratch using fresh kombu and katsuobushi for an unparalleled umami depth.\n*   **Never Boil the Miso:** This cannot be stressed enough. Boiling miso soup after the paste has been added will kill the beneficial probiotics and enzymes, and significantly alter the delicate flavor profile, often making it taste harsher. Always dissolve miso off the heat and then stir it back in.\n*   **Taste and Adjust:** Miso paste varies in saltiness and intensity. Start with the recommended amount (2-3 tablespoons per 3-4 cups of dashi) and taste. Add more miso a spoonful at a time if you prefer a stronger flavor, dissolving it separately first.\n*   **Proper Tofu Prep:** If using block tofu, gently press it to remove excess water before cubing. This helps it absorb the soup's flavor better.\n*   **Serve Immediately:** Miso soup is best enjoyed fresh off the stove. The flavors are most vibrant, and the ingredients retain their best texture. Leftovers can be reheated gently, but avoid boiling.\n*   **Experiment with Garnishes:** While green onions are classic, a sprinkle of shichimi togarashi (Japanese seven-spice blend) or a few drops of sesame oil can add an interesting twist.\n\n## Serving Suggestions\nShiro Miso Soup Classic is incredibly versatile and can be enjoyed in numerous ways.\n\n*   **As a Traditional Starter:** It's the quintessential beginning to almost any Japanese meal. Serve it alongside sushi, sashimi, tempura, teriyaki, or grilled fish to cleanse the palate and prepare for the main course.\n*   **With Rice:** A simple bowl of Shiro Miso Soup Classic paired with steamed white rice is a comforting and satisfying meal in itself, especially for a light breakfast or lunch.\n*   **Accompaniment to Bento Boxes:** It perfectly complements the variety of dishes typically found in a bento box, offering a warm, liquid element that ties everything together.\n*   **Light Lunch or Dinner:** On a chilly day, a larger bowl of miso soup, perhaps with added vegetables or protein, can be a wonderfully nourishing and low-calorie light meal.\n*   **Breakfast Staple:** In Japan, miso soup is a common breakfast item, providing a gentle warmth and nutritional boost to start the day.\n\nIts mild flavor ensures it doesn't overpower other dishes, but rather enhances the overall dining experience with its subtle umami and comforting warmth.\n\n## Variations and Substitutions\nWhile the Shiro Miso Soup Classic is perfect in its traditional form, it's also wonderfully adaptable, allowing for creative variations and substitutions to suit different tastes and dietary needs.\n\n*   **Miso Type:** For a bolder, saltier flavor, you can substitute shiro miso with awase miso (a blend of red and white miso) or aka miso (red miso). Just be mindful that darker misos are stronger, so you might use less.\n*   **Dashi Variations:** For a vegetarian or vegan Shiro Miso Soup Classic, make dashi using only kombu and dried shiitake mushrooms. This creates a rich, earthy broth without any animal products.\n*   **Protein Boosts:** Enhance the soup with additional proteins. Thin slices of pork belly (tonjiru style), chicken, shrimp, or even clams (asari no miso shiru) are popular additions that transform the soup into a more substantial dish.\n*   **Vegetable Additions:** Miso soup is a fantastic vehicle for various vegetables. Try adding thinly sliced daikon radish, carrots, spinach, Napa cabbage, enoki mushrooms, or rehydrated shiitake mushrooms. Add harder vegetables earlier so they cook through.\n*   **Noodle Additions:** For a heartier meal, a small amount of udon or somen noodles can be added, turning it into a light noodle soup.\n*   **Gluten-Free:** Most miso pastes are naturally gluten-free (made from soybeans and rice koji), but always check the label. Ensure your dashi ingredients (especially instant dashi) are also certified gluten-free if needed.\n*   **Spice It Up:** A dash of chili oil or a pinch of shichimi togarashi can add a pleasant warmth and kick for those who enjoy a bit of spice.\n\nThese variations demonstrate the incredible versatility of miso soup, allowing you to customize your bowl while retaining the comforting essence of the Shiro Miso Soup Classic. Whether you stick to the classic recipe or venture into new combinations, the result is always a nourishing and delightful culinary experience.",
+  "article": "There are few dishes in the culinary world as comforting, nourishing, and deceptively simple as a traditional bowl of Japanese soup. Among the vast array of broths and stews found in Japanese cuisine, one stands out as the ultimate everyday comfort food: **Shiro Miso Soup Classic**. Whether served alongside a steaming plate of sushi, accompanying a traditional breakfast, or enjoyed on a chilly evening, this gentle and savory soup has captured the hearts and tastebuds of food lovers around the globe. \n\nIf you have ever wanted to recreate the authentic taste of a Japanese izakaya or sushi bar in your own kitchen, mastering this foundational recipe is the best place to start. Let us dive into the wonderful world of light miso broths and learn how to make it to perfection.\n\n## What is Shiro Miso Soup Classic?\n\nAt its core, **Shiro Miso Soup Classic** is a traditional Japanese soup made from a seasoned dashi broth whisked together with white miso paste. \"Shiro\" translates to \"white\" in Japanese, referring to the color of the miso paste used. White miso is fermented for a shorter period than red or dark miso, usually made from a mixture of soybeans and a higher proportion of rice. This results in a milder, sweeter, and less salty flavor profile.\n\nUnlike heavier, meat-based stews, this soup relies on the umami-rich foundation of dashi—a Japanese soup stock traditionally made from kombu (kelp) and katsuobushi (bonito flakes). The combination of the oceanic depth of the dashi and the earthy, sweet notes of the white miso creates a harmonious flavor that is soothing to the stomach and deeply satisfying. It is naturally light, vegetarian-friendly (if using a plant-based dashi), and packed with gentle probiotics and nutrients.\n\n## Ingredients You Need\n\nOne of the best things about making **Shiro Miso Soup Classic** at home is that it requires only a handful of ingredients. Because the ingredient list is so short, the quality of each component truly matters. Here is what you will need to gather before you begin:\n\n- Dashi Stock: 4 cups of water combined with either dashi powder, instant dashi packets, or homemade kombu and bonito flake stock.\n- Shiro Miso (White Miso Paste): 3 to 4 tablespoons. This is the star of the show, providing the signature sweet and savory base.\n- Silken or Soft Tofu: 1 block (about 7-8 ounces), cut into neat, bite-sized cubes.\n- Wakame Seaweed: 2 tablespoons of dried wakame flakes, which will rehydrate quickly in the hot broth.\n- Scallions (Green Onions): 2 stalks, finely sliced for a fresh, aromatic garnish.\n- Optional Add-ins: Thinly sliced shiitake mushrooms, daikon radish, or a handful of fresh spinach.\n\n## Step-by-Step Instructions\n\nPreparing a warm bowl of **Shiro Miso Soup Classic** takes less than fifteen minutes from start to finish. Follow these simple steps for a flawless result every time:\n\nStep 1: Prepare the Dashi. In a medium saucepan, bring 4 cups of water to a gentle simmer. If you are using instant dashi powder or granules, stir them directly into the hot water according to package instructions until fully dissolved. \n\nStep 2: Add the Seaweed and Tofu. Drop the dried wakame flakes and the cubed tofu directly into the simmering dashi. Let them cook gently for about 2 to 3 minutes. The wakame will expand and soften, and the tofu will warm through completely.\n\nStep 3: Lower the Heat. Turn the heat down to the lowest setting or turn it off entirely. It is crucial never to let miso soup boil after the miso has been added. Boiling destroys the delicate probiotics in the paste and can make the soup taste slightly bitter or muddy.\n\nStep 4: Dissolve the Miso. Place the 3 to 4 tablespoons of shiro miso paste into a fine-mesh strainer or small ladle. Partially submerge the strainer into the warm dashi broth, and use chopsticks or a small whisk to gently push and dissolve the paste through the strainer into the liquid. This prevents any stubborn lumps from forming.\n\nStep 5: Garnish and Serve. Ladle the hot soup into individual bowls, ensuring that each bowl gets a fair share of tofu and wakame. Sprinkle the finely sliced scallions generously over the top and serve immediately.\n\n## Pro Tips for the Best Results\n\nEven though the recipe is straightforward, a few culinary secrets can elevate your **Shiro Miso Soup Classic** from average to restaurant-quality. \n\nFirst, pay close attention to your dashi. If you have the extra time, making dashi from scratch using a strip of dried kombu and a handful of bonito flakes makes a noticeable difference in depth of flavor. If you are vegetarian or vegan, simply omit the bonito flakes and make a purely vegan kombu-shiitake dashi.\n\nSecond, never skip the straining step when adding the miso paste. Miso paste can be thick and clumpy; trying to stir it directly into the pot often leaves unblended pockets of saltiness. Using a ladle or strainer ensures a silky-smooth, uniform broth.\n\nFinally, remember the golden rule of miso: do not boil! Once the miso is incorporated into the dashi, do not return the pot to a rolling boil. Serve it piping hot right off the stove for the best taste and aroma.\n\n## Serving Suggestions\n\nA bowl of soup is wonderful on its own, but it also serves as the ultimate side dish for a wide variety of Japanese meals. To create a traditional Japanese breakfast or dinner set, serve your soup alongside a bowl of steamed Japanese short-grain rice, a grilled fish fillet like salmon or mackerel, and a side of pickled vegetables (tsukemono).\n\nIt is also the quintessential companion to sushi nights, bento boxes, or simple noodle dishes. Because it is light and aids in digestion, sipping a warm cup of this broth before or during a meal helps prepare the palate for the flavors to come.\n\n## Variations and Substitutions\n\nWhile the traditional recipe is a timeless classic, part of the joy of cooking is making a dish your own. Feel free to customize your bowl based on what you have in your refrigerator or what is currently in season.\n\nIf you want a heartier stew, you can add root vegetables like thinly sliced daikon radish, carrots, or kabocha squash to the dashi at the very beginning so they have time to soften. Leafy greens like baby spinach, napa cabbage, or mizuna can be tossed in just before serving for an extra boost of vitamins. \n\nFor protein variations, you can swap out the tofu for thin strips of aburaage (fried tofu pouches) or even small clams, which impart a wonderful seafood sweetness to the broth. No matter how you choose to adapt it, mastering the art of this comforting Japanese soup will reward you with a quick, healthy, and deeply satisfying dish that you will find yourself craving again and again.",
   "jsonLdSchema": {
     "@context": "https://schema.org",
     "@type": "Recipe",
     "name": "Shiro Miso Soup Classic",
     "description": "Learn how to make authentic Shiro Miso Soup Classic. This easy Japanese recipe includes step-by-step instructions, tips, and serving ideas.",
     "image": [
-      "https://images.unsplash.com/photo-1680137248903-7af5d51a3350?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxTaGlybyUyME1pc28lMjBTb3VwJTIwSmFwYW5lc2UlMjBkaXNoJTIwdHJhZGl0aW9uYWx8ZW58MHwwfHx8MTc5NTE3OTY3OXww&ixlib=rb-4.1.0&q=85",
-      "https://images.unsplash.com/photo-1763470260582-894ae15f43bb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxTaGlybyUyME1pc28lMjBTb3VwJTIwSmFwYW5lc2UlMjBkaXNoJTIwdHJhZGl0aW9uYWx8ZW58MHwwfHx8MTc5NTE3OTY3OXww&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1680137248903-7af5d51a3350?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxTaGlybyUyME1pc28lMjBTb3VwJTIwSmFwYW5lc2UlMjBkaXNoJTIwdHJhZGl0aW9uYWx8ZW58MHwwfHx8MTc5NjcwNjA2NXww&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1763470260582-894ae15f43bb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxTaGlybyUyME1pc28lMjBTb3VwJTIwSmFwYW5lc2UlMjBkaXNoJTIwdHJhZGl0aW9uYWx8ZW58MHwwfHx8MTc5NjcwNjA2NXww&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "author": {
       "@type": "Organization",
       "name": "FoodHive World"
     },
-    "datePublished": "2026-11-20T13:02:33.526Z",
+    "datePublished": "2026-12-08T05:01:15.332Z",
     "prepTime": "PT20M",
-    "cookTime": "PT15M",
-    "totalTime": "PT35M",
+    "cookTime": "PT35M",
+    "totalTime": "PT55M",
     "recipeYield": "4 servings",
     "recipeCategory": "Soups and Stews",
     "recipeCuisine": "Japanese",
@@ -179,48 +172,47 @@
     },
     "nutrition": {
       "@type": "NutritionInformation",
-      "calories": "95 kcal"
+      "calories": "120 kcal"
     },
     "recipeIngredient": [
-      "4 cups Water",
-      "2 tsp Dashi granules (hondashi)",
-      "4-6 tbsp Shiro miso paste (white miso)",
-      "1 block (12-14 oz) Silken tofu",
-      "2 tbsp Dried wakame seaweed",
+      "4 cups Dashi broth",
+      "3 tablespoons Shiro white miso paste",
+      "1 cup Silken tofu",
+      "2 tablespoons Wakame seaweed",
       "2 stalks Green onions"
     ],
     "recipeInstructions": [
       {
         "@type": "HowToStep",
-        "name": "Prepare the Dashi Broth",
-        "text": "In a medium pot, bring 4 cups of water to a gentle boil. Reduce heat to low and add 2 teaspoons of dashi granules. Stir until the granules are fully dissolved, creating a flavorful dashi broth. Keep the broth warm over very low heat, ensuring it does not boil aggressively."
+        "name": "Prepare the Dashi",
+        "text": "Bring the dashi broth to a gentle simmer in a medium saucepan over medium heat."
       },
       {
         "@type": "HowToStep",
-        "name": "Rehydrate Wakame",
-        "text": "While the dashi is warming, place 2 tablespoons of dried wakame seaweed in a small bowl. Cover with cold water and let it rehydrate for about 5 minutes. Once softened, drain the water thoroughly and gently squeeze out any excess moisture from the wakame. Set aside."
+        "name": "Rehydrate Seaweed",
+        "text": "Soak the dried wakame seaweed in a small bowl of warm water until soft, then drain thoroughly."
       },
       {
         "@type": "HowToStep",
-        "name": "Prepare the Tofu",
-        "text": "Carefully open the block of silken tofu and drain any excess water. Using a sharp knife, cut the tofu into small, uniform cubes, approximately 1/2 inch in size. Be gentle as silken tofu is very delicate and can break apart easily. Set the cubed tofu aside."
+        "name": "Add Tofu",
+        "text": "Gently add the cubed silken tofu into the simmering dashi broth and cook for two minutes."
       },
       {
         "@type": "HowToStep",
-        "name": "Add Tofu and Wakame to Broth",
-        "text": "Increase the heat under the dashi broth to medium-low. Gently add the cubed silken tofu and the rehydrated wakame seaweed to the broth. Let it simmer gently for about 2-3 minutes, allowing the ingredients to warm through without boiling."
+        "name": "Incorporate Wakame",
+        "text": "Add the rehydrated wakame seaweed into the soup pot, letting it warm through evenly."
       },
       {
         "@type": "HowToStep",
-        "name": "Dissolve the Miso Paste",
-        "text": "Crucially, remove the pot from the heat or reduce it to the absolute lowest setting before adding the miso. In a small bowl, scoop out 4-6 tablespoons of shiro miso paste. Ladle a small amount of the warm dashi broth into the bowl with the miso and whisk it until the miso is fully dissolved into a smooth paste. This prevents lumps and preserves the miso's delicate flavor."
+        "name": "Dissolve Miso",
+        "text": "Place the shiro miso paste in a ladle, scoop some broth into it, stir to dissolve completely, and mix back into the pot."
       },
       {
         "@type": "HowToStep",
-        "name": "Combine and Serve",
-        "text": "Pour the dissolved miso mixture back into the pot with the dashi, tofu, and wakame. Stir gently to combine everything. Do not boil the soup after adding the miso, as boiling will diminish its flavor and nutritional value. Ladle the warm Shiro Miso Soup into individual serving bowls and garnish generously with thinly sliced green onions before serving immediately."
+        "name": "Garnish and Serve",
+        "text": "Remove the soup from heat immediately before it boils, ladle into bowls, top with chopped green onions, and serve hot."
       }
     ]
   },
-  "publishedAt": "2026-11-20T13:02:33.526Z"
+  "publishedAt": "2026-12-08T05:01:15.332Z"
 }
