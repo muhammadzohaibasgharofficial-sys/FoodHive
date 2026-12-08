@@ -46,152 +46,147 @@
     ]
   },
   "prepTime": "30 min",
-  "cookTime": "4 hours",
-  "totalTime": "4 hours 30 min",
+  "cookTime": "240 min",
+  "totalTime": "270 min",
   "servings": 8,
-  "difficulty": "Medium",
+  "difficulty": "Hard",
   "cuisine": "Middle Eastern",
-  "image1": "https://images.unsplash.com/photo-1777716003985-68fed08d0c7e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBMYW1iJTIwT3V6aSUyMFdob2xlJTIwTWlkZGxlJTIwRWFzdGVybiUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk2MjI3MjU5fDA&ixlib=rb-4.1.0&q=85",
-  "image2": "https://images.unsplash.com/photo-1642783944285-b33b18ef6c3b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxhdXRoZW50aWMlMjBMYW1iJTIwT3V6aSUyMFdob2xlJTIwTWlkZGxlJTIwRWFzdGVybiUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk2MjI3MjU5fDA&ixlib=rb-4.1.0&q=80&w=1080",
-  "description": "Lamb Ouzi Whole Slow Roasted is a masterpiece of Middle Eastern cuisine featuring incredibly tender meat infused with aromatic spices. Served over seasoned rice and garnished with nuts, it makes a breathtaking centerpiece for any gathering.",
+  "image1": "https://images.unsplash.com/photo-1777716003985-68fed08d0c7e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBMYW1iJTIwT3V6aSUyMFdob2xlJTIwTWlkZGxlJTIwRWFzdGVybiUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk2NzU4Mjg4fDA&ixlib=rb-4.1.0&q=85",
+  "image2": "https://images.unsplash.com/photo-1642783944285-b33b18ef6c3b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxhdXRoZW50aWMlMjBMYW1iJTIwT3V6aSUyMFdob2xlJTIwTWlkZGxlJTIwRWFzdGVybiUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk2NzU4Mjg4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "description": "Lamb Ouzi Whole Slow Roasted is a majestic centerpiece of Middle Eastern cuisine featuring tender meat resting on aromatic spiced rice. Slow roasted to absolute perfection with traditional warm spices, it brings magnificent flavor and tradition to your table.",
   "ingredients": [
     {
-      "item": "Whole lamb shoulder or leg",
+      "item": "Whole lamb shoulder or small lamb",
       "amount": "1 whole",
       "notes": "cleaned and trimmed"
     },
     {
+      "item": "Basmati rice",
+      "amount": "4 cups",
+      "notes": "rinsed and soaked"
+    },
+    {
       "item": "Olive oil",
-      "amount": "4 tbsp",
-      "notes": "extra virgin"
+      "amount": "1/2 cup",
+      "notes": "for rubbing"
     },
     {
       "item": "Baharat spice blend",
-      "amount": "2 tbsp",
-      "notes": "Middle Eastern seven spice"
+      "amount": "3 tablespoons",
+      "notes": "Middle Eastern spice mix"
     },
     {
-      "item": "Ground cumin",
-      "amount": "1 tbsp",
-      "notes": "freshly ground"
+      "item": "Cinnamon",
+      "amount": "1 tablespoon",
+      "notes": "ground"
     },
     {
-      "item": "Ground coriander",
-      "amount": "1 tbsp",
-      "notes": "aromatic"
-    },
-    {
-      "item": "Turmeric",
-      "amount": "1 tsp",
-      "notes": "for color and warmth"
+      "item": "Cardamom",
+      "amount": "1 tablespoon",
+      "notes": "ground"
     },
     {
       "item": "Salt",
-      "amount": "2 tbsp",
-      "notes": "coarse sea salt"
+      "amount": "2 tablespoons",
+      "notes": "to taste"
     },
     {
       "item": "Black pepper",
-      "amount": "1 tbsp",
-      "notes": "freshly cracked"
-    },
-    {
-      "item": "Garlic paste",
-      "amount": "2 tbsp",
-      "notes": "fresh garlic"
-    },
-    {
-      "item": "Basmati rice",
-      "amount": "3 cups",
-      "notes": "rinsed and soaked"
+      "amount": "1 tablespoon",
+      "notes": "freshly ground"
     },
     {
       "item": "Mixed nuts",
       "amount": "1 cup",
       "notes": "almonds, cashews, and pine nuts for garnish"
+    },
+    {
+      "item": "Ghee",
+      "amount": "4 tablespoons",
+      "notes": "for toasting nuts and rice"
     }
   ],
   "instructions": [
     {
       "step": 1,
-      "title": "Prepare the Spice Rub",
-      "text": "In a small mixing bowl combine olive oil baharat spice cumin coriander turmeric salt black pepper and garlic paste to form a smooth fragrant paste.",
-      "time": "5 min"
+      "title": "Prepare the Lamb Rub",
+      "text": "In a small bowl combine olive oil, baharat, cinnamon, cardamom, salt, and black pepper to form a rich aromatic paste.",
+      "time": "10 min"
     },
     {
       "step": 2,
       "title": "Season the Lamb",
-      "text": "Rub the spice mixture thoroughly all over the whole lamb ensuring every inch is well coated for maximum flavor absorption during roasting.",
-      "time": "10 min"
-    },
-    {
-      "step": 3,
-      "title": "Initial Roast",
-      "text": "Preheat your oven to 350 degrees Fahrenheit. Place the seasoned lamb in a large roasting pan and cover tightly with heavy duty aluminum foil.",
+      "text": "Rub the spice paste thoroughly all over the whole lamb, making sure every inch is well coated and deeply massaged.",
       "time": "15 min"
     },
     {
-      "step": 4,
-      "title": "Slow Roast",
-      "text": "Transfer the covered roasting pan to the oven and let the lamb slow roast for approximately 3 and a half hours until the meat is fall apart tender.",
-      "time": "3 hours 30 min"
+      "step": 3,
+      "title": "Slow Roast the Lamb",
+      "text": "Preheat your oven to 160 degrees Celsius. Place the lamb in a large roasting pan, cover tightly with heavy duty foil, and roast slowly for several hours until the meat falls off the bone.",
+      "time": "220 min"
     },
     {
-      "step": 5,
-      "title": "Brown the Crust",
-      "text": "Remove the foil during the last 30 minutes of cooking to allow the outer skin and spices to caramelize and form a delicious golden crust.",
+      "step": 4,
+      "title": "Cook the Spiced Rice",
+      "text": "While the lamb roasts, melt ghee in a large pot, sauté the soaked basmati rice with broth and gentle spices until fluffy and cooked through.",
       "time": "30 min"
     },
     {
+      "step": 5,
+      "title": "Toast the Garnish",
+      "text": "In a separate pan, toast the almonds, cashews, and pine nuts in a spoonful of ghee until golden brown and fragrant.",
+      "time": "5 min"
+    },
+    {
       "step": 6,
-      "title": "Garnish and Serve",
-      "text": "Serve the tender roasted lamb over a bed of fragrant spiced rice and top with lightly toasted almonds cashews and pine nuts.",
+      "title": "Assemble and Serve",
+      "text": "Mound the aromatic rice on a large serving platter, place the tender slow roasted lamb on top, and garnish generously with toasted nuts and fresh herbs.",
       "time": "10 min"
     }
   ],
   "nutritionTable": {
     "calories": "650 kcal",
     "protein": "42g",
-    "carbs": "45g",
-    "fat": "34g",
+    "carbs": "55g",
+    "fat": "28g",
     "fiber": "3g",
     "sugar": "2g",
     "sodium": "780mg",
-    "cholesterol": "120mg"
+    "cholesterol": "110mg"
   },
   "tags": [
-    "Middle Eastern",
     "Middle Eastern",
     "authentic",
     "traditional",
     "dinner",
-    "Lamb Ouzi Whole Slow Roasted"
+    "Lamb Ouzi Whole Slow Roasted",
+    "lamb"
   ],
   "tips": [
-    "Marinate the lamb for at least 4 hours or overnight in the refrigerator for deeper flavor penetration.",
-    "Always use aged Basmati rice for the best texture and aroma when pairing with roasted meats.",
-    "Toast the nuts in a little ghee or butter rather than oil for a richer traditional flavor."
+    "Cover the roasting pan tightly with multiple layers of foil to lock in all the natural moisture and juices.",
+    "Use authentic Middle Eastern Baharat spice blend for the most traditional and rich flavor profile.",
+    "Rest the lamb for at least twenty minutes before serving to ensure the meat stays succulent."
   ],
   "rating": 4.9,
-  "reviews": 418,
-  "article": "If you are looking for a show-stopping centerpiece for your next dinner party, holiday gathering, or family feast, look no further than Lamb Ouzi Whole Slow Roasted. This traditional Middle Eastern delicacy is the ultimate expression of hospitality and culinary artistry. Known for its melt-in-your-mouth tenderness and an intoxicating blend of warm, aromatic spices, this dish transforms a humble cut of meat into an unforgettable dining experience. \n\nBringing authentic Middle Eastern cuisine into your home might seem daunting at first, but with a little patience and the right techniques, you can master this magnificent dish. Here is everything you need to know to create the ultimate slow-roasted feast.\n\n## What is Lamb Ouzi Whole Slow Roasted?\n\nAt its heart, Lamb Ouzi (also spelled kuzhi) is a traditional Middle Eastern dish originating from the Levant and Gulf regions. It traditionally features a whole lamb or a large bone-in shoulder/leg slow-roasted for hours until the meat practically falls off the bone. \n\nThe preparation of Lamb Ouzi Whole Slow Roasted is deeply rooted in Bedouin culture, where meat was historically slow-cooked in underground pit ovens called \"zarb.\" Modern home kitchens replicate this ancient method using a heavy-duty oven, wrapping the meat tightly in layers of parchment paper and aluminum foil to lock in all the natural juices. The meat is typically served over a bed of spiced rice—often mixed with minced meat, peas, and toasted nuts—creating a complete, deeply satisfying meal that feeds a crowd.\n\n## Ingredients You Need\n\nTo achieve that authentic, rich Middle Eastern flavor profile, you will need a combination of warming spices, aromatics, and fats. Here is your shopping list for the ultimate Lamb Ouzi Whole Slow Roasted recipe:\n\nThe Meat:\n- 1 whole bone-in lamb shoulder or leg (about 6 to 8 pounds), scored deeply to allow spices to penetrate.\n\nThe Spice Rub and Marinade:\n- 1/4 cup extra virgin olive oil\n- 4 tablespoons tomato paste\n- 4 tablespoons plain yogurt (to help tenderize the meat)\n- 6 cloves garlic, minced\n- 2 tablespoons grated fresh ginger\n- 2 tablespoons ground cumin\n- 2 tablespoons ground coriander\n- 1 tablespoon sweet paprika\n- 1 tablespoon ground cinnamon\n- 1 tablespoon ground cardamom\n- 1 teaspoon ground cloves\n- 1 teaspoon freshly grated nutmeg\n- Salt and freshly cracked black pepper, to taste\n\nFor the Roasting Process:\n- 2 large onions, thick-sliced\n- 1 whole head of garlic, halved horizontally\n- 4 bay leaves\n- 2 cups low-sodium chicken or beef broth\n\nFor Serving (Spiced Rice):\n- 3 cups long-grain Basmati rice, rinsed and soaked\n- 1 lb ground lamb or beef (optional)\n- 1 cup mixed frozen peas and carrots\n- 1/2 cup raw almonds, cashews, and pine nuts\n- Ghee or butter for cooking\n\n## Step-by-Step Instructions\n\nPatience is the secret ingredient when making Lamb Ouzi Whole Slow Roasted. Follow these steps for culinary success:\n\nStep 1: Prep the Marinade\nIn a large mixing bowl, combine the olive oil, tomato paste, yogurt, minced garlic, ginger, and all the dry spices (cumin, coriander, paprika, cinnamon, cardamom, cloves, nutmeg, salt, and pepper). Stir thoroughly until a thick, fragrant paste forms.\n\nStep 2: Massage the Lamb\nPat the lamb completely dry with paper towels. Place it on a large roasting pan or baking sheet. Using a sharp knife, make deep cuts into the flesh, ensuring you don't pierce all the way through to the other side. Generously rub the spice paste all over the lamb, working it deeply into the cuts and crevices. Cover and refrigerate for at least 4 hours, or ideally overnight, to let the flavors develop.\n\nStep 3: Wrap for the Slow Roasting\nPreheat your oven to 325°F (165°C). Scatter the sliced onions, halved garlic head, and bay leaves across the bottom of a large, deep roasting pan. Place the marinated lamb on top of the aromatics. Pour the broth around the edges of the pan. Cover the pan tightly with a double layer of parchment paper, followed by a tight seal of heavy-duty aluminum foil. This creates a steam-tent that keeps the meat exceptionally moist.\n\nStep 4: The Long Bake\nPlace the covered pan into the preheated oven. Cook your Lamb Ouzi Whole Slow Roasted for approximately 4 to 5 hours. Avoid opening the foil during the first 3 hours. You will know it is ready when the meat easily pulls away from the bone with a fork.\n\nStep 5: Brown and Crisp\nCarefully remove the foil and parchment paper. Baste the lamb with the pan juices. Turn your oven to the broiler setting (or raise the temperature to 425°F) and broil for 8 to 10 minutes, watching closely, until the exterior develops a gorgeous, caramelized crust. Let the meat rest for 15 minutes before carving.\n\n## Pro Tips for the Best Results\n\n- Don't Skip the Acid: The yogurt and tomato paste in the marinade do more than add flavor; the natural acids help tenderize the tough muscle fibers of the lamb during the long roasting process.\n- Seal Tightly: Steam is your best friend here. Make sure there are no gaps in your aluminum foil wrap, or the precious moisture will escape, leading to dry meat.\n- Save the Pan Juices: Strain the liquid left at the bottom of the roasting pan. Skim off the excess fat and use the remaining concentrated jus to drizzle over the carved meat and rice for an extra flavor boost.\n\n## Serving Suggestions\n\nPresentation is everything when serving Lamb Ouzi Whole Slow Roasted. Pile a massive mound of fragrant Basmati rice—cooked with warm spices, minced meat, and peas—onto a large serving platter. Nestling the tender, juicy chunks of roasted lamb directly on top of the rice creates an impressive visual impact. \n\nGarnish the platter generously with toasted pine nuts, slivered almonds, and fresh chopped parsley or cilantro. Serve alongside cool cucumber yogurt dip (tzatziki), a crisp chopped Arabic salad, and warm flatbread to round out the feast.\n\n## Variations and Substitutions\n\nWhile traditional recipes call for specific cuts, you can easily adapt this dish to fit your needs. If a whole lamb is too large, a bone-in shoulder or leg delivers the exact same flavor profile. If you prefer a leaner meat profile, a leg of lamb works wonderfully, though the shoulder offers more inherent fat and moisture. For a completely nut-free version, simply omit the toasted nuts and replace them with roasted chickpeas for a delightful crunch. Enjoy bringing the authentic tastes of the Middle East to your dining table!",
+  "reviews": 425,
+  "article": "Bring the rich, aromatic flavors of the Middle East straight to your dining table with a showstopping culinary masterpiece. If you are searching for a centerpiece dish that combines incredible tenderness with deeply aromatic spices, look no further than **Lamb Ouzi Whole Slow Roasted**. This traditional feast is more than just a meal; it is an experience, deeply rooted in centuries of hospitality, celebration, and culinary heritage. Whether you are hosting a grand family gathering, celebrating a holiday, or simply looking to master a legendary recipe, learning how to prepare **Lamb Ouzi Whole Slow Roasted** will elevate your cooking to entirely new heights.\n\n## What is Lamb Ouzi Whole Slow Roasted?\n\nAt its core, Ouzi is a beloved dish across the Levant and the broader Middle East, traditionally featuring slow-cooked meat—often lamb—served over a bed of spiced rice and nuts. When prepared as a whole animal or a large bone-in shoulder and leg cuts, **Lamb Ouzi Whole Slow Roasted** transforms into a magnificent feast. The slow-roasting process is the true secret behind the magic. By cooking the meat at a low temperature for several hours, the collagen breaks down completely, resulting in meat so tender it literally melts in your mouth. \n\nHistorically, ouzi was cooked in underground earth ovens, capturing a smoky, deeply caramelized flavor. Today, you can easily replicate these incredible results in your home oven using foil wrapping techniques or a heavy-duty roasting pan. The combination of warming spices like cinnamon, cardamom, nutmeg, and cloves creates an irresistible aroma that fills your home while it cooks, promising an unforgettable dining experience for everyone at your table.\n\n## Ingredients You Need\n\nTo achieve the authentic flavor profile of a traditional **Lamb Ouzi Whole Slow Roasted**, you will need a combination of a quality cut of meat, a fragrant spice rub, and a flavorful rice base. \n\nFor the Lamb:\n- A whole bone-in lamb shoulder or leg (or a combination), weighing about 6 to 8 pounds.\n- 1/4 cup olive oil\n- 4 cloves of garlic, minced\n- 1 tablespoon tomato paste\n- 2 teaspoons ground cumin\n- 2 teaspoons ground coriander\n- 1 teaspoon ground cinnamon\n- 1 teaspoon ground cardamom\n- 1 teaspoon smoked paprika\n- 1/2 teaspoon ground cloves\n- Salt and freshly cracked black pepper to taste\n\nFor the Spiced Rice and Garnish:\n- 3 cups long-grain Basmati rice, rinsed and soaked\n- 2 tablespoons ghee or butter\n- 1 large onion, finely chopped\n- 1 pound ground beef or lamb (optional, for a richer rice layer)\n- 1 tablespoon Ouzi spice mix (a pinch of cinnamon, cardamom, and nutmeg)\n- 4 cups warm chicken or vegetable broth\n- A mix of toasted pine nuts, slivered almonds, and cashews for garnish\n- Fresh chopped parsley and pomegranate arils for a vibrant pop of color\n\n## Step-by-Step Instructions\n\nCreating this magnificent feast requires a bit of patience, but the steps are surprisingly straightforward. \n\nStep 1: Prep the Marinade and Meat\nIn a small bowl, whisk together the olive oil, minced garlic, tomato paste, cumin, coriander, cinnamon, cardamom, smoked paprika, cloves, salt, and pepper to form a thick, fragrant paste. Pat the lamb completely dry with paper towels. Generously rub the spice paste all over the meat, working it into every nook and cranny. Cover and let it marinate in the refrigerator for at least 4 hours, or preferably overnight, to allow the flavors to penetrate deeply.\n\nStep 2: Slow Roast",
   "jsonLdSchema": {
     "@context": "https://schema.org",
     "@type": "Recipe",
     "name": "Lamb Ouzi Whole Slow Roasted",
     "description": "Learn how to make authentic Lamb Ouzi Whole Slow Roasted. This easy Middle Eastern recipe includes step-by-step instructions, tips, and serving ideas.",
     "image": [
-      "https://images.unsplash.com/photo-1777716003985-68fed08d0c7e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBMYW1iJTIwT3V6aSUyMFdob2xlJTIwTWlkZGxlJTIwRWFzdGVybiUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk2MjI3MjU5fDA&ixlib=rb-4.1.0&q=85",
-      "https://images.unsplash.com/photo-1642783944285-b33b18ef6c3b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxhdXRoZW50aWMlMjBMYW1iJTIwT3V6aSUyMFdob2xlJTIwTWlkZGxlJTIwRWFzdGVybiUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk2MjI3MjU5fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1777716003985-68fed08d0c7e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBMYW1iJTIwT3V6aSUyMFdob2xlJTIwTWlkZGxlJTIwRWFzdGVybiUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk2NzU4Mjg4fDA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1642783944285-b33b18ef6c3b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxhdXRoZW50aWMlMjBMYW1iJTIwT3V6aSUyMFdob2xlJTIwTWlkZGxlJTIwRWFzdGVybiUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk2NzU4Mjg4fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "author": {
       "@type": "Organization",
       "name": "FoodHive World"
     },
-    "datePublished": "2026-12-02T16:02:15.864Z",
+    "datePublished": "2026-12-08T19:31:51.751Z",
     "prepTime": "PT30M",
-    "cookTime": "PT4M",
-    "totalTime": "PT4M",
+    "cookTime": "PT240M",
+    "totalTime": "PT270M",
     "recipeYield": "8 servings",
     "recipeCategory": "Dinner Recipes",
     "recipeCuisine": "Middle Eastern",
@@ -206,50 +201,49 @@
       "calories": "650 kcal"
     },
     "recipeIngredient": [
-      "1 whole Whole lamb shoulder or leg",
-      "4 tbsp Olive oil",
-      "2 tbsp Baharat spice blend",
-      "1 tbsp Ground cumin",
-      "1 tbsp Ground coriander",
-      "1 tsp Turmeric",
-      "2 tbsp Salt",
-      "1 tbsp Black pepper",
-      "2 tbsp Garlic paste",
-      "3 cups Basmati rice",
-      "1 cup Mixed nuts"
+      "1 whole Whole lamb shoulder or small lamb",
+      "4 cups Basmati rice",
+      "1/2 cup Olive oil",
+      "3 tablespoons Baharat spice blend",
+      "1 tablespoon Cinnamon",
+      "1 tablespoon Cardamom",
+      "2 tablespoons Salt",
+      "1 tablespoon Black pepper",
+      "1 cup Mixed nuts",
+      "4 tablespoons Ghee"
     ],
     "recipeInstructions": [
       {
         "@type": "HowToStep",
-        "name": "Prepare the Spice Rub",
-        "text": "In a small mixing bowl combine olive oil baharat spice cumin coriander turmeric salt black pepper and garlic paste to form a smooth fragrant paste."
+        "name": "Prepare the Lamb Rub",
+        "text": "In a small bowl combine olive oil, baharat, cinnamon, cardamom, salt, and black pepper to form a rich aromatic paste."
       },
       {
         "@type": "HowToStep",
         "name": "Season the Lamb",
-        "text": "Rub the spice mixture thoroughly all over the whole lamb ensuring every inch is well coated for maximum flavor absorption during roasting."
+        "text": "Rub the spice paste thoroughly all over the whole lamb, making sure every inch is well coated and deeply massaged."
       },
       {
         "@type": "HowToStep",
-        "name": "Initial Roast",
-        "text": "Preheat your oven to 350 degrees Fahrenheit. Place the seasoned lamb in a large roasting pan and cover tightly with heavy duty aluminum foil."
+        "name": "Slow Roast the Lamb",
+        "text": "Preheat your oven to 160 degrees Celsius. Place the lamb in a large roasting pan, cover tightly with heavy duty foil, and roast slowly for several hours until the meat falls off the bone."
       },
       {
         "@type": "HowToStep",
-        "name": "Slow Roast",
-        "text": "Transfer the covered roasting pan to the oven and let the lamb slow roast for approximately 3 and a half hours until the meat is fall apart tender."
+        "name": "Cook the Spiced Rice",
+        "text": "While the lamb roasts, melt ghee in a large pot, sauté the soaked basmati rice with broth and gentle spices until fluffy and cooked through."
       },
       {
         "@type": "HowToStep",
-        "name": "Brown the Crust",
-        "text": "Remove the foil during the last 30 minutes of cooking to allow the outer skin and spices to caramelize and form a delicious golden crust."
+        "name": "Toast the Garnish",
+        "text": "In a separate pan, toast the almonds, cashews, and pine nuts in a spoonful of ghee until golden brown and fragrant."
       },
       {
         "@type": "HowToStep",
-        "name": "Garnish and Serve",
-        "text": "Serve the tender roasted lamb over a bed of fragrant spiced rice and top with lightly toasted almonds cashews and pine nuts."
+        "name": "Assemble and Serve",
+        "text": "Mound the aromatic rice on a large serving platter, place the tender slow roasted lamb on top, and garnish generously with toasted nuts and fresh herbs."
       }
     ]
   },
-  "publishedAt": "2026-12-02T16:02:15.864Z"
+  "publishedAt": "2026-12-08T19:31:51.752Z"
 }
