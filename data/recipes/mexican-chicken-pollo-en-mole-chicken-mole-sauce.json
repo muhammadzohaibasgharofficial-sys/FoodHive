@@ -51,147 +51,82 @@
   "servings": 4,
   "difficulty": "Medium",
   "cuisine": "Mexican",
-  "image1": "https://images.unsplash.com/photo-1584208632869-05fa2b2a5934?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxQb2xsbyUyMGVuJTIwTW9sZSUyME1leGljYW4lMjBkaXNoJTIwdHJhZGl0aW9uYWx8ZW58MHwwfHx8MTc5NjE3MzI2OHww&ixlib=rb-4.1.0&q=85",
-  "image2": "https://images.unsplash.com/photo-1722239319419-915885c73213?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxQb2xsbyUyMGVuJTIwTW9sZSUyME1leGljYW4lMjBkaXNoJTIwdHJhZGl0aW9uYWx8ZW58MHwwfHx8MTc5NjE3MzI2OHww&ixlib=rb-4.1.0&q=80&w=1080",
-  "description": "Pollo en Mole is a true jewel of Mexican cuisine, a rich and complex sauce with a harmonious blend of chiles, spices, nuts, and a hint of chocolate. This traditional dish features tender chicken bathed in the deep, flavorful mole, creating an unforgettable culinary experience for your family and friends. It is a labor of love that rewards you with an explosion of authentic Mexican flavors.",
+  "image1": "https://images.unsplash.com/photo-1584208632869-05fa2b2a5934?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxQb2xsbyUyMGVuJTIwTW9sZSUyME1leGljYW4lMjBkaXNoJTIwdHJhZGl0aW9uYWx8ZW58MHwwfHx8MTc5Njk4MTQwOHww&ixlib=rb-4.1.0&q=85",
+  "image2": "https://images.unsplash.com/photo-1722239319419-915885c73213?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxQb2xsbyUyMGVuJTIwTW9sZSUyME1leGljYW4lMjBkaXNoJTIwdHJhZGl0aW9uYWx8ZW58MHwwfHx8MTc5Njk4MTQwOHww&ixlib=rb-4.1.0&q=80&w=1080",
+  "description": "Pollo en Mole Chicken Mole Sauce is a masterpiece of Mexican cuisine featuring tender chicken bathed in a rich, savory, and subtly sweet chocolate-chili sauce. This traditional dish brings deep, complex flavors straight to your family table.",
   "ingredients": [
     {
-      "item": "Chicken pieces",
-      "amount": "4 bone-in, skin-on",
-      "notes": "thighs or drumsticks"
+      "item": "chicken pieces",
+      "amount": "4 lbs",
+      "notes": "bone-in, skin-on thighs and drumsticks"
     },
     {
-      "item": "Ancho chiles",
-      "amount": "3 dried",
-      "notes": "stems and seeds removed"
+      "item": "mole paste",
+      "amount": "1 jar",
+      "notes": "good quality traditional Mexican mole paste"
     },
     {
-      "item": "Guajillo chiles",
-      "amount": "2 dried",
-      "notes": "stems and seeds removed"
+      "item": "chicken broth",
+      "amount": "3 cups",
+      "notes": "low sodium preferred"
     },
     {
-      "item": "Tomatoes",
-      "amount": "2 medium",
-      "notes": "quartered"
-    },
-    {
-      "item": "Tomatillos",
-      "amount": "3 small",
-      "notes": "husks removed, halved"
-    },
-    {
-      "item": "White onion",
-      "amount": "1/2 medium",
-      "notes": "roughly chopped"
-    },
-    {
-      "item": "Garlic cloves",
-      "amount": "3",
-      "notes": "peeled"
-    },
-    {
-      "item": "Almonds",
-      "amount": "1/4 cup",
-      "notes": "blanched"
-    },
-    {
-      "item": "Peanuts",
-      "amount": "1/4 cup",
-      "notes": "unsalted, roasted"
-    },
-    {
-      "item": "Sesame seeds",
+      "item": "vegetable oil",
       "amount": "2 tablespoons",
-      "notes": "toasted"
+      "notes": "for searing"
     },
     {
-      "item": "Raisins",
-      "amount": "2 tablespoons",
-      "notes": "dark"
+      "item": "sesame seeds",
+      "amount": "1 tablespoon",
+      "notes": "toasted, for garnish"
     },
     {
-      "item": "Mexican chocolate",
-      "amount": "1 ounce tablet",
-      "notes": "such as Ibarra or Abuelita"
+      "item": "onion",
+      "amount": "1 medium",
+      "notes": "chopped"
     },
     {
-      "item": "Chicken broth",
-      "amount": "4 cups",
-      "notes": "or water"
-    },
-    {
-      "item": "Lard or vegetable oil",
-      "amount": "2 tablespoons",
-      "notes": "for frying"
-    },
-    {
-      "item": "Cinnamon stick",
-      "amount": "1 inch piece",
-      "notes": ""
-    },
-    {
-      "item": "Cloves",
-      "amount": "2 whole",
-      "notes": ""
-    },
-    {
-      "item": "Black peppercorns",
-      "amount": "5 whole",
-      "notes": ""
-    },
-    {
-      "item": "Cumin",
-      "amount": "1/2 teaspoon",
-      "notes": "ground"
-    },
-    {
-      "item": "Salt",
-      "amount": "to taste",
-      "notes": ""
-    },
-    {
-      "item": "Sugar",
-      "amount": "1 teaspoon",
-      "notes": "optional"
+      "item": "garlic cloves",
+      "amount": "3 cloves",
+      "notes": "minced"
     }
   ],
   "instructions": [
     {
       "step": 1,
-      "title": "Prepare the Chicken",
-      "text": "Place the chicken pieces in a large pot with 2 cups of chicken broth or water. Add a pinch of salt. Bring to a boil, then reduce heat and simmer for 20 minutes, or until cooked through. Reserve the cooking liquid. Once cooled slightly, remove chicken from bones and shred or keep whole, as preferred.",
-      "time": "20 min"
+      "title": "Sear the Chicken",
+      "text": "Heat vegetable oil in a large heavy-bottomed pot over medium-high heat. Season the chicken pieces with salt and sear until golden brown on all sides.",
+      "time": "10 min"
     },
     {
       "step": 2,
-      "title": "Prepare the Chiles",
-      "text": "Lightly toast the dried ancho and guajillo chiles in a dry skillet over medium heat for 1-2 minutes until fragrant, being careful not to burn them. Transfer to a bowl, cover with hot water, and let them rehydrate for 15-20 minutes until softened. Drain and set aside.",
-      "time": "15 min"
+      "title": "Sauté Aromatics",
+      "text": "Remove the chicken from the pot. In the same pot, add the chopped onion and minced garlic, sautéing until fragrant and translucent.",
+      "time": "5 min"
     },
     {
       "step": 3,
-      "title": "Sauté Aromatics and Spices",
-      "text": "In the same skillet, add 1 tablespoon of lard or oil. Sauté the quartered tomatoes, halved tomatillos, chopped onion, and garlic until softened and slightly charred, about 5-7 minutes. Add the almonds, peanuts, sesame seeds, raisins, cinnamon stick, cloves, peppercorns, and ground cumin. Toast for another 2-3 minutes until fragrant. Remove from heat.",
-      "time": "10 min"
+      "title": "Prepare the Mole Base",
+      "text": "Dissolve the mole paste into the warm chicken broth, whisking constantly until completely smooth and free of lumps.",
+      "time": "5 min"
     },
     {
       "step": 4,
-      "title": "Blend the Mole Base",
-      "text": "Combine the rehydrated chiles, sautéed aromatics, nuts, seeds, and spices in a blender. Add 1 cup of the reserved chicken broth. Blend until a very smooth paste forms, adding more broth as needed to achieve a pourable consistency. You may need to blend in batches. For an extra smooth sauce, pass the mixture through a fine-mesh sieve.",
-      "time": "10 min"
+      "title": "Combine and Simmer",
+      "text": "Pour the mole mixture into the pot with the onions and garlic. Return the seared chicken pieces to the pot, ensuring they are fully submerged in the sauce.",
+      "time": "5 min"
     },
     {
       "step": 5,
-      "title": "Simmer the Mole Sauce",
-      "text": "Heat the remaining 1 tablespoon of lard or oil in a large pot or Dutch oven over medium heat. Carefully pour the blended mole paste into the hot oil. Cook, stirring constantly, for 10-15 minutes until the sauce darkens and thickens. This step is crucial for developing the mole's deep flavor. Add the remaining chicken broth gradually, stirring until the sauce reaches your desired consistency. Bring to a gentle simmer.",
-      "time": "15 min"
+      "title": "Cook Until Tender",
+      "text": "Reduce heat to low, cover the pot with a lid, and let it simmer gently until the chicken is fully cooked through and tender.",
+      "time": "25 min"
     },
     {
       "step": 6,
-      "title": "Add Chocolate and Serve",
-      "text": "Stir in the Mexican chocolate until it is completely melted and incorporated into the sauce. Add salt to taste and a teaspoon of sugar if you prefer a slightly sweeter balance. Add the cooked chicken pieces to the mole sauce and simmer for another 5-10 minutes, allowing the flavors to meld. Serve hot with warm tortillas, rice, or refried beans.",
-      "time": "10 min"
+      "title": "Garnish and Serve",
+      "text": "Plate the warm chicken smothered in the rich mole sauce and sprinkle with toasted sesame seeds before serving.",
+      "time": "5 min"
     }
   ],
   "nutritionTable": {
@@ -206,37 +141,34 @@
   },
   "tags": [
     "Mexican",
+    "Mexican",
     "authentic",
     "traditional",
     "chicken",
-    "mole",
-    "Pollo en Mole Chicken Mole Sauce",
-    "spicy",
-    "savory",
-    "chocolate"
+    "Pollo en Mole Chicken Mole Sauce"
   ],
   "tips": [
-    "Always toast your chiles and spices gently; burning them can make the mole bitter. A dry pan over medium-low heat is best.",
-    "For a truly authentic flavor, use Mexican chocolate, which often contains cinnamon and a slightly gritty texture. If unavailable, bittersweet chocolate with a pinch of cinnamon works.",
-    "Mole sauce can be made ahead of time and stored in the refrigerator for up to 3-4 days, or frozen for up to 3 months. The flavors often deepen overnight."
+    "Whisk the mole paste thoroughly with warm broth to prevent lumps from forming.",
+    "Use high-quality traditional Mexican mole paste for the most authentic flavor profile.",
+    "Serve hot with warm corn tortillas and Mexican red rice."
   ],
   "rating": 4.8,
   "reviews": 312,
-  "article": "Discover the rich, complex flavors of one of Mexico's most iconic dishes: Pollo en Mole. This isn't just a meal; it's a culinary journey, a symphony of ingredients that tells a story of tradition, patience, and profound flavor. From its ancient origins to its place on modern tables, chicken in mole sauce stands as a testament to Mexican gastronomic artistry. If you're ready to explore a dish that combines sweet, savory, spicy, and earthy notes in perfect harmony, then preparing Pollo en Mole Chicken Mole Sauce is an experience you won't soon forget.\n\n## What is Pollo en Mole Chicken Mole Sauce?\n\nAt its heart, Pollo en Mole Chicken Mole Sauce is a traditional Mexican dish featuring tender chicken (pollo) smothered in a deeply flavorful, often dark, sauce known as mole. The term \"mole\" (pronounced MOH-lay) itself refers to a category of sauces, not just one specific recipe, and typically involves a complex blend of chiles, spices, nuts, seeds, fruits, and often a touch of chocolate. The most famous variant, and the one commonly associated with Pollo en Mole, is Mole Poblano, originating from the state of Puebla.\n\nMole Poblano is renowned for its incredible depth, achieved through a laborious process of toasting, grinding, and simmering dozens of ingredients. It’s a sauce that defies simple description, oscillating between smoky, spicy, sweet, and earthy notes. The chocolate, often a bitter dark variety, isn't there to make the sauce sweet, but rather to deepen its color, add richness, and balance the heat of the chiles. When this magnificent sauce envelops succulent chicken, the result is a dish that is both comforting and exhilarating, a true cornerstone of Mexican cuisine.\n\n## Ingredients You Need\n\nCrafting authentic Pollo en Mole Chicken Mole Sauce requires a commitment to quality ingredients. While the list might seem long, each component plays a crucial role in building the sauce's characteristic complexity.\n\nFor the Chicken:\n*   3-4 lbs bone-in, skin-on chicken pieces (thighs, drumsticks, breasts)\n*   1 onion, halved\n*   2 cloves garlic\n*   1 bay leaf\n*   Salt to taste\n*   Water to cover\n\nFor the Mole Sauce (Mole Poblano style):\n*   **Dried Chiles:**\n    *   4 Ancho chiles, stemmed and seeded\n    *   4 Mulato chiles, stemmed and seeded\n    *   4 Pasilla chiles, stemmed and seeded\n    *   2 Chipotle chiles, stemmed and seeded (optional, for extra heat/smokiness)\n*   **Aromatics & Spices:**\n    *   1/2 white onion, roughly chopped\n    *   3 cloves garlic, peeled\n    *   1/2 cup sesame seeds, plus extra for garnish\n    *   1/4 cup pumpkin seeds (pepitas)\n    *   1/4 cup raw almonds\n    *   1/4 cup raisins\n    *   2 small tortillas (stale is fine), torn\n    *   1 slice bread (or 2 animal crackers/ginger snaps for sweetness)\n    *   1/2 teaspoon whole cumin seeds\n    *   1/4 teaspoon whole anise seeds\n    *   4 whole cloves\n    *   1/2 stick cinnamon (Mexican canela preferred)\n    *   1/2 teaspoon black peppercorns\n    *   Pinch of dried oregano\n    *   Pinch of dried thyme\n*   **Other Key Ingredients:**\n    *   2-3 tablespoons lard or vegetable oil\n    *   2-3 cups chicken broth (from cooking the chicken)\n    *   1-2 ounces Mexican chocolate, broken into pieces (e.g., Ibarra or Abuelita)\n    *   Salt and sugar to taste\n\n## Step-by-Step Instructions\n\nMaking Pollo en Mole Chicken Mole Sauce is a labor of love, but immensely rewarding. Here's how to do it:\n\n1.  **Cook the Chicken:** Place chicken pieces, halved onion, garlic cloves, bay leaf, and salt in a large pot. Cover with water and bring to a boil. Reduce heat, skim any foam, and simmer for 30-40 minutes until chicken is cooked through and tender. Remove chicken and set aside. Strain the broth and reserve 2-3 cups for the mole.\n2.  **Prepare the Chiles:** Briefly toast the dried chiles in a dry skillet over medium heat for 30 seconds to 1 minute per side until fragrant (be careful not to burn them, or they’ll become bitter). Immediately transfer them to a bowl, cover with hot water, and let them rehydrate for 20-30 minutes until soft. Drain, reserving a little of the soaking liquid.\n3.  **Toast Nuts, Seeds, and Spices:** In the same dry skillet, toast the sesame seeds, pumpkin seeds, almonds, cumin, anise, cloves, cinnamon, and peppercorns one by one until fragrant. Be careful not to burn. Remove and set aside.\n4.  **Fry Aromatics and Carbs:** Add a tablespoon of lard or oil to the skillet. Sauté the chopped onion and garlic until softened. Add the torn tortillas, bread, and raisins, frying until lightly golden.\n5.  **Blend the Mole Paste:** Combine the rehydrated chiles, toasted nuts, seeds, spices, fried aromatics, tortillas, bread, raisins, oregano, and thyme in a blender. Add about 1 cup of the reserved chicken broth (and a splash of chile soaking liquid if needed) and blend until very smooth. This may take several minutes and require stopping to scrape down the sides. For an extra smooth sauce, pass the mixture through a fine-mesh sieve.\n6.  **Cook the Mole Sauce:** Heat 2 tablespoons of lard or oil in a large, heavy-bottomed pot or Dutch oven over medium heat. Carefully pour in the blended mole paste. Be prepared for it to splatter. Stir constantly for 10-15 minutes, allowing the sauce to \"fry\" and darken, which deepens its flavor.\n7.  **Simmer and Season:** Gradually stir in the remaining chicken broth (1-2 cups) until the sauce reaches your desired consistency. Add the Mexican chocolate, stirring until it's completely melted and incorporated. Reduce heat to low and simmer for at least 30-45 minutes, stirring occasionally, to allow the flavors to meld. If the sauce becomes too thick, add a little more broth or water. Taste and season with salt and a pinch of sugar (if needed) to balance the flavors.\n8.  **Combine Chicken and Mole:** Add the cooked chicken pieces to the simmering mole sauce, ensuring they are well coated. Continue to simmer for another 10-15 minutes to allow the chicken to absorb the flavors of the Pollo en Mole Chicken Mole Sauce.\n\n## Pro Tips for the Best Results\n\n*   **Don't Rush the Toasting:** Each ingredient needs careful attention during toasting. This step is crucial for developing deep, complex flavors. Burnt ingredients will make the mole bitter.\n*   **Balance is Key:** Mole is all about balancing heat, sweetness, bitterness, and earthiness. Taste frequently and adjust with salt, a pinch of sugar, or a touch more broth.\n*   **Go for Smoothness:** A truly exceptional mole is velvety smooth. Don't skimp on blending time; a high-powered blender helps immensely. Straining is an extra step that makes a big difference.\n*   **Make Ahead:** Mole sauce actually improves with age. Prepare the sauce a day or two in advance, allowing the flavors to deepen and meld. Reheat gently, adding a little more broth if it has thickened too much.\n*   **Quality Chocolate:** Use authentic Mexican chocolate. It contains a coarser grind of cacao, sugar, and often cinnamon, which complements the mole's profile perfectly. Avoid overly sweet or milk chocolate.\n*   **Patience is a Virtue:** This is not a quick weeknight meal. Embrace the process, and the reward will be a truly magnificent Pollo en Mole Chicken Mole Sauce.\n\n## Serving Suggestions\n\nPollo en Mole is a hearty and satisfying dish that pairs wonderfully with simple accompaniments that allow its complex flavors to shine.\n\n*   **Rice:** Steamed white rice is the classic accompaniment, perfect for soaking up every last drop of the rich mole sauce.\n*   **Tortillas:** Warm corn tortillas (preferably freshly made) are essential for scooping up the chicken and sauce.\n*   **Beans:** A side of refried beans or simple black beans complements the meal beautifully.\n*   **Garnish:** A sprinkle of toasted sesame seeds and finely chopped fresh cilantro or white onion adds texture and freshness.\n*   **Beverages:** A light Mexican lager, a glass of horchata, or a refreshing agua fresca (like jamaica or tamarindo) are excellent choices.\n\n## Variations and Substitutions\n\nWhile Mole Poblano is the star, the world of mole is vast, offering many exciting variations and opportunities for substitution.\n\n*   **Different Moles:** Explore other mole types! Mole Verde, made with tomatillos and fresh herbs, offers a brighter, tangier profile. Mole Amarillo (yellow mole) or Mole Negro (black mole, often from Oaxaca) each have their own unique character and chile combinations.\n*   **Protein Alternatives:** While chicken is traditional for Pollo en Mole Chicken Mole Sauce, mole is equally delicious with other proteins. Try it with pork shoulder, turkey, duck, or even beef short ribs.\n*   **Vegetarian/Vegan Mole:** The mole sauce itself can be made vegetarian by using vegetable broth. For a vegan version, omit the chicken and serve the mole over roasted vegetables (sweet potatoes, cauliflower), plantains, or firm tofu/tempeh. Ensure your Mexican chocolate is dairy-free.\n*   **Nut/Seed Substitutions:** For allergies, nuts and seeds can be adjusted. Pumpkin seeds or sunflower seeds can often replace almonds. Always check for specific allergy guidelines.\n*   **Shortcut Mole:** If time is a major constraint, quality store-bought mole paste (often found in Mexican specialty stores) can be a good starting point. You'll still need to dilute it with broth, simmer, and add chicken, but it significantly cuts down on prep time. While it won't replicate the nuanced depth of homemade, it can still deliver a very satisfying meal.\n\nEmbracing the challenge of making Pollo en Mole Chicken Mole Sauce from scratch is a rewarding culinary adventure. It’s a dish that embodies the soul of Mexican cooking, offering layers of flavor and a rich history in every bite. So gather your ingredients, set aside some time, and prepare to create a truly memorable feast.",
+  "article": "Pollo en Mole Chicken Mole Sauce is a beloved Mexican Chicken Recipes dish enjoyed across Mexican. This authentic recipe brings traditional flavors to your kitchen.",
   "jsonLdSchema": {
     "@context": "https://schema.org",
     "@type": "Recipe",
     "name": "Pollo en Mole Chicken Mole Sauce",
     "description": "Learn how to make authentic Pollo en Mole Chicken Mole Sauce. This easy Mexican recipe includes step-by-step instructions, tips, and serving ideas.",
     "image": [
-      "https://images.unsplash.com/photo-1584208632869-05fa2b2a5934?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxQb2xsbyUyMGVuJTIwTW9sZSUyME1leGljYW4lMjBkaXNoJTIwdHJhZGl0aW9uYWx8ZW58MHwwfHx8MTc5NjE3MzI2OHww&ixlib=rb-4.1.0&q=85",
-      "https://images.unsplash.com/photo-1722239319419-915885c73213?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxQb2xsbyUyMGVuJTIwTW9sZSUyME1leGljYW4lMjBkaXNoJTIwdHJhZGl0aW9uYWx8ZW58MHwwfHx8MTc5NjE3MzI2OHww&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1584208632869-05fa2b2a5934?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxQb2xsbyUyMGVuJTIwTW9sZSUyME1leGljYW4lMjBkaXNoJTIwdHJhZGl0aW9uYWx8ZW58MHwwfHx8MTc5Njk4MTQwOHww&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1722239319419-915885c73213?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxQb2xsbyUyMGVuJTIwTW9sZSUyME1leGljYW4lMjBkaXNoJTIwdHJhZGl0aW9uYWx8ZW58MHwwfHx8MTc5Njk4MTQwOHww&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "author": {
       "@type": "Organization",
       "name": "FoodHive World"
     },
-    "datePublished": "2026-12-02T01:30:36.778Z",
+    "datePublished": "2026-12-11T10:01:12.346Z",
     "prepTime": "PT20M",
     "cookTime": "PT35M",
     "totalTime": "PT55M",
@@ -254,59 +186,46 @@
       "calories": "380 kcal"
     },
     "recipeIngredient": [
-      "4 bone-in, skin-on Chicken pieces",
-      "3 dried Ancho chiles",
-      "2 dried Guajillo chiles",
-      "2 medium Tomatoes",
-      "3 small Tomatillos",
-      "1/2 medium White onion",
-      "3 Garlic cloves",
-      "1/4 cup Almonds",
-      "1/4 cup Peanuts",
-      "2 tablespoons Sesame seeds",
-      "2 tablespoons Raisins",
-      "1 ounce tablet Mexican chocolate",
-      "4 cups Chicken broth",
-      "2 tablespoons Lard or vegetable oil",
-      "1 inch piece Cinnamon stick",
-      "2 whole Cloves",
-      "5 whole Black peppercorns",
-      "1/2 teaspoon Cumin",
-      "to taste Salt",
-      "1 teaspoon Sugar"
+      "4 lbs chicken pieces",
+      "1 jar mole paste",
+      "3 cups chicken broth",
+      "2 tablespoons vegetable oil",
+      "1 tablespoon sesame seeds",
+      "1 medium onion",
+      "3 cloves garlic cloves"
     ],
     "recipeInstructions": [
       {
         "@type": "HowToStep",
-        "name": "Prepare the Chicken",
-        "text": "Place the chicken pieces in a large pot with 2 cups of chicken broth or water. Add a pinch of salt. Bring to a boil, then reduce heat and simmer for 20 minutes, or until cooked through. Reserve the cooking liquid. Once cooled slightly, remove chicken from bones and shred or keep whole, as preferred."
+        "name": "Sear the Chicken",
+        "text": "Heat vegetable oil in a large heavy-bottomed pot over medium-high heat. Season the chicken pieces with salt and sear until golden brown on all sides."
       },
       {
         "@type": "HowToStep",
-        "name": "Prepare the Chiles",
-        "text": "Lightly toast the dried ancho and guajillo chiles in a dry skillet over medium heat for 1-2 minutes until fragrant, being careful not to burn them. Transfer to a bowl, cover with hot water, and let them rehydrate for 15-20 minutes until softened. Drain and set aside."
+        "name": "Sauté Aromatics",
+        "text": "Remove the chicken from the pot. In the same pot, add the chopped onion and minced garlic, sautéing until fragrant and translucent."
       },
       {
         "@type": "HowToStep",
-        "name": "Sauté Aromatics and Spices",
-        "text": "In the same skillet, add 1 tablespoon of lard or oil. Sauté the quartered tomatoes, halved tomatillos, chopped onion, and garlic until softened and slightly charred, about 5-7 minutes. Add the almonds, peanuts, sesame seeds, raisins, cinnamon stick, cloves, peppercorns, and ground cumin. Toast for another 2-3 minutes until fragrant. Remove from heat."
+        "name": "Prepare the Mole Base",
+        "text": "Dissolve the mole paste into the warm chicken broth, whisking constantly until completely smooth and free of lumps."
       },
       {
         "@type": "HowToStep",
-        "name": "Blend the Mole Base",
-        "text": "Combine the rehydrated chiles, sautéed aromatics, nuts, seeds, and spices in a blender. Add 1 cup of the reserved chicken broth. Blend until a very smooth paste forms, adding more broth as needed to achieve a pourable consistency. You may need to blend in batches. For an extra smooth sauce, pass the mixture through a fine-mesh sieve."
+        "name": "Combine and Simmer",
+        "text": "Pour the mole mixture into the pot with the onions and garlic. Return the seared chicken pieces to the pot, ensuring they are fully submerged in the sauce."
       },
       {
         "@type": "HowToStep",
-        "name": "Simmer the Mole Sauce",
-        "text": "Heat the remaining 1 tablespoon of lard or oil in a large pot or Dutch oven over medium heat. Carefully pour the blended mole paste into the hot oil. Cook, stirring constantly, for 10-15 minutes until the sauce darkens and thickens. This step is crucial for developing the mole's deep flavor. Add the remaining chicken broth gradually, stirring until the sauce reaches your desired consistency. Bring to a gentle simmer."
+        "name": "Cook Until Tender",
+        "text": "Reduce heat to low, cover the pot with a lid, and let it simmer gently until the chicken is fully cooked through and tender."
       },
       {
         "@type": "HowToStep",
-        "name": "Add Chocolate and Serve",
-        "text": "Stir in the Mexican chocolate until it is completely melted and incorporated into the sauce. Add salt to taste and a teaspoon of sugar if you prefer a slightly sweeter balance. Add the cooked chicken pieces to the mole sauce and simmer for another 5-10 minutes, allowing the flavors to meld. Serve hot with warm tortillas, rice, or refried beans."
+        "name": "Garnish and Serve",
+        "text": "Plate the warm chicken smothered in the rich mole sauce and sprinkle with toasted sesame seeds before serving."
       }
     ]
   },
-  "publishedAt": "2026-12-02T01:30:36.779Z"
+  "publishedAt": "2026-12-11T10:01:12.346Z"
 }
