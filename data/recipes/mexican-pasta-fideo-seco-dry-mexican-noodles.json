@@ -51,107 +51,102 @@
   "servings": 4,
   "difficulty": "Medium",
   "cuisine": "Mexican",
-  "image1": "https://images.unsplash.com/photo-1735233024751-37dd47c76591?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxGaWRlbyUyMFNlY28lMjBEcnklMjBNZXhpY2FuJTIwZGlzaCUyMHRyYWRpdGlvbmFsfGVufDB8MHx8fDE3OTQyOTA2NDF8MA&ixlib=rb-4.1.0&q=85",
-  "image2": "https://images.unsplash.com/photo-1756521973435-4e4e1d2884b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxGaWRlbyUyMFNlY28lMjBEcnklMjBNZXhpY2FuJTIwZGlzaCUyMHRyYWRpdGlvbmFsfGVufDB8MHx8fDE3OTQyOTA2NDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
-  "description": "Fideo Seco is a comforting Mexican dish featuring toasted pasta simmered in a rich, flavorful tomato sauce until tender. This beloved dry noodle dish captures the heart of Mexican home cooking, offering a delightful blend of textures and savory notes. It is a simple yet incredibly satisfying meal, perfect for a family dinner.",
+  "image1": "https://images.unsplash.com/photo-1735233024751-37dd47c76591?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxGaWRlbyUyMFNlY28lMjBEcnklMjBNZXhpY2FuJTIwZGlzaCUyMHRyYWRpdGlvbmFsfGVufDB8MHx8fDE3OTcyMzcwMDh8MA&ixlib=rb-4.1.0&q=85",
+  "image2": "https://images.unsplash.com/photo-1756521973435-4e4e1d2884b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxGaWRlbyUyMFNlY28lMjBEcnklMjBNZXhpY2FuJTIwZGlzaCUyMHRyYWRpdGlvbmFsfGVufDB8MHx8fDE3OTcyMzcwMDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "description": "Fideo Seco is a traditional Mexican comfort food featuring thin noodles toasted in oil until golden and then simmered in a rich, savory tomato and chipotle sauce until completely absorbed. Garnished with crema and fresh cheese, it offers a wonderful texture and smoky depth of flavor.",
   "ingredients": [
     {
-      "item": "Fideo noodles",
-      "amount": "7 oz",
-      "notes": "vermicelli pasta"
+      "item": "fideo noodles",
+      "amount": "7 ounces",
+      "notes": "broken into short pieces"
     },
     {
-      "item": "Vegetable oil",
-      "amount": "2 tablespoons",
-      "notes": "or canola oil"
+      "item": "vegetable oil",
+      "amount": "3 tablespoons",
+      "notes": "for frying"
     },
     {
-      "item": "Roma tomatoes",
-      "amount": "3 large",
+      "item": "roma tomatoes",
+      "amount": "4 medium",
       "notes": "roughly chopped"
     },
     {
-      "item": "White onion",
-      "amount": "1/4 medium",
-      "notes": "roughly chopped"
+      "item": "white onion",
+      "amount": "half medium",
+      "notes": "chopped"
     },
     {
-      "item": "Garlic cloves",
-      "amount": "2",
+      "item": "garlic cloves",
+      "amount": "2 cloves",
       "notes": "peeled"
     },
     {
-      "item": "Chicken broth",
+      "item": "chipotle pepper in adobo",
+      "amount": "1 pepper",
+      "notes": "plus 1 teaspoon adobo sauce"
+    },
+    {
+      "item": "chicken broth",
       "amount": "2 cups",
       "notes": "low sodium"
     },
     {
-      "item": "Salt",
+      "item": "ground cumin",
+      "amount": "0.5 teaspoon",
+      "notes": "ground"
+    },
+    {
+      "item": "kosher salt",
       "amount": "1 teaspoon",
-      "notes": "or to taste"
+      "notes": "to taste"
     },
     {
-      "item": "Ground cumin",
-      "amount": "1/2 teaspoon",
-      "notes": "optional but recommended"
+      "item": "mexican crema",
+      "amount": "0.25 cup",
+      "notes": "for serving"
     },
     {
-      "item": "Crema Mexicana",
-      "amount": "for serving",
-      "notes": "or sour cream"
-    },
-    {
-      "item": "Queso fresco",
-      "amount": "for serving",
+      "item": "queso fresco",
+      "amount": "0.5 cup",
       "notes": "crumbled"
-    },
-    {
-      "item": "Avocado",
-      "amount": "1",
-      "notes": "sliced, for garnish"
-    },
-    {
-      "item": "Fresh cilantro",
-      "amount": "1/4 cup",
-      "notes": "chopped, for garnish"
     }
   ],
   "instructions": [
     {
       "step": 1,
-      "title": "Prepare the Tomato Sauce Base",
-      "text": "In a blender, combine the roughly chopped Roma tomatoes, quartered white onion, peeled garlic cloves, chicken broth, salt, and ground cumin. Blend until the mixture is completely smooth. Set aside.",
+      "title": "Blend the Sauce",
+      "text": "In a blender combine the roma tomatoes, onion, garlic cloves, chipotle pepper with adobo sauce, and a quarter cup of chicken broth. Blend until completely smooth and set aside.",
       "time": "5 min"
     },
     {
       "step": 2,
-      "title": "Toast the Fideo Noodles",
-      "text": "Heat the vegetable oil in a large skillet or a Dutch oven over medium heat. Add the fideo noodles and cook, stirring constantly, until they are golden brown and toasted. This step is crucial for flavor and texture. Be careful not to burn them.",
-      "time": "7 min"
+      "title": "Toast the Noodles",
+      "text": "Heat the vegetable oil in a large skillet or heavy-bottomed pot over medium-high heat. Add the dry fideo noodles and stir constantly until they turn an even golden-brown color.",
+      "time": "6 min"
     },
     {
       "step": 3,
-      "title": "Add the Tomato Sauce",
-      "text": "Carefully pour the blended tomato sauce over the toasted fideo noodles in the skillet. The mixture will sizzle. Stir well to ensure all the noodles are coated with the sauce.",
+      "title": "Strain Excess Oil",
+      "text": "Carefully tilt the skillet and drain any excess oil from the pot using a fine mesh strainer or spoon, leaving just a thin coating on the noodles.",
       "time": "2 min"
     },
     {
       "step": 4,
-      "title": "Simmer and Cook",
-      "text": "Bring the sauce to a gentle simmer. Once simmering, reduce the heat to low, cover the skillet, and let it cook for 15-20 minutes, or until the noodles are tender and most of the liquid has been absorbed. Stir occasionally to prevent sticking.",
-      "time": "20 min"
-    },
-    {
-      "step": 5,
-      "title": "Rest and Fluff",
-      "text": "Once cooked, remove the skillet from the heat and let the fideo seco rest, covered, for 5 minutes. This allows the remaining liquid to be fully absorbed and the flavors to meld. After resting, gently fluff the noodles with a fork.",
+      "title": "Simmer with Sauce",
+      "text": "Pour the blended tomato mixture directly over the toasted noodles. It will sizzle vigorously. Stir well and cook until the sauce thickens and reduces slightly.",
       "time": "5 min"
     },
     {
-      "step": 6,
-      "title": "Serve with Toppings",
-      "text": "Serve the Fideo Seco immediately. Garnish each serving generously with a drizzle of Crema Mexicana, crumbled queso fresco, slices of fresh avocado, and a sprinkle of chopped cilantro. Enjoy this authentic Mexican comfort food.",
+      "step": 5,
+      "title": "Add Broth and Spices",
+      "text": "Pour in the remaining chicken broth, ground cumin, and kosher salt. Stir to combine everything evenly and bring the mixture to a gentle boil.",
       "time": "3 min"
+    },
+    {
+      "step": 6,
+      "title": "Absorb and Rest",
+      "text": "Reduce the heat to low, cover the skillet with a tight-fitting lid, and simmer until the noodles have absorbed all the liquid and become tender. Remove from heat and let rest covered for 5 minutes before serving.",
+      "time": "14 min"
     }
   ],
   "nutritionTable": {
@@ -173,27 +168,27 @@
     "Fideo Seco Dry Mexican Noodles"
   ],
   "tips": [
-    "Do not skip the toasting of the fideo noodles. This step gives the dish its characteristic nutty flavor and prevents the noodles from becoming mushy.",
-    "For a spicier kick, add one or two serrano or jalapeño peppers to the blender with the tomatoes and other sauce ingredients.",
-    "Fideo Seco is excellent as a main course or a side dish. Leftovers can be stored in an airtight container in the refrigerator for up to 3 days and reheated gently on the stovetop or in the microwave."
+    "Do not walk away while toasting the fideo noodles because they burn very quickly.",
+    "Adjust the amount of chipotle pepper to control the spice level of the dish.",
+    "Serve hot topped with a drizzle of Mexican crema and crumbled queso fresco."
   ],
   "rating": 4.8,
   "reviews": 312,
-  "article": "Fideo Seco Dry Mexican Noodles is a beloved Mexican Pasta and Noodles dish enjoyed across Mexican. This authentic recipe brings traditional flavors to your kitchen.",
+  "article": "Have you ever wanted to explore beyond the usual tacos and enchiladas when cooking Mexican food at home? If so, it is time to discover the comforting, savory magic of **Fideo Seco Dry Mexican Noodles**. While pasta might not be the first ingredient that comes to mind when you think of traditional Mexican cuisine, wheat noodles have a rich and delicious history south of the border. \n\nFideo seco translates to \"dry noodles,\" referring to a dish where short strands of pasta are first toasted in oil until golden brown, then simmered in a flavorful tomato and chile broth until the liquid is completely absorbed. Unlike Italian pasta served with a wet sauce, fideo seco transforms into a tender, deeply seasoned dish that holds its shape and bursts with vibrant flavors. Whether you are looking for an easy weeknight side dish or a comforting main course, mastering this classic recipe will instantly elevate your home cooking.\n\n## What is Fideo Seco Dry Mexican Noodles?\n\nAt its core, **Fideo Seco Dry Mexican Noodles** is a traditional comfort food beloved across Mexico. The pasta used is typically fideos—thin, broken strands of wheat pasta similar to thin vermicelli or fideuà noodles, usually sold in small coiled bundles in the Hispanic aisle of most grocery stores. \n\nThe preparation method is what makes this dish truly unique. Instead of boiling the pasta in plain water and draining it, the dry noodles are pan-fried in oil or lard. This toasting process imparts a nutty, toasted flavor and creates a barrier that helps the noodles absorb the rich tomato-chipotle broth without becoming mushy. As the simmering liquid reduces and disappears, the starch from the pasta mingles with the sauce to create a luscious, clinging coating. It is humble, inexpensive, and utterly addictive.\n\n## Ingredients You Need\n\nMaking authentic fideo seco requires simple, pantry-staple ingredients that come together to create complex, bold flavors. Here is what you will need to gather before you start cooking:\n\n- 1 package (7 to 8 ounces) of **Fideo Seco Dry Mexican Noodles** (or broken thin vermicelli pasta)\n- 2 tablespoons neutral cooking oil, avocado oil, or lard\n- 4 medium-sized Roma tomatoes, roughly chopped\n- 1 small white onion, quartered\n- 2 cloves garlic, peeled\n- 1 to 2 cups chicken broth or vegetable broth\n- 1 chipotle pepper in adobo sauce (optional, for a smoky kick and mild heat)\n- 1 teaspoon dried Mexican oregano\n- Salt to taste\n- Toppings for serving: crumbled queso fresco, Mexican crema, chopped fresh cilantro, and avocado slices\n\n## Step-by-Step Instructions\n\nCooking this delicious Mexican pasta dish is surprisingly fast and straightforward. Follow these simple steps to bring **Fideo Seco Dry Mexican Noodles** to your dinner table:\n\n1. **Blend the Sauce:** In a blender, combine the chopped Roma tomatoes, white onion, garlic cloves, and chipotle pepper (if using) with a splash of chicken broth. Blend on high until completely smooth. Set the tomato puree aside.\n2. **Toast the Noodles:** Heat the oil or lard in a large skillet or Dutch oven over medium heat. Add the dry fideo noodles. Stir constantly, watching them closely, until they turn an even, golden-brown color. This usually takes about 3 to 5 minutes. Be careful not to let them burn, or the dish will taste bitter.\n3. **Combine Pasta and Sauce:** Carefully pour the blended tomato mixture into the skillet with the toasted noodles. It will sizzle dramatically. Stir everything together and let the tomato sauce simmer and cook down for about 2 to 3 minutes until it thickens slightly and darkens in color.\n4. **Simmer and Absorb:** Pour in the remaining chicken broth (about 1.5 cups) and stir in the dried Mexican oregano and salt to taste. Bring the mixture to a gentle boil, then reduce the heat to low, cover the skillet with a lid, and let it simmer for about 8 to 10 minutes.\n5. **Check for Doneness:** Remove the lid and check the noodles. They should be tender, and the liquid should be almost entirely absorbed. If the noodles are still too firm, add a couple of tablespoons of broth and cook for 2 more minutes. \n6. **Fluff and Serve:** Remove the pan from the heat. Let it sit covered for a few minutes, then fluff with a fork and serve hot with your favorite toppings.\n\n## Pro Tips for the Best Results\n\nTo ensure your homemade fideo seco turns out perfectly every time, keep these expert kitchen tips in mind:\n\n- **Don't skip the toasting:** The golden-brown color is essential for authentic flavor. Skipping this step leaves you with bland, boiled-tasting noodles.\n- **Control the heat:** Because fideos are so thin, they can burn in a matter of seconds. Keep your eyes on the pan and keep the heat at medium while toasting.\n- **Adjust the spice level:** If you are serving this to children or prefer mild flavors, omit the chipotle pepper entirely. For a smoky heat, include the pepper or add a pinch of ground cumin.\n- **Let it rest:** Allowing the covered pan to sit off the heat for 5 minutes before serving helps the remaining moisture redistribute evenly.\n\n## Serving Suggestions\n\n**Fideo Seco Dry Mexican Noodles** is an incredibly versatile dish. It can be served as a warm, comforting side dish alongside roasted chicken, grilled steak, or carnitas. Alternatively, treat it as a vegetarian main course by piling it high with toppings. Garnish generously with crumbly queso fresco or cotija cheese, a drizzle of cooling Mexican crema, fresh cilantro leaves, and sliced avocado. For an extra citrusy pop, serve lime wedges on the side.\n\n## Variations and Substitutions\n\nWhile the classic tomato base is the most traditional way to prepare this dish, feel free to customize it based on what you have in your kitchen. If you cannot find authentic fideo pasta, regular thin spaghetti or angel hair pasta broken into one-inch pieces will work in a pinch. You can also make a green version, known as *fideo verde*, by blending tomatillos, green chiles, cilantro, and spinach instead of tomatoes. No matter how you choose to adapt it, this comforting Mexican pasta dish is bound to become a regular favorite in your meal rotation.",
   "jsonLdSchema": {
     "@context": "https://schema.org",
     "@type": "Recipe",
     "name": "Fideo Seco Dry Mexican Noodles",
     "description": "Learn how to make authentic Fideo Seco Dry Mexican Noodles. This easy Mexican recipe includes step-by-step instructions, tips, and serving ideas.",
     "image": [
-      "https://images.unsplash.com/photo-1735233024751-37dd47c76591?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxGaWRlbyUyMFNlY28lMjBEcnklMjBNZXhpY2FuJTIwZGlzaCUyMHRyYWRpdGlvbmFsfGVufDB8MHx8fDE3OTQyOTA2NDF8MA&ixlib=rb-4.1.0&q=85",
-      "https://images.unsplash.com/photo-1756521973435-4e4e1d2884b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxGaWRlbyUyMFNlY28lMjBEcnklMjBNZXhpY2FuJTIwZGlzaCUyMHRyYWRpdGlvbmFsfGVufDB8MHx8fDE3OTQyOTA2NDF8MA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1735233024751-37dd47c76591?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxGaWRlbyUyMFNlY28lMjBEcnklMjBNZXhpY2FuJTIwZGlzaCUyMHRyYWRpdGlvbmFsfGVufDB8MHx8fDE3OTcyMzcwMDh8MA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1756521973435-4e4e1d2884b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxGaWRlbyUyMFNlY28lMjBEcnklMjBNZXhpY2FuJTIwZGlzaCUyMHRyYWRpdGlvbmFsfGVufDB8MHx8fDE3OTcyMzcwMDh8MA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "author": {
       "@type": "Organization",
       "name": "FoodHive World"
     },
-    "datePublished": "2026-11-10T06:30:22.911Z",
+    "datePublished": "2026-12-14T08:30:17.842Z",
     "prepTime": "PT20M",
     "cookTime": "PT35M",
     "totalTime": "PT55M",
@@ -211,51 +206,50 @@
       "calories": "380 kcal"
     },
     "recipeIngredient": [
-      "7 oz Fideo noodles",
-      "2 tablespoons Vegetable oil",
-      "3 large Roma tomatoes",
-      "1/4 medium White onion",
-      "2 Garlic cloves",
-      "2 cups Chicken broth",
-      "1 teaspoon Salt",
-      "1/2 teaspoon Ground cumin",
-      "for serving Crema Mexicana",
-      "for serving Queso fresco",
-      "1 Avocado",
-      "1/4 cup Fresh cilantro"
+      "7 ounces fideo noodles",
+      "3 tablespoons vegetable oil",
+      "4 medium roma tomatoes",
+      "half medium white onion",
+      "2 cloves garlic cloves",
+      "1 pepper chipotle pepper in adobo",
+      "2 cups chicken broth",
+      "0.5 teaspoon ground cumin",
+      "1 teaspoon kosher salt",
+      "0.25 cup mexican crema",
+      "0.5 cup queso fresco"
     ],
     "recipeInstructions": [
       {
         "@type": "HowToStep",
-        "name": "Prepare the Tomato Sauce Base",
-        "text": "In a blender, combine the roughly chopped Roma tomatoes, quartered white onion, peeled garlic cloves, chicken broth, salt, and ground cumin. Blend until the mixture is completely smooth. Set aside."
+        "name": "Blend the Sauce",
+        "text": "In a blender combine the roma tomatoes, onion, garlic cloves, chipotle pepper with adobo sauce, and a quarter cup of chicken broth. Blend until completely smooth and set aside."
       },
       {
         "@type": "HowToStep",
-        "name": "Toast the Fideo Noodles",
-        "text": "Heat the vegetable oil in a large skillet or a Dutch oven over medium heat. Add the fideo noodles and cook, stirring constantly, until they are golden brown and toasted. This step is crucial for flavor and texture. Be careful not to burn them."
+        "name": "Toast the Noodles",
+        "text": "Heat the vegetable oil in a large skillet or heavy-bottomed pot over medium-high heat. Add the dry fideo noodles and stir constantly until they turn an even golden-brown color."
       },
       {
         "@type": "HowToStep",
-        "name": "Add the Tomato Sauce",
-        "text": "Carefully pour the blended tomato sauce over the toasted fideo noodles in the skillet. The mixture will sizzle. Stir well to ensure all the noodles are coated with the sauce."
+        "name": "Strain Excess Oil",
+        "text": "Carefully tilt the skillet and drain any excess oil from the pot using a fine mesh strainer or spoon, leaving just a thin coating on the noodles."
       },
       {
         "@type": "HowToStep",
-        "name": "Simmer and Cook",
-        "text": "Bring the sauce to a gentle simmer. Once simmering, reduce the heat to low, cover the skillet, and let it cook for 15-20 minutes, or until the noodles are tender and most of the liquid has been absorbed. Stir occasionally to prevent sticking."
+        "name": "Simmer with Sauce",
+        "text": "Pour the blended tomato mixture directly over the toasted noodles. It will sizzle vigorously. Stir well and cook until the sauce thickens and reduces slightly."
       },
       {
         "@type": "HowToStep",
-        "name": "Rest and Fluff",
-        "text": "Once cooked, remove the skillet from the heat and let the fideo seco rest, covered, for 5 minutes. This allows the remaining liquid to be fully absorbed and the flavors to meld. After resting, gently fluff the noodles with a fork."
+        "name": "Add Broth and Spices",
+        "text": "Pour in the remaining chicken broth, ground cumin, and kosher salt. Stir to combine everything evenly and bring the mixture to a gentle boil."
       },
       {
         "@type": "HowToStep",
-        "name": "Serve with Toppings",
-        "text": "Serve the Fideo Seco immediately. Garnish each serving generously with a drizzle of Crema Mexicana, crumbled queso fresco, slices of fresh avocado, and a sprinkle of chopped cilantro. Enjoy this authentic Mexican comfort food."
+        "name": "Absorb and Rest",
+        "text": "Reduce the heat to low, cover the skillet with a tight-fitting lid, and simmer until the noodles have absorbed all the liquid and become tender. Remove from heat and let rest covered for 5 minutes before serving."
       }
     ]
   },
-  "publishedAt": "2026-11-10T06:30:22.911Z"
+  "publishedAt": "2026-12-14T08:30:17.843Z"
 }
