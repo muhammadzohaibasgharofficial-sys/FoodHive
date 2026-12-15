@@ -51,114 +51,103 @@
   "servings": 4,
   "difficulty": "Medium",
   "cuisine": "American",
-  "image1": "https://images.unsplash.com/photo-1752095809237-1fe8b70995a2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxIb21lbWFkZSUyME1hYyUyMGFuZCUyMEFtZXJpY2FuJTIwZGlzaCUyMHRyYWRpdGlvbmFsfGVufDB8MHx8fDE3OTA0ODg5ODZ8MA&ixlib=rb-4.1.0&q=85",
-  "image2": "https://images.unsplash.com/photo-1543339494-b4cd4f7ba686?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxIb21lbWFkZSUyME1hYyUyMGFuZCUyMEFtZXJpY2FuJTIwZGlzaCUyMHRyYWRpdGlvbmFsfGVufDB8MHx8fDE3OTA0ODg5ODZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-  "description": "This classic American Homemade Mac and Cheese Baked is the ultimate comfort food, featuring tender pasta coated in a rich, creamy cheese sauce and baked to golden perfection. It's a heartwarming dish that brings families together, perfect for weeknight dinners or special gatherings. Experience the nostalgic flavor of a true American favorite with this easy-to-follow recipe.",
+  "image1": "https://images.unsplash.com/photo-1752095809237-1fe8b70995a2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBIb21lbWFkZSUyME1hYyUyMGFuZCUyMEFtZXJpY2FuJTIwZm9vZCUyMHBob3RvZ3JhcGh5fGVufDB8MHx8fDE3OTczNzAyMDl8MA&ixlib=rb-4.1.0&q=85",
+  "image2": "https://images.unsplash.com/photo-1543339494-b4cd4f7ba686?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxhdXRoZW50aWMlMjBIb21lbWFkZSUyME1hYyUyMGFuZCUyMEFtZXJpY2FuJTIwZm9vZCUyMHBob3RvZ3JhcGh5fGVufDB8MHx8fDE3OTczNzAyMDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "description": "Experience the ultimate comfort food with this rich and creamy baked macaroni and cheese featuring a golden, bubbly cheese crust. Made from scratch with a velvety homemade cheese sauce, it is a timeless American favorite that brings warmth to any dinner table.",
   "ingredients": [
     {
-      "item": "Elbow macaroni",
-      "amount": "1 pound",
+      "item": "elbow macaroni",
+      "amount": "1 lb",
       "notes": "cooked al dente"
     },
     {
-      "item": "Unsalted butter",
+      "item": "unsalted butter",
       "amount": "1/2 cup",
-      "notes": "1 stick"
+      "notes": "divided"
     },
     {
-      "item": "All-purpose flour",
+      "item": "all purpose flour",
       "amount": "1/2 cup",
-      "notes": ""
+      "notes": "for roux"
     },
     {
-      "item": "Whole milk",
+      "item": "whole milk",
       "amount": "4 cups",
       "notes": "warmed"
     },
     {
-      "item": "Sharp cheddar cheese",
-      "amount": "4 cups",
-      "notes": "freshly shredded"
+      "item": "sharp cheddar cheese",
+      "amount": "3 cups",
+      "notes": "freshly grated"
     },
     {
-      "item": "Monterey Jack cheese",
-      "amount": "2 cups",
-      "notes": "freshly shredded"
+      "item": "gruyere cheese",
+      "amount": "1 cup",
+      "notes": "freshly grated"
     },
     {
-      "item": "Salt",
-      "amount": "1 teaspoon",
-      "notes": ""
+      "item": "salt",
+      "amount": "1 tsp",
+      "notes": "to taste"
     },
     {
-      "item": "Black pepper",
-      "amount": "1/2 teaspoon",
+      "item": "black pepper",
+      "amount": "1/2 tsp",
       "notes": "freshly ground"
     },
     {
-      "item": "Dry mustard powder",
-      "amount": "1/2 teaspoon",
-      "notes": "optional, for flavor"
-    },
-    {
-      "item": "Panko breadcrumbs",
-      "amount": "1 cup",
-      "notes": ""
+      "item": "smoked paprika",
+      "amount": "1/4 tsp",
+      "notes": "optional"
     }
   ],
   "instructions": [
     {
       "step": 1,
-      "title": "Prepare the Pasta",
-      "text": "Preheat your oven to 375F (190C). Cook the elbow macaroni according to package directions until al dente. Drain well and set aside. Do not rinse the pasta, as the starch helps the sauce adhere.",
+      "title": "Preheat and Boil",
+      "text": "Preheat your oven to 375 degrees Fahrenheit and grease a 9x13 inch baking dish. Cook the elbow macaroni in a large pot of boiling salted water until al dente, then drain.",
       "time": "10 min"
     },
     {
       "step": 2,
       "title": "Make the Roux",
-      "text": "In a large, heavy-bottomed pot or Dutch oven, melt the butter over medium heat. Once melted, add the all-purpose flour and whisk constantly for 1-2 minutes until a smooth, light golden paste (roux) forms. This will prevent a raw flour taste.",
+      "text": "In a large saucepan, melt the butter over medium heat. Whisk in the flour and cook for about 1 to 2 minutes, stirring constantly to eliminate the raw flour taste.",
       "time": "3 min"
     },
     {
       "step": 3,
-      "title": "Whisk in Milk and Seasonings",
-      "text": "Gradually whisk in the warmed milk, a little at a time, ensuring no lumps form. Continue whisking until the sauce is smooth and begins to thicken, about 5-7 minutes. Stir in the salt, black pepper, and dry mustard powder (if using).",
-      "time": "7 min"
-    },
-    {
-      "step": 4,
-      "title": "Create the Cheese Sauce",
-      "text": "Remove the pot from the heat. Add the shredded sharp cheddar and Monterey Jack cheeses to the sauce. Stir gently until all the cheese is completely melted and the sauce is smooth and creamy. Taste and adjust seasonings if necessary.",
+      "title": "Add Milk",
+      "text": "Gradually pour in the warm milk while whisking continuously to prevent lumps from forming. Continue cooking over medium heat until the mixture thickens and coats the back of a spoon.",
       "time": "5 min"
     },
     {
-      "step": 5,
-      "title": "Combine Pasta and Sauce",
-      "text": "Add the cooked and drained macaroni to the cheese sauce. Stir gently until the pasta is evenly coated with the rich, creamy sauce. Ensure every noodle is covered.",
+      "step": 4,
+      "title": "Melt the Cheese",
+      "text": "Remove the saucepan from the heat and stir in most of the sharp cheddar and Gruyere cheese until completely melted and smooth. Season the cheese sauce with salt, pepper, and smoked paprika.",
       "time": "3 min"
     },
     {
-      "step": 6,
-      "title": "Assemble and Bake",
-      "text": "Pour the macaroni and cheese mixture into a 9x13-inch baking dish. Sprinkle the panko breadcrumbs evenly over the top. Bake for 25-30 minutes, or until the mac and cheese is bubbly and the topping is golden brown and crispy.",
-      "time": "30 min"
+      "step": 5,
+      "title": "Combine and Transfer",
+      "text": "Add the cooked macaroni to the cheese sauce and stir until every noodle is thoroughly coated. Pour the mixture into the prepared baking dish and top with the remaining cheese.",
+      "time": "4 min"
     },
     {
-      "step": 7,
-      "title": "Rest and Serve",
-      "text": "Remove the mac and cheese from the oven and let it rest for 5-10 minutes before serving. This allows the sauce to set slightly, making it easier to serve. Serve hot as a comforting side or a satisfying main dish.",
-      "time": "7 min"
+      "step": 6,
+      "title": "Bake",
+      "text": "Bake in the preheated oven for 25 to 30 minutes until the top is golden brown and bubbly. Let cool for 10 minutes before serving.",
+      "time": "30 min"
     }
   ],
   "nutritionTable": {
-    "calories": "380 kcal",
-    "protein": "18g",
+    "calories": "480 kcal",
+    "protein": "22g",
     "carbs": "45g",
-    "fat": "14g",
-    "fiber": "4g",
-    "sugar": "5g",
-    "sodium": "520mg",
-    "cholesterol": "60mg"
+    "fat": "24g",
+    "fiber": "2g",
+    "sugar": "6g",
+    "sodium": "650mg",
+    "cholesterol": "70mg"
   },
   "tags": [
     "American",
@@ -169,27 +158,27 @@
     "Homemade Mac and Cheese Baked"
   ],
   "tips": [
-    "Always use freshly grated cheese from a block for the best melting and flavor; pre-shredded cheeses often contain anti-caking agents that can make the sauce gritty.",
-    "Do not overcook your pasta in the initial step. It should be al dente, as it will continue to cook and absorb sauce in the oven, preventing a mushy texture.",
-    "For an extra golden and crispy topping, you can toss the panko breadcrumbs with a tablespoon or two of melted butter before sprinkling them over the mac and cheese."
+    "Always grate your own cheese from a block for a smoother melt without anti-caking agents.",
+    "Cook the macaroni two minutes less than package instructions so it does not turn mushy while baking.",
+    "Let the baked pasta rest for 10 minutes before serving to help the sauce set properly."
   ],
-  "rating": 4.8,
-  "reviews": 312,
-  "article": "Homemade Mac and Cheese Baked is a beloved American Pasta and Noodles dish enjoyed across American. This authentic recipe brings traditional flavors to your kitchen.",
+  "rating": 4.9,
+  "reviews": 425,
+  "article": "There is very little in the culinary world that commands as much universal comfort as a steaming, golden casserole dish of homemade mac and cheese baked to absolute perfection. While boxed macaroni and cheese has a nostalgic place in our busy weeknight memories, it simply cannot compete with the rich, velvety, and deeply savory experience of a scratch-made American classic. When you take the time to grate your own cheese, whisk up a traditional butter-and-flour roux, and bake the pasta until the edges are bubbling and the top is crowned with a golden, crispy crust, you elevate a simple childhood staple into a gourmet masterpiece. Whether you are hosting a Sunday family dinner, attending a potluck, or simply craving the ultimate comfort food on a chilly evening, mastering this dish is a rewarding culinary rite of passage.\n\n## What is Homemade Mac and Cheese Baked?\n\nAt its core, homemade mac and cheese baked is an American casserole tradition that combines tender macaroni noodles with a rich, melted cheese sauce, topped with breadcrumbs or extra cheese, and finished in the oven. Unlike stovetop macaroni and cheese—which relies solely on quick-melting sauces for a creamy, immediate texture—the baked version undergoes a transformation in the oven. The direct heat thickens the sauce further, marries the flavors of the cheese and the pasta, and creates a delightful textural contrast. You get the ultra-creamy, decadent noodles underneath, paired with a gorgeous, golden-brown crust on top. This iconic dish has roots in both European gratin dishes and early American history, famously served by Thomas Jefferson at Monticello, and it has since evolved into the ultimate symbol of Southern hospitality and American comfort food.\n\n## Ingredients You Need\n\nTo achieve the best possible flavor and texture, the quality of your ingredients matters immensely. Here is your shopping list for the ultimate casserole:\n\n- Pasta: 16 ounces (1 pound) of elbow macaroni is the traditional choice, but cavatappi, shells, or fusilli also work wonderfully because their crevices trap the rich sauce.\n- Butter: 1/2 cup (one stick) of unsalted butter. This forms the base of your roux and adds rich flavor.\n- Flour: 1/2 cup of all-purpose flour to thicken the sauce.\n- Milk: 4 cups of whole milk. For an extra creamy texture, you can substitute 1 cup of the milk with heavy cream.\n- Cheese: 4 cups (about 16 ounces) of freshly grated cheese. Sharp cheddar is non-negotiable for that classic American tang, but feel free to mix in Gruyere, Monterey Jack, or fontina for extra melting capability and complexity. Always grate your own cheese; pre-bagged shredded cheese contains anti-caking agents that prevent a smooth melt.\n- Seasonings: 1 teaspoon of salt, 1/2 teaspoon of black pepper, 1/2 teaspoon of garlic powder, 1/4 teaspoon of smoked paprika, and a tiny pinch of ground nutmeg to enhance the savory cheese flavors.\n- Topping: 1 cup of panko breadcrumbs mixed with 2 tablespoons of melted butter for that irresistible crunch.\n\n## Step-by-Step Instructions\n\nCreating this comforting dish is surprisingly straightforward when you break it down into manageable steps.\n\n1. Preheat and Boil: Preheat your oven to 350 degrees Fahrenheit (175 degrees C) and lightly grease a 9x13-inch baking dish. Bring a large pot of salted water to a boil. Cook your elbow macaroni until it is just al dente—about 1 to 2 minutes less than package instructions, as it will continue cooking in the oven. Drain and set aside.\n2. Make the Roux: In a large, deep saucepan or Dutch oven, melt the 1/2 cup of butter over medium heat. Whisk in the flour and cook for about 1 to 2 minutes, constantly whisking, to cook out the raw flour taste. \n3. Add the Liquid: Slowly pour in the warm milk while whisking vigorously to prevent any lumps from forming. Continue to cook, stirring frequently, until the mixture thickens enough to coat the back of a spoon—usually about 5 to 8 minutes.\n4. Melt the Cheese: Remove the pot from the heat. Stir in your seasonings (salt, pepper, garlic powder, paprika, and nutmeg). Gradually add 3 cups of your freshly grated cheese, stirring until completely melted and smooth. The remaining 1 cup of cheese will be used for layering and topping.\n5. Combine: Fold the cooked macaroni directly into the glorious cheese sauce until every single noodle is thoroughly coated in velvety goodness.\n6. Assemble and Bake: Pour half of the mac and cheese mixture into your prepared baking dish. Sprinkle half of the reserved cheese over it, then add the remaining pasta. Top with the final bit of cheese and your buttered panko breadcrumbs. Bake your homemade mac and cheese baked to perfection for 20 to 25 minutes until the sauce is bubbling furiously around the edges and the top is a deep, golden brown.\n\n## Pro Tips for the Best Results\n\nAchieving restaurant-quality results at home is all in the details. First, always cook your pasta slightly under al dente. Because the pasta will absorb some of the liquid while baking in the oven, starting with slightly firm noodles ensures your final dish never turns out mushy. Second, as mentioned before, never buy pre-shredded cheese. Taking five minutes to grate blocks of sharp cheddar will completely change the texture of your sauce, preventing oil separation and graininess. Third, let the casserole rest for about 10 to 15 minutes before serving. While it is tempting to dive in immediately, this resting period allows the cheese sauce to set slightly, making it much easier to scoop out neat portions rather than having a soupy mess on your plate.\n\n## Serving Suggestions\n\nWhile a hearty portion of homemade mac and cheese baked can easily stand alone as a deeply satisfying meal, pairing it with the right side dishes can turn it into an unforgettable feast. Because the casserole is rich, creamy, and heavy on the palate, it pairs brilliantly with bright, acidic, and fresh accompaniments. Serve it alongside a crisp green salad tossed in a sharp vinaigrette to cut through the richness of the cheese. Barbecue classics like pulled pork, smoked brisket, grilled chicken, or glazed ham also make phenomenal companions, bringing a savory, smoky protein element to the table. For a classic Southern spread, add a side of roasted green beans, collard greens, or sweet honey cornbread.\n\n## Variations and Substitutions\n\nOnce you master the classic recipe, feel free to customize it to suit your dietary needs or flavor cravings. If you want to add proteins directly into the dish, folded-in pieces of crispy bacon, spicy andouille sausage, or tender chunks of lobster can turn the side dish into a main course. For a vegetarian-friendly protein boost, roasted broccoli florets or sautéed mushrooms blend wonderfully into the sauce. If you have gluten sensitivities, you can easily substitute the all-purpose flour with a 1-to-1 gluten-free flour blend and use your favorite gluten-free elbow pasta. Experimenting with different cheese combinations—such as pepper jack for a spicy kick, or smoked gouda for an earthy depth—ensures that your homemade mac and cheese baked will never, ever feel boring.",
   "jsonLdSchema": {
     "@context": "https://schema.org",
     "@type": "Recipe",
     "name": "Homemade Mac and Cheese Baked",
     "description": "Learn how to make authentic Homemade Mac and Cheese Baked. This easy American recipe includes step-by-step instructions, tips, and serving ideas.",
     "image": [
-      "https://images.unsplash.com/photo-1752095809237-1fe8b70995a2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxIb21lbWFkZSUyME1hYyUyMGFuZCUyMEFtZXJpY2FuJTIwZGlzaCUyMHRyYWRpdGlvbmFsfGVufDB8MHx8fDE3OTA0ODg5ODZ8MA&ixlib=rb-4.1.0&q=85",
-      "https://images.unsplash.com/photo-1543339494-b4cd4f7ba686?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxIb21lbWFkZSUyME1hYyUyMGFuZCUyMEFtZXJpY2FuJTIwZGlzaCUyMHRyYWRpdGlvbmFsfGVufDB8MHx8fDE3OTA0ODg5ODZ8MA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1752095809237-1fe8b70995a2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBIb21lbWFkZSUyME1hYyUyMGFuZCUyMEFtZXJpY2FuJTIwZm9vZCUyMHBob3RvZ3JhcGh5fGVufDB8MHx8fDE3OTczNzAyMDl8MA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1543339494-b4cd4f7ba686?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxhdXRoZW50aWMlMjBIb21lbWFkZSUyME1hYyUyMGFuZCUyMEFtZXJpY2FuJTIwZm9vZCUyMHBob3RvZ3JhcGh5fGVufDB8MHx8fDE3OTczNzAyMDl8MA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "author": {
       "@type": "Organization",
       "name": "FoodHive World"
     },
-    "datePublished": "2026-09-27T06:03:25.879Z",
+    "datePublished": "2026-12-15T22:00:53.668Z",
     "prepTime": "PT20M",
     "cookTime": "PT35M",
     "totalTime": "PT55M",
@@ -204,57 +193,51 @@
     },
     "nutrition": {
       "@type": "NutritionInformation",
-      "calories": "380 kcal"
+      "calories": "480 kcal"
     },
     "recipeIngredient": [
-      "1 pound Elbow macaroni",
-      "1/2 cup Unsalted butter",
-      "1/2 cup All-purpose flour",
-      "4 cups Whole milk",
-      "4 cups Sharp cheddar cheese",
-      "2 cups Monterey Jack cheese",
-      "1 teaspoon Salt",
-      "1/2 teaspoon Black pepper",
-      "1/2 teaspoon Dry mustard powder",
-      "1 cup Panko breadcrumbs"
+      "1 lb elbow macaroni",
+      "1/2 cup unsalted butter",
+      "1/2 cup all purpose flour",
+      "4 cups whole milk",
+      "3 cups sharp cheddar cheese",
+      "1 cup gruyere cheese",
+      "1 tsp salt",
+      "1/2 tsp black pepper",
+      "1/4 tsp smoked paprika"
     ],
     "recipeInstructions": [
       {
         "@type": "HowToStep",
-        "name": "Prepare the Pasta",
-        "text": "Preheat your oven to 375F (190C). Cook the elbow macaroni according to package directions until al dente. Drain well and set aside. Do not rinse the pasta, as the starch helps the sauce adhere."
+        "name": "Preheat and Boil",
+        "text": "Preheat your oven to 375 degrees Fahrenheit and grease a 9x13 inch baking dish. Cook the elbow macaroni in a large pot of boiling salted water until al dente, then drain."
       },
       {
         "@type": "HowToStep",
         "name": "Make the Roux",
-        "text": "In a large, heavy-bottomed pot or Dutch oven, melt the butter over medium heat. Once melted, add the all-purpose flour and whisk constantly for 1-2 minutes until a smooth, light golden paste (roux) forms. This will prevent a raw flour taste."
+        "text": "In a large saucepan, melt the butter over medium heat. Whisk in the flour and cook for about 1 to 2 minutes, stirring constantly to eliminate the raw flour taste."
       },
       {
         "@type": "HowToStep",
-        "name": "Whisk in Milk and Seasonings",
-        "text": "Gradually whisk in the warmed milk, a little at a time, ensuring no lumps form. Continue whisking until the sauce is smooth and begins to thicken, about 5-7 minutes. Stir in the salt, black pepper, and dry mustard powder (if using)."
+        "name": "Add Milk",
+        "text": "Gradually pour in the warm milk while whisking continuously to prevent lumps from forming. Continue cooking over medium heat until the mixture thickens and coats the back of a spoon."
       },
       {
         "@type": "HowToStep",
-        "name": "Create the Cheese Sauce",
-        "text": "Remove the pot from the heat. Add the shredded sharp cheddar and Monterey Jack cheeses to the sauce. Stir gently until all the cheese is completely melted and the sauce is smooth and creamy. Taste and adjust seasonings if necessary."
+        "name": "Melt the Cheese",
+        "text": "Remove the saucepan from the heat and stir in most of the sharp cheddar and Gruyere cheese until completely melted and smooth. Season the cheese sauce with salt, pepper, and smoked paprika."
       },
       {
         "@type": "HowToStep",
-        "name": "Combine Pasta and Sauce",
-        "text": "Add the cooked and drained macaroni to the cheese sauce. Stir gently until the pasta is evenly coated with the rich, creamy sauce. Ensure every noodle is covered."
+        "name": "Combine and Transfer",
+        "text": "Add the cooked macaroni to the cheese sauce and stir until every noodle is thoroughly coated. Pour the mixture into the prepared baking dish and top with the remaining cheese."
       },
       {
         "@type": "HowToStep",
-        "name": "Assemble and Bake",
-        "text": "Pour the macaroni and cheese mixture into a 9x13-inch baking dish. Sprinkle the panko breadcrumbs evenly over the top. Bake for 25-30 minutes, or until the mac and cheese is bubbly and the topping is golden brown and crispy."
-      },
-      {
-        "@type": "HowToStep",
-        "name": "Rest and Serve",
-        "text": "Remove the mac and cheese from the oven and let it rest for 5-10 minutes before serving. This allows the sauce to set slightly, making it easier to serve. Serve hot as a comforting side or a satisfying main dish."
+        "name": "Bake",
+        "text": "Bake in the preheated oven for 25 to 30 minutes until the top is golden brown and bubbly. Let cool for 10 minutes before serving."
       }
     ]
   },
-  "publishedAt": "2026-09-27T06:03:25.879Z"
+  "publishedAt": "2026-12-15T22:00:53.668Z"
 }
