@@ -51,150 +51,129 @@
   "servings": 4,
   "difficulty": "Medium",
   "cuisine": "Japanese",
-  "image1": "https://images.unsplash.com/photo-1676037150294-837ff0c29599?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBTYXNoaW1pJTIwT21ha2FzZSUyMFBsYXR0ZXIlMjBKYXBhbmVzZSUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk1ODA0MjIwfDA&ixlib=rb-4.1.0&q=85",
-  "image2": "https://images.unsplash.com/photo-1743653258526-84f0245660c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxhdXRoZW50aWMlMjBTYXNoaW1pJTIwT21ha2FzZSUyMFBsYXR0ZXIlMjBKYXBhbmVzZSUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk1ODA0MjIwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-  "description": "Sashimi Omakase Platter offers a chef's curated selection of the freshest seasonal seafood, expertly sliced and presented to highlight its natural flavors and textures. This exquisite Japanese culinary experience emphasizes quality ingredients and the artistry of preparation, creating a visually stunning and delicious array. Each piece is a testament to the ocean's bounty, served simply to allow its inherent beauty to shine.",
+  "image1": "https://images.unsplash.com/photo-1676037150294-837ff0c29599?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBTYXNoaW1pJTIwT21ha2FzZSUyMFBsYXR0ZXIlMjBKYXBhbmVzZSUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk3NTkxNjQyfDA&ixlib=rb-4.1.0&q=85",
+  "image2": "https://images.unsplash.com/photo-1743653258526-84f0245660c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxhdXRoZW50aWMlMjBTYXNoaW1pJTIwT21ha2FzZSUyMFBsYXR0ZXIlMjBKYXBhbmVzZSUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk3NTkxNjQyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "description": "Experience the finest cuts of ocean-fresh fish artfully arranged on a traditional platter. This omakase selection highlights the pristine flavors and textures of premium Japanese seafood. Every slice is meticulously prepared to offer an unforgettable culinary journey.",
   "ingredients": [
     {
-      "item": "Fresh Tuna (Maguro) Saku Block",
+      "item": "sushi grade salmon fillet",
       "amount": "200g",
-      "notes": "sushi-grade"
+      "notes": "sliced for sashimi"
     },
     {
-      "item": "Fresh Salmon (Sake) Saku Block",
+      "item": "sushi grade tuna loin",
       "amount": "200g",
-      "notes": "sushi-grade"
+      "notes": "sliced for sashimi"
     },
     {
-      "item": "Fresh Yellowtail (Hamachi) Saku Block",
+      "item": "yellowtail hamachi",
       "amount": "150g",
-      "notes": "sushi-grade"
+      "notes": "thinly sliced"
     },
     {
-      "item": "Scallops (Hotate)",
-      "amount": "4 large",
-      "notes": "sashimi-grade"
+      "item": "fresh scallops",
+      "amount": "4 pieces",
+      "notes": "halved horizontally"
     },
     {
-      "item": "Sweet Shrimp (Amaebi)",
-      "amount": "8 pieces",
-      "notes": "sashimi-grade"
+      "item": "daikon radish",
+      "amount": "1 whole",
+      "notes": "peeled and julienned into ken"
     },
     {
-      "item": "Japanese Cucumber",
-      "amount": "1 small",
-      "notes": "for garnish"
+      "item": "fresh shiso leaves",
+      "amount": "8 leaves",
+      "notes": "rinsed and dried"
     },
     {
-      "item": "Daikon Radish",
-      "amount": "10 cm piece",
-      "notes": "for garnish"
+      "item": "wasabi paste",
+      "amount": "2 tbsp",
+      "notes": "freshly prepared"
     },
     {
-      "item": "Shiso Leaves",
-      "amount": "8 pieces",
-      "notes": "for garnish"
-    },
-    {
-      "item": "Wasabi",
-      "amount": "to taste",
-      "notes": "fresh or paste"
-    },
-    {
-      "item": "Pickled Ginger (Gari)",
-      "amount": "to taste",
+      "item": "japanese soy sauce",
+      "amount": "4 small bowls",
       "notes": "for serving"
-    },
-    {
-      "item": "Soy Sauce",
-      "amount": "to taste",
-      "notes": "high quality, for dipping"
     }
   ],
   "instructions": [
     {
       "step": 1,
-      "title": "Prepare Garnishes",
-      "text": "Thinly julienne the daikon radish to create a delicate bed for the sashimi. Slice the Japanese cucumber into very thin rounds or small decorative pieces. Rinse the julienned daikon in ice water for a few minutes to crisp it up, then drain thoroughly and pat dry.",
-      "time": "10 min"
+      "title": "Prepare the workspace",
+      "text": "Sanitize all cutting boards and knives thoroughly. Keep your fish refrigerated until the absolute last moment to maintain optimal freshness and food safety.",
+      "time": "5 min"
     },
     {
       "step": 2,
-      "title": "Slice the Tuna (Maguro)",
-      "text": "Using a very sharp, long sashimi knife, carefully slice the sushi-grade tuna against the grain into uniform 0.5 cm thick pieces. Aim for clean, single cuts to maintain the integrity of the fish. Arrange these slices neatly on a clean plate or tray, keeping them cool.",
+      "title": "Slice the tuna",
+      "text": "Using a sharp yanagiba knife in a single smooth pulling motion, cut the tuna block into uniform rectangular slices approximately one centimeter thick.",
       "time": "5 min"
     },
     {
       "step": 3,
-      "title": "Slice the Salmon (Sake)",
-      "text": "Repeat the slicing process for the sushi-grade salmon, cutting it into similar 0.5 cm thick pieces. Salmon can often be sliced slightly thicker if preferred, given its rich texture. Place these slices on a separate section, ensuring they remain chilled.",
-      "time": "5 min"
+      "title": "Slice the salmon and yellowtail",
+      "text": "Continue slicing the salmon and yellowtail with clean, decisive cuts. Wipe the knife blade with a damp cloth between cuts to ensure pristine edges.",
+      "time": "8 min"
     },
     {
       "step": 4,
-      "title": "Slice the Yellowtail (Hamachi)",
-      "text": "Carefully slice the sushi-grade yellowtail into elegant 0.5 cm thick pieces. Yellowtail is known for its delicate marbling and buttery texture, so handle it gently. Add these slices to the growing selection of fish.",
+      "title": "Prepare the garnishes",
+      "text": "Arrange the julienned daikon radish and fresh shiso leaves on your serving platter to create a vibrant bed for the delicate seafood pieces.",
       "time": "5 min"
     },
     {
       "step": 5,
-      "title": "Prepare Scallops and Sweet Shrimp",
-      "text": "For the sashimi-grade scallops, if they are very thick, slice them horizontally into two or three thinner discs. For the sweet shrimp, gently peel the shells, leaving the tails intact for an appealing presentation. If necessary, carefully devein the shrimp.",
-      "time": "5 min"
+      "title": "Plate the sashimi",
+      "text": "Artfully arrange the sliced fish over the daikon bed, overlapping each piece slightly. Group similar fish together and place the halved scallops in a prominent spot.",
+      "time": "7 min"
     },
     {
       "step": 6,
-      "title": "Assemble the Platter",
-      "text": "Artfully arrange all the sliced sashimi, scallops, and sweet shrimp on a large, chilled platter. Use the julienned daikon and cucumber as a fresh, vibrant base or as decorative accents. Tuck shiso leaves strategically under some pieces of fish for a burst of color and a subtle aromatic touch.",
-      "time": "3 min"
-    },
-    {
-      "step": 7,
-      "title": "Garnish and Serve",
-      "text": "Place small, neat mounds of fresh wasabi and delicate curls of pickled ginger (gari) strategically on the platter, complementing the seafood. Serve the Sashimi Omakase Platter immediately with individual small dishes of high-quality soy sauce for dipping, allowing guests to savor the exquisite flavors.",
-      "time": "2 min"
+      "title": "Garnish and serve",
+      "text": "Add a dollop of fresh wasabi and pickled ginger on the side of the platter. Serve immediately alongside individual bowls of premium Japanese soy sauce.",
+      "time": "5 min"
     }
   ],
   "nutritionTable": {
     "calories": "380 kcal",
-    "protein": "18g",
-    "carbs": "45g",
+    "protein": "32g",
+    "carbs": "8g",
     "fat": "14g",
-    "fiber": "4g",
-    "sugar": "5g",
+    "fiber": "2g",
+    "sugar": "3g",
     "sodium": "520mg",
-    "cholesterol": "60mg"
+    "cholesterol": "65mg"
   },
   "tags": [
-    "Japanese",
     "Japanese",
     "authentic",
     "traditional",
     "seafood",
-    "Sashimi Omakase Platter"
+    "Sashimi Omakase Platter",
+    "sushi"
   ],
   "tips": [
-    "Always use the freshest, sushi-grade fish from a reputable source. The quality of the fish is paramount for sashimi.",
-    "Keep all ingredients, especially the fish, very cold throughout the preparation process to maintain freshness and texture.",
-    "Use a very sharp, long sashimi knife (yanagiba) and slice with a single, smooth pull to avoid tearing the delicate fish flesh."
+    "Always use a long, single-bevel sashimi knife like a yanagiba to slice fish cleanly without tearing the delicate flesh.",
+    "Keep your fish as cold as possible throughout the preparation process by placing your cutting board over an ice pack if necessary.",
+    "Serve the platter immediately after assembly so the fish does not lose its ideal temperature and texture."
   ],
-  "rating": 4.8,
+  "rating": 4.9,
   "reviews": 312,
-  "article": "The world of Japanese cuisine is a realm of delicate flavors, exquisite textures, and profound artistry. Among its many treasures, few experiences rival the elegance and sensory delight of a Sashimi Omakase Platter. More than just a meal, it's a curated journey through the ocean's bounty, guided by the expert hand and discerning eye of a chef. This article will delve into what makes this particular offering so special, providing insights into its components, preparation, and how to truly appreciate its nuanced beauty.\n\n## What is Sashimi Omakase Platter?\nTo understand a Sashimi Omakase Platter, we must first break down its components. \"Sashimi\" refers to thinly sliced, raw seafood, served without rice (unlike sushi). The essence of sashimi lies in the quality of the fish and the precision of the cut, allowing the natural flavors and textures of the seafood to shine. \"Omakase,\" a Japanese phrase meaning \"I'll leave it up to you,\" signifies a dining experience where the chef has complete creative freedom to select and prepare the dishes. It’s a testament to trust in the chef’s expertise, knowledge of seasonal ingredients, and culinary vision.\n\nAt its heart, a Sashimi Omakase Platter is a chef's artistic interpretation of the freshest, most exceptional raw fish and seafood available that day. It's a dynamic presentation, often changing daily based on market availability, seasonality, and the chef's inspiration. Diners are treated to a diverse array of seafood, each piece carefully chosen for its peak flavor, texture, and visual appeal. This often includes a spectrum of tuna cuts (lean akami, medium-fat chutoro, and fatty otoro), salmon, yellowtail (hamachi), scallops (hotate), sea urchin (uni), sweet shrimp (amaebi), and various seasonal white fish. The beauty of omakase is the element of surprise and the opportunity to try unique, often rare, selections you might not order otherwise.\n\n## Ingredients You Need\nWhile the chef's choice is paramount in a restaurant setting, understanding the ingredients is key to appreciating or even attempting to create a simplified Sashimi Omakase Platter at home. The absolute foundation is **sashimi-grade fresh seafood**. This isn't just a marketing term; it indicates fish that has been handled and frozen in a way that makes it safe for raw consumption, often caught and processed specifically for sashimi.\n\nEssential seafood types typically include:\n*   **Tuna (Maguro):** Various cuts like Akami (lean red meat), Chutoro (medium fatty belly), and Otoro (finest, fattiest belly).\n*   **Salmon (Sake):** Often from Atlantic or Pacific sources, known for its rich, buttery texture.\n*   **Yellowtail (Hamachi):** A firm, rich fish with a distinctive flavor.\n*   **Scallop (Hotate):** Sweet, delicate, and often served whole or sliced.\n*   **Sea Urchin (Uni):** A creamy, briny delicacy with a unique umami flavor.\n*   **Sweet Shrimp (Amaebi):** Served raw, offering a distinct sweetness.\n*   **Mackerel (Saba):** Often lightly cured (shime saba) for flavor and preservation.\n*   **Snapper (Tai) or Sea Bream:** Delicate white fish, often served with a hint of citrus.\n\nAccompaniments are crucial for enhancing the experience without overpowering the delicate flavors:\n*   **Fresh Wasabi:** Ideally, freshly grated from the rhizome, offering a subtle heat and earthy aroma, far superior to paste.\n*   **Soy Sauce (Shoyu):** A high-quality, light soy sauce is preferred for dipping.\n*   **Pickled Ginger (Gari):** Essential for cleansing the palate between different types of fish.\n*   **Shiso Leaves:** Aromatic herbs used as a garnish or wrapper.\n*   **Daikon Radish:** Finely shredded, it adds a refreshing crunch and visual appeal.\n*   **Lemon Wedges:** A squeeze of fresh lemon can brighten certain fish.\n\n## Step-by-Step Instructions\nCrafting a Sashimi Omakase Platter at home, even a simplified version, requires attention to detail, starting with sourcing.\n\n1.  **Source the Best Fish:** This is non-negotiable. Find a reputable fishmonger or Japanese market that specializes in sashimi-grade fish. Ask questions about freshness and origin.\n2.  **Prepare Your Workspace:** Ensure your cutting board, knives, and hands are impeccably clean. A cold environment helps maintain fish freshness.\n3.  **Chill Your Platter:** A cold serving platter will help keep the sashimi at an optimal temperature.\n4.  **Sharpen Your Knife:** A razor-sharp, thin-bladed knife (a Japanese yanagiba is ideal, but a very sharp chef's knife can suffice) is critical for clean, precise cuts that don't damage the fish fibers.\n5.  **Slice the Fish:**\n    *   Work quickly to keep the fish cold.\n    *   Slice against the grain for most fish to ensure tenderness.\n    *   Use a single, smooth pull-cut motion rather than a sawing motion.\n    *   Aim for consistent thickness, typically 1/8 to 1/4 inch, depending on the fish type. Thicker cuts are often reserved for fattier fish like otoro.\n6.  **Arrange the Platter:** This is where artistry comes in.\n    *   Consider color, texture, and height.\n    *   Arrange different types of fish thoughtfully, perhaps grouping similar colors or contrasting them.\n    *   Use shiso leaves, shredded daikon, and other garnishes to add visual appeal and freshness. Don't overcrowd the platter.\n7.  **Serve Immediately:** Sashimi is best enjoyed within minutes of being sliced and arranged to ensure optimal freshness and temperature.\n\n## Pro Tips for the Best Results\nTo truly elevate your Sashimi Omakase Platter from good to unforgettable, consider these professional tips:\n\n1.  **Freshness is Paramount:** This cannot be overstressed. The quality of your raw ingredients dictates the quality of your sashimi. Seek out fish caught within a day or two.\n2.  **Temperature Control:** Keep the fish very cold until just before slicing. However, don't serve it ice-cold, as this can mute flavors. A slight chill allows the natural oils and flavors to express themselves.\n3.  **The Right Knife and Technique:** Invest in a good, sharp knife and learn proper slicing techniques. A clean cut preserves the fish's cellular structure, resulting in a superior texture and taste.\n4.  **Artful Presentation:** Sashimi is a feast for the eyes. Think about the colors, shapes, and negative space on your platter. A thoughtful arrangement enhances the dining experience.\n5.  **Less is More:** When dipping, a light touch of soy sauce is usually sufficient. Drowning delicate sashimi in soy sauce masks its natural flavor. Likewise, use wasabi sparingly to complement, not overwhelm.\n6.  **Palate Cleansers:** Don't underestimate the role of pickled ginger (gari). It's designed to refresh your palate between different types of fish, allowing you to fully appreciate each unique flavor.\n7.  **Embrace Seasonality:** A chef's omakase often highlights seasonal catches. Research what fish is best during different times of the year to ensure peak flavor.\n\n## Serving Suggestions\nThe way a Sashimi Omakase Platter is served significantly contributes to the overall experience, ensuring your Sashimi Omakase Platter is enjoyed to its fullest.\n\n*   **Platter Choice:** Use an elegant, clean platter, ideally ceramic or a beautiful wooden board. A chilled platter is a bonus.\n*   **Individual Dishes:** Provide small, shallow dishes for soy sauce and a separate small mound of freshly grated wasabi. Offer a small portion of pickled ginger on the side for each diner.\n*   **Beverages:** The ideal accompaniments are those that won't overpower the delicate flavors of the sashimi.\n    *   **Sake:** A crisp, dry Junmai or Ginjo sake is a classic pairing.\n    *   **Wine:** Light, dry white wines like Sauvignon Blanc, Pinot Grigio, or a dry Riesling can complement well.\n    *   **Tea:** Japanese green tea, such as sencha or hojicha, is always a refreshing choice.\n    *   **Water:** Sparkling water or still water helps cleanse the palate.\n*   **Pacing:** Encourage guests to savor each piece. Sashimi is not meant to be rushed. Discuss the different textures and flavors as you go.\n*   **Context:** A Sashimi Omakase Platter is perfect as an elegant appetizer for a multi-course Japanese meal or as a sophisticated, light main course for an intimate dinner party.\n\n## Variations and Substitutions\nWhile traditional Japanese sashimi is the benchmark, there are ways to introduce variety and adapt to availability.\n\n*   **Seasonal Focus:** Instead of a fixed menu, let the season dictate your selection. In autumn, you might find excellent mackerel or bonito, while spring might bring different varieties of white fish.\n*   **Shellfish Omakase:** Create a platter focused entirely on various shellfish – different types of clams, abalone, oysters, or unique local shrimp.\n*   **Vegetarian \"Sashimi\":** For those avoiding meat, creative plant-based options can mimic the look and texture. Thickly sliced avocado, marinated watermelon (surprisingly similar in texture to tuna when prepared correctly), thinly sliced beets, or blanched king oyster mushrooms can be artfully arranged. While not true sashimi, they offer a similar aesthetic and culinary experience.\n*   **Fusion Elements:** While purists might raise an eyebrow, a very light drizzle of high-quality olive oil, a sprinkle of sea salt, a dash of yuzu kosho (a spicy citrus paste), or a hint of ponzu (citrus soy sauce) can add interesting twists to certain fish without overpowering them.\n*   **Lightly Seared (Tataki):** Occasionally, a Sashimi Omakase Platter might include one or two pieces of lightly seared fish (like tuna or bonito tataki) for textural contrast, offering a smoky exterior with a raw interior.\n\nWhether you're enjoying a professional Sashimi Omakase Platter at a high-end restaurant or meticulously assembling a simplified version at home, it's an experience that celebrates the ocean's gifts and the artistry of Japanese culinary tradition. It's a journey of discovery, offering a blend of exquisite flavors, textures, and visual beauty that truly captivates the senses.",
+  "article": "Step into a high-end Tokyo sushi bar, and you will likely hear the words \"omakase,\" which translates to \"I leave it up to you.\" Combining this philosophy of ultimate culinary trust with the pristine art of raw fish yields the magnificent Sashimi Omakase Platter. Rather than ordering from a standard menu, diners who choose this experience place their meal in the hands of the master chef, who selects the absolute freshest catch of the day. Recreating this luxurious dining experience at home is surprisingly attainable, allowing you to impress guests and indulge in restaurant-quality Japanese seafood in your own dining room.\n\n## What is Sashimi Omakase Platter?\n\nAt its core, a Sashimi Omakase Platter is a curated assortment of raw fish and seafood, expertly sliced and artfully arranged without rice. Unlike nigiri or sushi rolls, which pair fish with vinegared rice, sashimi is all about celebrating the pure, unadulterated flavor, texture, and natural sweetness of the ocean. The \"omakase\" aspect means there are no strict rules regarding what goes onto the plate; instead, variety, seasonality, and visual harmony dictate the composition. A traditional platter typically showcases a balance of lean white fish, rich and buttery fatty fish, and vibrant shellfish, all chosen to take your palate on a textural journey from delicate to decadent.\n\n## Ingredients You Need\n\nTo build an unforgettable seafood arrangement, sourcing high-quality ingredients is paramount. Because the fish is served raw, you must visit a reputable Japanese fish market or a trusted specialty seafood purveyor and explicitly ask for \"sushi-grade\" or \"sashimi-grade\" fish. \n\nHere is a shopping list to inspire your creation:\n\n- Salmon: Look for King or Tasmanian salmon for a rich, buttery texture and vibrant orange color.\n- Tuna: A mix of Akami (lean red loin), Chutoro (medium-fatty belly), and Otoro (fatty belly) provides a stunning visual and textural contrast.\n- White Fish: Sea bream (tai), flounder (hirame), or yellowtail (hamachi) offer a firm bite and clean, subtle flavor.\n- Shellfish: Sweet botan ebi (spot prawns), fresh sea urchin (uni), or thinly sliced scallops (hotate).\n- Garnishes: Daikon radish (spiralized into delicate strands), Shiso leaves, edible flowers, and fresh cucumber ribbons.\n- Condiments: Real freshly grated Wasabi root (or high-quality prepared wasabi), premium dark soy sauce, and pickled ginger (gari).\n\n## Step-by-Step Instructions\n\nAssembling your very own Sashimi Omakase Platter is an exercise in culinary mindfulness. Follow these steps to ensure safety, beauty, and incredible flavor:\n\n1. Preparation and Safety: Ensure your workspace, cutting board, and knife are impeccably clean. Use a very sharp, single-bevel Japanese yanagiba knife if possible. A dull knife will tear the delicate flesh rather than slicing it cleanly.\n2. Temperature Control: Keep your seafood refrigerated until the very last second. Room-temperature raw fish loses its desirable firmness and compromises food safety.\n3. The Slicing Technique: Slice the fish against the grain in steady, single-motion pulls toward yourself. Aim for bite-sized pieces that are roughly a quarter-inch thick. \n4. Arranging the Base: Place a bed of shredded daikon radish and vibrant green shiso leaves on a chilled platter or wooden board to act as a bed for the seafood.\n5. Plating the Seafood: Arrange your ingredients thoughtfully. Group similar fish together, but alternate colors and textures—place bright orange salmon next to pale white sea bream and deep red tuna. Ensure every piece looks inviting and accessible.\n6. Final Garnishes: Add dollops of wasabi, a mound of pickled ginger, and delicate herbs or edible blossoms to elevate the visual presentation before serving immediately.\n\n## Pro Tips for the Best Results\n\nAchieving professional results at home comes down to mastering a few chef-level details. First, always slice your seafood while it is still deeply chilled; it holds its shape much better and prevents messy cuts. Second, pay attention to the knife angle. Holding your knife at a slight slant creates wider, more elegant slices that show off the marbling of the fish, especially on cuts like fatty tuna. Third, invest in a dedicated sashimi knife and keep it honed. Finally, do not overcrowd your plate. Negative space is essential in Japanese food presentation, allowing each individual piece of seafood to shine as a work of art.\n\n## Serving Suggestions\n\nServing a raw fish feast is as much about the ritual as it is about the food. Provide each guest with a small dipping dish for soy sauce, though remind them that high-quality fish should be lightly brushed with soy sauce rather than aggressively drowned in it. Offer small bowls of freshly steamed Japanese rice or miso soup on the side for those who want a warm element to balance the cool, refreshing nature of the raw seafood. To drink, pair your meal with a crisp, dry Junmai Ginjo sake, a cold Japanese lager, or a mineral-driven white wine like Sauvignon Blanc to complement the rich oils of the fish.\n\n## Variations and Substitutions\n\nThe beauty of crafting a Sashimi Omakase Platter is its endless versatility based on regional availability and personal preference. If you live in an area where certain Japanese species are hard to find, feel free to substitute with locally caught sustainable options like wild striped bass, Pacific halibut, or fresh local sweet shrimp. For a dramatic touch of luxury, top your scallops or white fish with a tiny pinch of flaked sea salt and a drop of truffle oil, or crown a piece of salmon with a dab of savory caviar. Vegetarians and those avoiding raw meat can even create a plant-based version using marinated king oyster mushrooms, avocado, and heirloom tomatoes styled to mimic the look and feel of a traditional raw fish board.",
   "jsonLdSchema": {
     "@context": "https://schema.org",
     "@type": "Recipe",
     "name": "Sashimi Omakase Platter",
     "description": "Learn how to make authentic Sashimi Omakase Platter. This easy Japanese recipe includes step-by-step instructions, tips, and serving ideas.",
     "image": [
-      "https://images.unsplash.com/photo-1676037150294-837ff0c29599?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBTYXNoaW1pJTIwT21ha2FzZSUyMFBsYXR0ZXIlMjBKYXBhbmVzZSUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk1ODA0MjIwfDA&ixlib=rb-4.1.0&q=85",
-      "https://images.unsplash.com/photo-1743653258526-84f0245660c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxhdXRoZW50aWMlMjBTYXNoaW1pJTIwT21ha2FzZSUyMFBsYXR0ZXIlMjBKYXBhbmVzZSUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk1ODA0MjIwfDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1676037150294-837ff0c29599?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBTYXNoaW1pJTIwT21ha2FzZSUyMFBsYXR0ZXIlMjBKYXBhbmVzZSUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk3NTkxNjQyfDA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1743653258526-84f0245660c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxhdXRoZW50aWMlMjBTYXNoaW1pJTIwT21ha2FzZSUyMFBsYXR0ZXIlMjBKYXBhbmVzZSUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk3NTkxNjQyfDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "author": {
       "@type": "Organization",
       "name": "FoodHive World"
     },
-    "datePublished": "2026-11-27T18:30:57.997Z",
+    "datePublished": "2026-12-18T11:30:50.753Z",
     "prepTime": "PT20M",
     "cookTime": "PT35M",
     "totalTime": "PT55M",
@@ -212,55 +191,47 @@
       "calories": "380 kcal"
     },
     "recipeIngredient": [
-      "200g Fresh Tuna (Maguro) Saku Block",
-      "200g Fresh Salmon (Sake) Saku Block",
-      "150g Fresh Yellowtail (Hamachi) Saku Block",
-      "4 large Scallops (Hotate)",
-      "8 pieces Sweet Shrimp (Amaebi)",
-      "1 small Japanese Cucumber",
-      "10 cm piece Daikon Radish",
-      "8 pieces Shiso Leaves",
-      "to taste Wasabi",
-      "to taste Pickled Ginger (Gari)",
-      "to taste Soy Sauce"
+      "200g sushi grade salmon fillet",
+      "200g sushi grade tuna loin",
+      "150g yellowtail hamachi",
+      "4 pieces fresh scallops",
+      "1 whole daikon radish",
+      "8 leaves fresh shiso leaves",
+      "2 tbsp wasabi paste",
+      "4 small bowls japanese soy sauce"
     ],
     "recipeInstructions": [
       {
         "@type": "HowToStep",
-        "name": "Prepare Garnishes",
-        "text": "Thinly julienne the daikon radish to create a delicate bed for the sashimi. Slice the Japanese cucumber into very thin rounds or small decorative pieces. Rinse the julienned daikon in ice water for a few minutes to crisp it up, then drain thoroughly and pat dry."
+        "name": "Prepare the workspace",
+        "text": "Sanitize all cutting boards and knives thoroughly. Keep your fish refrigerated until the absolute last moment to maintain optimal freshness and food safety."
       },
       {
         "@type": "HowToStep",
-        "name": "Slice the Tuna (Maguro)",
-        "text": "Using a very sharp, long sashimi knife, carefully slice the sushi-grade tuna against the grain into uniform 0.5 cm thick pieces. Aim for clean, single cuts to maintain the integrity of the fish. Arrange these slices neatly on a clean plate or tray, keeping them cool."
+        "name": "Slice the tuna",
+        "text": "Using a sharp yanagiba knife in a single smooth pulling motion, cut the tuna block into uniform rectangular slices approximately one centimeter thick."
       },
       {
         "@type": "HowToStep",
-        "name": "Slice the Salmon (Sake)",
-        "text": "Repeat the slicing process for the sushi-grade salmon, cutting it into similar 0.5 cm thick pieces. Salmon can often be sliced slightly thicker if preferred, given its rich texture. Place these slices on a separate section, ensuring they remain chilled."
+        "name": "Slice the salmon and yellowtail",
+        "text": "Continue slicing the salmon and yellowtail with clean, decisive cuts. Wipe the knife blade with a damp cloth between cuts to ensure pristine edges."
       },
       {
         "@type": "HowToStep",
-        "name": "Slice the Yellowtail (Hamachi)",
-        "text": "Carefully slice the sushi-grade yellowtail into elegant 0.5 cm thick pieces. Yellowtail is known for its delicate marbling and buttery texture, so handle it gently. Add these slices to the growing selection of fish."
+        "name": "Prepare the garnishes",
+        "text": "Arrange the julienned daikon radish and fresh shiso leaves on your serving platter to create a vibrant bed for the delicate seafood pieces."
       },
       {
         "@type": "HowToStep",
-        "name": "Prepare Scallops and Sweet Shrimp",
-        "text": "For the sashimi-grade scallops, if they are very thick, slice them horizontally into two or three thinner discs. For the sweet shrimp, gently peel the shells, leaving the tails intact for an appealing presentation. If necessary, carefully devein the shrimp."
+        "name": "Plate the sashimi",
+        "text": "Artfully arrange the sliced fish over the daikon bed, overlapping each piece slightly. Group similar fish together and place the halved scallops in a prominent spot."
       },
       {
         "@type": "HowToStep",
-        "name": "Assemble the Platter",
-        "text": "Artfully arrange all the sliced sashimi, scallops, and sweet shrimp on a large, chilled platter. Use the julienned daikon and cucumber as a fresh, vibrant base or as decorative accents. Tuck shiso leaves strategically under some pieces of fish for a burst of color and a subtle aromatic touch."
-      },
-      {
-        "@type": "HowToStep",
-        "name": "Garnish and Serve",
-        "text": "Place small, neat mounds of fresh wasabi and delicate curls of pickled ginger (gari) strategically on the platter, complementing the seafood. Serve the Sashimi Omakase Platter immediately with individual small dishes of high-quality soy sauce for dipping, allowing guests to savor the exquisite flavors."
+        "name": "Garnish and serve",
+        "text": "Add a dollop of fresh wasabi and pickled ginger on the side of the platter. Serve immediately alongside individual bowls of premium Japanese soy sauce."
       }
     ]
   },
-  "publishedAt": "2026-11-27T18:30:57.997Z"
+  "publishedAt": "2026-12-18T11:30:50.753Z"
 }
