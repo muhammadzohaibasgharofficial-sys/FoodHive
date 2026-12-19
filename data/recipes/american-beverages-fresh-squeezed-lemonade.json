@@ -51,77 +51,72 @@
   "servings": 4,
   "difficulty": "Easy",
   "cuisine": "American",
-  "image1": "https://images.unsplash.com/photo-1507281549113-040fcfef650e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBGcmVzaCUyMFNxdWVlemVkJTIwTGVtb25hZGUlMjBBbWVyaWNhbiUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk2ODA1MDA3fDA&ixlib=rb-4.1.0&q=85",
-  "image2": "https://images.unsplash.com/photo-1583165583052-b443a2264ac2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxhdXRoZW50aWMlMjBGcmVzaCUyMFNxdWVlemVkJTIwTGVtb25hZGUlMjBBbWVyaWNhbiUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk2ODA1MDA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-  "description": "Nothing beats the thirst-quenching taste of homemade Fresh Squeezed Lemonade on a warm summer afternoon. This traditional American recipe combines freshly squeezed citrus juice with a simple sugar syrup and ice cold water for the ultimate balance of sweet and tart flavors.",
+  "image1": "https://images.unsplash.com/photo-1507281549113-040fcfef650e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBGcmVzaCUyMFNxdWVlemVkJTIwTGVtb25hZGUlMjBBbWVyaWNhbiUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk3Njg4ODM2fDA&ixlib=rb-4.1.0&q=85",
+  "image2": "https://images.unsplash.com/photo-1583165583052-b443a2264ac2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxhdXRoZW50aWMlMjBGcmVzaCUyMFNxdWVlemVkJTIwTGVtb25hZGUlMjBBbWVyaWNhbiUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk3Njg4ODM2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "description": "Experience the ultimate taste of summer with a refreshing glass of homemade Fresh Squeezed Lemonade. Made from simple ingredients like freshly squeezed lemons, pure cane sugar, and ice-cold water, this timeless American beverage balances tartness and sweetness to perfection.",
   "ingredients": [
     {
-      "item": "fresh lemons",
+      "item": "Fresh lemons",
       "amount": "6 large",
-      "notes": "juiced"
+      "notes": "room temperature for maximum juice"
     },
     {
-      "item": "granulated sugar",
+      "item": "Granulated sugar",
       "amount": "1 cup",
-      "notes": "for simple syrup"
+      "notes": "for making the simple syrup"
     },
     {
-      "item": "water",
+      "item": "Water for syrup",
       "amount": "1 cup",
-      "notes": "for simple syrup"
+      "notes": "hot water to dissolve sugar"
     },
     {
-      "item": "cold water",
-      "amount": "4 cups",
-      "notes": "for dilution"
+      "item": "Cold water",
+      "amount": "3 to 4 cups",
+      "notes": "to dilute the lemonade"
     },
     {
-      "item": "ice cubes",
+      "item": "Ice cubes",
       "amount": "2 cups",
       "notes": "for serving"
-    },
-    {
-      "item": "lemon slices",
-      "amount": "1 whole",
-      "notes": "for garnish"
     }
   ],
   "instructions": [
     {
       "step": 1,
-      "title": "Prepare Simple Syrup",
-      "text": "Combine one cup of granulated sugar and one cup of water in a small saucepan over medium heat, stirring until the sugar completely dissolves.",
-      "time": "5 min"
-    },
-    {
-      "step": 2,
-      "title": "Cool Syrup",
-      "text": "Remove the simple syrup from the heat source and let it cool completely to room temperature before mixing with the citrus juice.",
+      "title": "Make Simple Syrup",
+      "text": "Combine one cup of granulated sugar and one cup of water in a small saucepan over medium heat stirring until the sugar completely dissolves then remove from heat and let cool.",
       "time": "10 min"
     },
     {
-      "step": 3,
-      "title": "Juice Lemons",
-      "text": "Roll the fresh lemons firmly on the countertop to soften them, then cut in half and squeeze to extract fresh juice until you have one cup.",
+      "step": 2,
+      "title": "Juice the Lemons",
+      "text": "Roll the lemons firmly on the counter to break down the membranes before slicing them in half and squeezing out all the fresh juice using a handheld citrus reamer.",
       "time": "5 min"
     },
     {
-      "step": 4,
-      "title": "Strain Juice",
-      "text": "Pour the freshly squeezed lemon juice through a fine mesh strainer into a large pitcher to remove any stray seeds and pulp.",
+      "step": 3,
+      "title": "Strain the Juice",
+      "text": "Pour the freshly squeezed lemon juice through a fine mesh strainer into a pitcher to remove any seeds and unwanted pulp for a smooth texture.",
       "time": "2 min"
     },
     {
-      "step": 5,
+      "step": 4,
       "title": "Combine Ingredients",
-      "text": "Add the cooled simple syrup and four cups of cold water to the pitcher with the lemon juice, stirring thoroughly to combine.",
+      "text": "Pour the cooled simple syrup into the pitcher with the lemon juice and stir thoroughly to blend the flavors together.",
+      "time": "3 min"
+    },
+    {
+      "step": 5,
+      "title": "Add Cold Water",
+      "text": "Add three to four cups of cold water to the pitcher depending on how sweet or tart you prefer your drink and stir well.",
       "time": "3 min"
     },
     {
       "step": 6,
       "title": "Chill and Serve",
-      "text": "Refrigerate the lemonade for at least thirty minutes, then serve over ice cubes garnished with fresh lemon slices.",
-      "time": "10 min"
+      "text": "Place the lemonade in the refrigerator to chill for at least thirty minutes then serve over tall glasses filled with fresh ice cubes and lemon slices.",
+      "time": "12 min"
     }
   ],
   "nutritionTable": {
@@ -129,41 +124,41 @@
     "protein": "0g",
     "carbs": "36g",
     "fat": "0g",
-    "fiber": "0g",
+    "fiber": "1g",
     "sugar": "34g",
     "sodium": "5mg",
     "cholesterol": "0mg"
   },
   "tags": [
     "American",
-    "authentic",
-    "traditional",
+    "classic",
+    "homemade",
     "beverages",
     "Fresh Squeezed Lemonade",
-    "summer drinks"
+    "summer"
   ],
   "tips": [
-    "Roll lemons on the counter firmly before squeezing to release maximum juice.",
-    "Making a simple syrup ensures the sugar dissolves completely without graininess.",
-    "Adjust the amount of cold water to suit your personal preference for sweetness."
+    "Roll your lemons on the countertop firmly before juicing to release the maximum amount of juice.",
+    "Making a simple syrup instead of adding raw sugar ensures the sweetener dissolves evenly without graininess.",
+    "Store leftover lemonade in a sealed glass pitcher in the refrigerator for up to five days."
   ],
   "rating": 4.9,
-  "reviews": 312,
-  "article": "There is very little that can rival the pure, nostalgic joy of an ice-cold glass of fresh squeezed lemonade on a sweltering summer afternoon. Unlike the neon-yellow powders and overly processed bottled varieties found on grocery store shelves, a homemade batch offers a vibrant, zesty punch that instantly revitalizes the senses. This quintessential American beverage has been a staple of backyard barbecues, roadside stands, and front porches for generations, and for good reason. It is remarkably simple to make yet delivers an explosion of crisp, refreshing flavor that store-bought alternatives simply cannot replicate. \n\n## What is Fresh Squeezed Lemonade?\n\nAt its core, fresh squeezed lemonade is a classic non-alcoholic beverage made from just a few fundamental components: freshly extracted lemon juice, sweetener, and water. Unlike carbonated sodas or heavy fruit punches, its appeal lies in its clean, tart simplicity. The magic of a truly great glass of fresh squeezed lemonade rests in the delicate balance between the mouth-puckering acidity of real lemons and the soothing sweetness of a well-dissolved sugar syrup. \n\nWhile its exact origins are debated, sweetened lemon beverages have been documented in the Middle East and Europe for centuries before taking root in American culture. Today, it stands proudly as an American culinary icon, symbolizing warm weather, relaxation, and simple pleasures. Whether you are hosting a neighborhood gathering or looking for a midday pick-me-up, mastering this timeless recipe is a must for any home cook.\n\n## Ingredients You Need\n\nOne of the greatest things about making this drink is that you do not need a complicated shopping list. The ingredient quality matters immensely since there are so few components. Here is what you will need to get started:\n\n- Fresh Lemons: You will need about 6 to 8 medium-sized, ripe lemons. Look for fruit that feels heavy for its size and yields slightly to gentle pressure, as these are typically the juiciest. \n- Granulated Sugar: Standard white granulated sugar works best for making the simple syrup. \n- Water: You will need boiling water to dissolve the sugar completely, plus cold filtered water to dilute the mixture to the ideal drinking strength.\n- Ice: Plenty of ice cubes to serve.\n\nThat is truly all it takes! Because the ingredient list is so short, taking the time to select fresh, high-quality produce will make a massive difference in the final taste of your fresh squeezed lemonade.\n\n## Step-by-Step Instructions\n\nCreating the ultimate batch of fresh squeezed lemonade requires just a little bit of technique, specifically regarding how you sweeten the liquid. Follow these simple steps for success:\n\n1. Make the Simple Syrup: In a small saucepan, combine one cup of granulated sugar and one cup of water. Heat the mixture over medium heat, stirring occasionally, until the sugar completely dissolves and the liquid becomes clear. Remove it from the heat and allow it to cool to room temperature. (Pro tip: Never add dry sugar directly to cold water, or it will sink to the bottom and refuse to dissolve properly.)\n\n2. Juice the Lemons: While your syrup is cooling, roll your lemons firmly on the countertop to break down the interior membranes. Cut them in half and squeeze them using a manual citrus juicer or reamer. Strain the juice through a fine-mesh sieve to remove any rogue seeds and excessive pulp, aiming for about one cup of fresh juice.\n\n3. Combine and Dilute: In a large pitcher, pour in your freshly extracted lemon juice and the cooled simple syrup. Stir them together. Add three to four cups of cold water, depending on how tart or sweet you prefer your beverage. \n\n4. Chill and Serve: Place the pitcher in the refrigerator for at least an hour to let the flavors marry. Serve it over tall glasses filled with fresh ice cubes, garnished with lemon wheels and fresh mint leaves.\n\n## Pro Tips for the Best Results\n\nWhile the basic recipe is straightforward, a few culinary tricks can elevate your homemade drink from good to unforgettable. First, always use room-temperature lemons. Cold fruit yields significantly less juice, so let your lemons sit on the counter for a while before squeezing them. \n\nSecond, customize the sweetness-to-tartness ratio. Everyone's palate is different. Start by adding three cups of water to your juice and syrup mixture, taste it, and add the fourth cup only if you prefer a milder flavor. Finally, if you love that extra zesty aroma, grate a small amount of lemon zest directly into your simple syrup while it is heating, then strain it out before mixing. This unlocks the essential oils hidden in the peel, adding a deeply aromatic dimension to your fresh squeezed lemonade.\n\n## Serving Suggestions\n\nPresentation can turn a simple afternoon drink into a special occasion. Serve your beverage in classic mason jars or vintage glass pitchers filled to the brim with crystal-clear ice. To make the glasses look extra inviting, rub a lemon wedge along the rim and dip it into coarse sanding sugar before pouring. \n\nPair your drink with classic American comfort foods. It cuts effortlessly through the rich, smoky flavors of barbecue ribs, grilled hamburgers, and pulled pork sandwiches. It is equally delightful alongside a summer fruit salad, a slice of pound cake, or a buttery lobster roll on a hot beach day.\n\n## Variations and Substitutions\n\nOnce you have mastered the traditional recipe, it is fun to experiment with exciting twists. For a berry-infused option, muddle a handful of fresh strawberries or raspberries into the bottom of your pitcher, or blend them into a puree before stirring them in. \n\nIf you prefer a herbal note, steep a few sprigs of fresh lavender or fresh rosemary in your hot simple syrup while it cools. For those watching their sugar intake, agave nectar, honey, or plant-based sugar alternatives can easily replace the traditional simple syrup. \n\nUltimately, crafting a batch of fresh squeezed lemonade is a rewarding kitchen ritual that connects you to generations of tradition. With its bright color, invigorating aroma, and unbeatable flavor, it remains the ultimate American beverage for celebrating the sunny days of the year.",
+  "reviews": 425,
+  "article": "Nothing captures the essence of a warm, sunny afternoon quite like a cold glass of homemade, fresh squeezed lemonade. Across the United States, this iconic beverage holds a nostalgic place in our hearts. From backyard barbecues and neighborhood lemonade stands to bustling state fairs and summer picnics, it is the ultimate thirst-quencher. While store-bought bottles and powdered mixes are convenient, they simply cannot compete with the vibrant, zesty flavor of a drink made from scratch using real, wholesome ingredients. \n\nMaking this classic American drink at home is surprisingly easy, requiring just a few pantry staples and a little bit of arm strength. Whether you are hosting a summer gathering or simply want a refreshing treat to beat the heat, mastering the art of making this beverage is a culinary skill you will use for a lifetime. \n\n## What is Fresh Squeezed Lemonade?\n\nAt its core, fresh squeezed lemonade is a simple mixture of freshly squeezed lemon juice, water, and a sweetener, typically sugar. Unlike carbonated sodas or heavily processed juices, this traditional American beverage relies on the natural tartness of citrus balanced with simple syrup to create a harmonious flavor profile. The secret to a truly exceptional batch lies in the freshness of the fruit and the ratio of water to lemon juice and sugar, ensuring it is neither too sour nor cloyingly sweet. \n\n## Ingredients You Need\n\nTo make the ultimate batch of fresh squeezed lemonade, you only need three basic ingredients, plus water and ice. Quality matters immensely here, as every ingredient plays a starring role in the final flavor.\n\n- 5 to 6 large, ripe lemons (about 1 cup of fresh juice)\n- 1 cup granulated white sugar\n- 1 cup hot water (to dissolve the sugar)\n- 3 to 4 cups cold water (plus extra for dilution)\n- Ice cubes for serving\n- Optional garnishes: fresh mint leaves, lemon slices, or berries\n\nChoosing the right lemons is the most important step. Look for fruit that feels heavy for its size and has a slightly yielding rind, which usually indicates a high juice content. Avoid lemons that are rock hard or completely soft.\n\n## Step-by-Step Instructions\n\nCreating this delightful drink is a straightforward process, but taking the time to make a proper simple syrup is the true secret to success. Granulated sugar does not dissolve well in cold water, which is why a hot water base is essential.\n\nStep 1: Make the Simple Syrup\nIn a medium heat-safe bowl or measuring cup, combine 1 cup of granulated sugar and 1 cup of hot water. Stir the mixture vigorously until the sugar is completely dissolved and the liquid is clear. Set this aside to cool to room temperature. \n\nStep 2: Juice the Lemons\nWhile your syrup is cooling, roll your lemons firmly on the countertop using the palm of your hand. This breaks down the internal membranes and releases more juice. Cut the lemons in half and extract the juice using a manual citrus juicer or reamer. Strain the juice through a fine-mesh sieve to remove any seeds and excess pulp, aiming for about 1 cup of pure lemon juice.\n\nStep 3: Combine and Chill\nIn a large pitcher, combine the freshly squeezed lemon juice and the cooled simple syrup. Stir them together thoroughly. Add 3 to 4 cups of cold water to the pitcher, depending on how tart or sweet you prefer your beverage. Taste the mixture and adjust by adding a bit more water or lemon juice if necessary.\n\nStep 4: Serve\nPlace the pitcher in the refrigerator for at least 30 minutes to let the flavors meld and chill thoroughly. Fill tall glasses with fresh ice cubes, pour your fresh squeezed lemonade over the ice, and garnish with lemon rounds or fresh mint.\n\n## Pro Tips for the Best Results\n\nElevating your homemade beverage from good to unforgettable is all about paying attention to the small details. \n\nRoll your citrus before juicing to maximize the yield. If your lemons are at room temperature rather than straight from the fridge, they will yield significantly more juice. \n\nAlways use a fine-mesh strainer when pouring your juice into the pitcher. While some people enjoy a pulpy texture, stray seeds will create an unpleasant bitter taste if left floating in your drink.\n\nIf you are planning a party, you can make the simple syrup and juice the lemons several hours in advance. Store them separately in the refrigerator, then mix everything together just before your guests arrive so the flavor remains crisp and vibrant.\n\n## Serving Suggestions\n\nPresentation can turn a simple afternoon drink into a special occasion. Serve your beverage in a clear glass pitcher so the bright, sunny yellow color is on full display. Mason jars outfitted with paper straws add a charming, rustic touch that honors the classic American tradition. \n\nPair your drink with classic summer foods like grilled burgers, pulled pork sandwiches, or a crisp, green garden salad. The bright acidity of the beverage cuts through rich, savory foods, making it a wonderful palate cleanser during a meal.\n\n## Variations and Substitutions\n\nOnce you have mastered the traditional recipe, it is fun to experiment with exciting twists and flavor profiles. \n\nIf you prefer a honey-sweetened beverage, you can substitute the granulated sugar with mild honey, though you may need to warm it slightly with water to help it blend smoothly. For a sparkling twist, replace the cold still water with chilled club soda or sparkling mineral water.\n\nYou can also easily turn your fresh squeezed lemonade into a fruity summer punch. Muddle a handful of fresh strawberries, raspberries, or blackberries at the bottom of your pitcher before adding the liquid. Alternatively, drop a few sprigs of fresh rosemary or basil into the simple syrup while it cools to infuse an earthy, botanical depth that adults will love. \n\nBy taking a few minutes to squeeze real fruit and mix your own ingredients, you can enjoy a refreshing, timeless beverage that tastes like pure sunshine in a glass.",
   "jsonLdSchema": {
     "@context": "https://schema.org",
     "@type": "Recipe",
     "name": "Fresh Squeezed Lemonade",
     "description": "Learn how to make authentic Fresh Squeezed Lemonade. This easy American recipe includes step-by-step instructions, tips, and serving ideas.",
     "image": [
-      "https://images.unsplash.com/photo-1507281549113-040fcfef650e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBGcmVzaCUyMFNxdWVlemVkJTIwTGVtb25hZGUlMjBBbWVyaWNhbiUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk2ODA1MDA3fDA&ixlib=rb-4.1.0&q=85",
-      "https://images.unsplash.com/photo-1583165583052-b443a2264ac2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxhdXRoZW50aWMlMjBGcmVzaCUyMFNxdWVlemVkJTIwTGVtb25hZGUlMjBBbWVyaWNhbiUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk2ODA1MDA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1507281549113-040fcfef650e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBGcmVzaCUyMFNxdWVlemVkJTIwTGVtb25hZGUlMjBBbWVyaWNhbiUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk3Njg4ODM2fDA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1583165583052-b443a2264ac2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxhdXRoZW50aWMlMjBGcmVzaCUyMFNxdWVlemVkJTIwTGVtb25hZGUlMjBBbWVyaWNhbiUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk3Njg4ODM2fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "author": {
       "@type": "Organization",
       "name": "FoodHive World"
     },
-    "datePublished": "2026-12-09T08:30:15.833Z",
+    "datePublished": "2026-12-19T14:00:45.245Z",
     "prepTime": "PT20M",
     "cookTime": "PT15M",
     "totalTime": "PT35M",
@@ -181,45 +176,44 @@
       "calories": "140 kcal"
     },
     "recipeIngredient": [
-      "6 large fresh lemons",
-      "1 cup granulated sugar",
-      "1 cup water",
-      "4 cups cold water",
-      "2 cups ice cubes",
-      "1 whole lemon slices"
+      "6 large Fresh lemons",
+      "1 cup Granulated sugar",
+      "1 cup Water for syrup",
+      "3 to 4 cups Cold water",
+      "2 cups Ice cubes"
     ],
     "recipeInstructions": [
       {
         "@type": "HowToStep",
-        "name": "Prepare Simple Syrup",
-        "text": "Combine one cup of granulated sugar and one cup of water in a small saucepan over medium heat, stirring until the sugar completely dissolves."
+        "name": "Make Simple Syrup",
+        "text": "Combine one cup of granulated sugar and one cup of water in a small saucepan over medium heat stirring until the sugar completely dissolves then remove from heat and let cool."
       },
       {
         "@type": "HowToStep",
-        "name": "Cool Syrup",
-        "text": "Remove the simple syrup from the heat source and let it cool completely to room temperature before mixing with the citrus juice."
+        "name": "Juice the Lemons",
+        "text": "Roll the lemons firmly on the counter to break down the membranes before slicing them in half and squeezing out all the fresh juice using a handheld citrus reamer."
       },
       {
         "@type": "HowToStep",
-        "name": "Juice Lemons",
-        "text": "Roll the fresh lemons firmly on the countertop to soften them, then cut in half and squeeze to extract fresh juice until you have one cup."
-      },
-      {
-        "@type": "HowToStep",
-        "name": "Strain Juice",
-        "text": "Pour the freshly squeezed lemon juice through a fine mesh strainer into a large pitcher to remove any stray seeds and pulp."
+        "name": "Strain the Juice",
+        "text": "Pour the freshly squeezed lemon juice through a fine mesh strainer into a pitcher to remove any seeds and unwanted pulp for a smooth texture."
       },
       {
         "@type": "HowToStep",
         "name": "Combine Ingredients",
-        "text": "Add the cooled simple syrup and four cups of cold water to the pitcher with the lemon juice, stirring thoroughly to combine."
+        "text": "Pour the cooled simple syrup into the pitcher with the lemon juice and stir thoroughly to blend the flavors together."
+      },
+      {
+        "@type": "HowToStep",
+        "name": "Add Cold Water",
+        "text": "Add three to four cups of cold water to the pitcher depending on how sweet or tart you prefer your drink and stir well."
       },
       {
         "@type": "HowToStep",
         "name": "Chill and Serve",
-        "text": "Refrigerate the lemonade for at least thirty minutes, then serve over ice cubes garnished with fresh lemon slices."
+        "text": "Place the lemonade in the refrigerator to chill for at least thirty minutes then serve over tall glasses filled with fresh ice cubes and lemon slices."
       }
     ]
   },
-  "publishedAt": "2026-12-09T08:30:15.833Z"
+  "publishedAt": "2026-12-19T14:00:45.245Z"
 }
