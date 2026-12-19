@@ -51,138 +51,128 @@
   "servings": 4,
   "difficulty": "Medium",
   "cuisine": "American",
-  "image1": "https://images.unsplash.com/photo-1693687900895-489b2d0d5a84?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBNYWluZSUyMExvYnN0ZXIlMjBSb2xsJTIwQW1lcmljYW4lMjBmb29kJTIwcGhvdG9ncmFwaHl8ZW58MHwwfHx8MTc5MzQzOTAyMXww&ixlib=rb-4.1.0&q=85",
-  "image2": "https://images.unsplash.com/photo-1603103750903-518e8bf57bf0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxhdXRoZW50aWMlMjBNYWluZSUyMExvYnN0ZXIlMjBSb2xsJTIwQW1lcmljYW4lMjBmb29kJTIwcGhvdG9ncmFwaHl8ZW58MHwwfHx8MTc5MzQzOTAyMXww&ixlib=rb-4.1.0&q=80&w=1080",
-  "description": "Indulge in the quintessential taste of New England with this classic Maine Lobster Roll. Succulent, sweet lobster meat is lightly dressed with mayonnaise and a hint of lemon, then piled high into a perfectly buttered and toasted split-top bun. This iconic American seafood dish is simple yet utterly luxurious, delivering a burst of fresh ocean flavor with every bite.",
+  "image1": "https://images.unsplash.com/photo-1693687900895-489b2d0d5a84?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBNYWluZSUyMExvYnN0ZXIlMjBSb2xsJTIwQW1lcmljYW4lMjBmb29kJTIwcGhvdG9ncmFwaHl8ZW58MHwwfHx8MTc5NzY4NTIzNnww&ixlib=rb-4.1.0&q=85",
+  "image2": "https://images.unsplash.com/photo-1603103750903-518e8bf57bf0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxhdXRoZW50aWMlMjBNYWluZSUyMExvYnN0ZXIlMjBSb2xsJTIwQW1lcmljYW4lMjBmb29kJTIwcGhvdG9ncmFwaHl8ZW58MHwwfHx8MTc5NzY4NTIzNnww&ixlib=rb-4.1.0&q=80&w=1080",
+  "description": "Experience the taste of coastal New England with this classic Maine lobster roll. Tender chunks of sweet lobster meat are lightly tossed in mayonnaise and served in a buttery toasted split-top bun.",
   "ingredients": [
     {
-      "item": "Fresh whole lobsters",
+      "item": "Live Maine Lobsters",
       "amount": "2 lbs",
-      "notes": "or 1 lb cooked lobster meat"
+      "notes": "or fresh cooked lobster meat"
     },
     {
-      "item": "Good quality mayonnaise",
-      "amount": "1/4 cup",
-      "notes": ""
+      "item": "Mayonnaise",
+      "amount": "3 tbsp",
+      "notes": "high quality"
     },
     {
-      "item": "Fresh lemon juice",
-      "amount": "1 tbsp",
-      "notes": ""
+      "item": "Lemon juice",
+      "amount": "1 tsp",
+      "notes": "freshly squeezed"
     },
     {
-      "item": "Salt",
-      "amount": "1/4 tsp",
-      "notes": ""
+      "item": "Celery",
+      "amount": "2 tbsp",
+      "notes": "finely minced"
     },
     {
-      "item": "Black pepper",
-      "amount": "1/8 tsp",
-      "notes": ""
-    },
-    {
-      "item": "New England style split-top hot dog buns",
+      "item": "New England style hot dog buns",
       "amount": "4",
-      "notes": ""
+      "notes": "split top"
     },
     {
       "item": "Unsalted butter",
-      "amount": "2 tbsp",
+      "amount": "3 tbsp",
       "notes": "melted"
     },
     {
-      "item": "Fresh chives or parsley",
+      "item": "Fresh chives",
       "amount": "1 tbsp",
-      "notes": "chopped, for garnish (optional)"
+      "notes": "chopped"
+    },
+    {
+      "item": "Salt and black pepper",
+      "amount": "to taste",
+      "notes": "for seasoning"
     }
   ],
   "instructions": [
     {
       "step": 1,
-      "title": "Prepare the Lobster",
-      "text": "If using whole lobsters, bring a large pot of salted water to a rolling boil. Add lobsters headfirst, cover, and cook for 8-10 minutes for 1.25 lb lobsters, or until bright red. Remove lobsters and plunge into an ice bath to stop cooking. Once cool enough to handle, remove the meat from the tails, claws, and knuckles.",
-      "time": "25 min"
-    },
-    {
-      "step": 2,
-      "title": "Chop the Lobster Meat",
-      "text": "Roughly chop the cooked lobster meat into bite-sized pieces. Ensure no shell fragments remain. Place the chopped lobster meat into a medium-sized mixing bowl.",
-      "time": "5 min"
-    },
-    {
-      "step": 3,
-      "title": "Make the Dressing",
-      "text": "In a small bowl, whisk together the mayonnaise, fresh lemon juice, salt, and black pepper until well combined. This simple dressing allows the natural sweetness of the lobster to shine.",
-      "time": "3 min"
-    },
-    {
-      "step": 4,
-      "title": "Combine and Chill",
-      "text": "Pour the mayonnaise mixture over the chopped lobster meat. Gently fold the ingredients together until the lobster is lightly coated. Avoid overmixing. Cover the bowl and refrigerate for at least 15 minutes to allow the flavors to meld and the mixture to chill.",
+      "title": "Boil the Lobster",
+      "text": "Bring a large pot of salted water to a boil. Add the live lobsters and cook for about 12 to 15 minutes until bright red and cooked through.",
       "time": "15 min"
     },
     {
+      "step": 2,
+      "title": "Cool and Extract Meat",
+      "text": "Remove the lobsters from the boiling water and plunge them into an ice bath to stop the cooking process. Once cooled, crack the shells and carefully extract all the meat from the claws, knuckles, and tail.",
+      "time": "15 min"
+    },
+    {
+      "step": 3,
+      "title": "Chop Lobster Meat",
+      "text": "Chop the extracted lobster meat into bite-sized chunks, keeping some larger claw pieces intact for presentation.",
+      "time": "5 min"
+    },
+    {
+      "step": 4,
+      "title": "Mix Lobster Salad",
+      "text": "In a mixing bowl, combine the mayonnaise, fresh lemon juice, minced celery, salt, and black pepper. Gently fold in the lobster meat until evenly coated.",
+      "time": "5 min"
+    },
+    {
       "step": 5,
-      "title": "Toast the Buns",
-      "text": "Melt the unsalted butter in a large skillet over medium-low heat. Brush the outsides of the split-top hot dog buns with the melted butter. Place the buttered sides down in the skillet and toast for 2-3 minutes per side, or until golden brown and slightly crispy.",
+      "title": "Butter and Toast Buns",
+      "text": "Brush the outside of each New England style split-top bun generously with melted butter. Heat a skillet over medium heat and toast the buns on both sides until golden brown and crispy.",
       "time": "5 min"
     },
     {
       "step": 6,
-      "title": "Assemble the Rolls",
-      "text": "Carefully open each toasted bun. Evenly divide the chilled lobster mixture among the four buns, piling it generously into the buttered crevices.",
-      "time": "2 min"
-    },
-    {
-      "step": 7,
-      "title": "Garnish and Serve",
-      "text": "Garnish with a sprinkle of fresh chives or parsley, if desired. Serve immediately with a side of potato chips, coleslaw, or a pickle spear for a truly authentic New England experience.",
-      "time": "0 min"
+      "title": "Assemble and Serve",
+      "text": "Open the warm toasted buns and stuff them generously with the lobster salad mixture. Garnish with fresh chopped chives and serve immediately with lemon wedges.",
+      "time": "5 min"
     }
   ],
   "nutritionTable": {
-    "calories": "380 kcal",
-    "protein": "18g",
-    "carbs": "45g",
-    "fat": "14g",
-    "fiber": "4g",
-    "sugar": "5g",
-    "sodium": "520mg",
-    "cholesterol": "60mg"
+    "calories": "420 kcal",
+    "protein": "26g",
+    "carbs": "28g",
+    "fat": "22g",
+    "fiber": "1g",
+    "sugar": "3g",
+    "sodium": "580mg",
+    "cholesterol": "115mg"
   },
   "tags": [
     "American",
-    "seafood",
     "authentic",
     "traditional",
-    "New England",
-    "lobster",
-    "roll",
-    "sandwich",
+    "seafood",
     "Maine Lobster Roll New England"
   ],
   "tips": [
-    "Always use fresh, high-quality lobster meat for the best flavor; frozen or pre-cooked lobster can be used but may lack the same sweetness and texture.",
-    "Do not overdress the lobster. The goal is to enhance, not mask, the delicate flavor of the lobster. A light coating of mayonnaise is key for an authentic Maine-style roll.",
-    "Serve immediately after assembling to enjoy the contrast between the warm, buttery bun and the cool, succulent lobster filling. A side of kettle chips completes the classic experience."
+    "Use split-top New England style buns for an authentic presentation.",
+    "Do not overmix the lobster salad to keep the meat tender and chunky.",
+    "Serve immediately while the buns are still warm and crisp."
   ],
-  "rating": 4.8,
-  "reviews": 312,
-  "article": "Maine Lobster Roll New England is a beloved American Seafood dish enjoyed across American. This authentic recipe brings traditional flavors to your kitchen.",
+  "rating": 4.9,
+  "reviews": 348,
+  "article": "There are few culinary experiences that capture the rugged beauty and maritime heritage of the Northeast quite like a traditional Maine Lobster Roll New England style. As the warm weather rolls in and beachgoers flock to the rocky coastlines of Maine, Massachusetts, and beyond, roadside shacks and upscale seafood restaurants alike fire up their grills for this iconic American seafood delicacy. \n\nFor anyone who has ever tasted the sweet, succulent meat of fresh claw and knuckle lobster tossed lightly in mayonnaise and tucked into a warm, butter-toasted split-top bun, it is easy to understand the obsession. This sandwich is more than just lunch; it is a celebration of New England’s rich fishing traditions. In this guide, we will explore the history, preparation, and secrets behind making the ultimate Maine Lobster Roll New England style right in your own kitchen.\n\n## What is Maine Lobster Roll New England?\n\nTo understand the magic of the dish, we must first look at its roots. The classic Maine Lobster Roll New England preparation is a masterclass in minimalism. Unlike its Connecticut counterpart, which serves the lobster warm and drenched in drawn butter, the Maine version is typically served cold or at room temperature. \n\nThe philosophy here is simple: let the lobster shine. Freshly cooked lobster meat is lightly dressed—often with just a touch of mayonnaise, a squeeze of lemon juice, and perhaps a dash of celery or salt and pepper. It is then piled high into a specific vessel: the New England-style hot dog bun. These buns are unique because they are rectangular, flat-sided, and sliced on the top rather than the side. This design allows the sides to be buttered and toasted to a golden crisp on a flat-top grill, creating the ultimate structural integrity to hold a mountain of sweet seafood. \n\n## Ingredients You Need\n\nWhen you are preparing an authentic Maine Lobster Roll New England recipe, ingredient quality is everything. Because the recipe relies on so few components, you cannot hide behind heavy spices or complex sauces. Here is your shopping list:\n\n- Fresh Lobster: 2 pounds of hard-shell lobsters, or about 1 pound of freshly picked meat (claw and knuckle meat is prized for its tenderness and sweetness).\n- Mayonnaise: 2 to 3 tablespoons. Use a high-quality brand, preferably a rich and creamy one.\n- Lemon: 1 tablespoon of freshly squeezed lemon juice.\n- Seasoning: A pinch of salt, freshly cracked black pepper, and optionally a dash of Old Bay or celery salt.\n- Buns: 4 authentic New England-style split-top hot dog buns.\n- Butter: 3 tablespoons of unsalted butter, melted, for toasting the buns.\n- Garnish: Finely minced celery (about 2 tablespoons, optional for crunch) and fresh chives or flat-leaf parsley for color.\n\n## Step-by-Step Instructions\n\nMaking this famous dish at home is surprisingly straightforward. Follow these steps to recreate the authentic Maine Lobster Roll New England experience in your own kitchen.\n\nStep 1: Cook the Lobster\nIf you are starting with live lobsters, bring a large pot of salted water (tasting like the ocean) to a rolling boil. Drop the lobsters in headfirst, cover, and boil for about 10 to 12 minutes for a 1-pound lobster. Remove them and immediately plunge them into an ice bath to stop the cooking process. \n\nStep 2: Extract the Meat\nOnce the lobsters are cool enough to handle, twist off the claws and tail. Crack the claws and knuckles carefully to extract large, unbroken pieces of meat. Remove the tail meat and cut it into bite-sized chunks. Keep the meat cold in the refrigerator while you prepare the other elements.\n\nStep 3: Mix the Dressing\nIn a medium mixing bowl, whisk together the mayonnaise, fresh lemon juice, salt, and pepper. If you like a bit of crunch, fold in the finely minced celery now. Remember, the goal is to lightly coat the seafood, not drown it. You want just enough mayo to bind the ingredients together.\n\nStep 4: Combine\nAdd your chilled lobster meat to the bowl with the dressing. Gently toss with a spatula until the meat is evenly coated. Cover the bowl and let it sit in the refrigerator for about 15 to 30 minutes to allow the flavors to meld.\n\nStep 5: Toast the Buns\nHeat a skillet or griddle over medium heat. Brush the outside flat sides of your split-top buns generously with melted butter. Place the buns on the skillet and toast until golden brown, about 1 to 2 minutes per side. \n\nStep 6: Assemble\nOpen the warm, toasted buns and line them with a crisp leaf of butter lettuce (optional, to keep the bun from getting soggy). Generously spoon the chilled lobster salad into each bun. Garnish with a sprinkle of fresh chives and serve immediately with a lemon wedge and potato chips on the side.\n\n## Pro Tips for the Best Results\n\nTo elevate your homemade Maine Lobster Roll New England style from great to unforgettable, keep these expert tips in mind:\n\nChoose the Right Meat: While tail meat is fine, always prioritize claw and knuckle meat. It is inherently sweeter and much more tender than the tail.\n\nDon't Over-Dress: The biggest sin you can commit against this American seafood classic is adding too much mayonnaise. Use just enough to hold the mixture together. The lobster should be the star of the show.\n\nUse Real Butter: Do not use margarine or oil to toast the buns. Real, high-quality unsalted butter provides the rich, nutty flavor that makes the toasted exterior of the bun so addictive.\n\n## Serving Suggestions\n\nA true New England feast is all about comfort and casual enjoyment. When you serve your Maine Lobster Roll New England style, keep the side dishes traditional. Crispy kettle-cooked potato chips, a cool and creamy coleslaw, or a tangy vinegar-based potato salad make the perfect accompaniments. For a beverage pairing, crack open a crisp craft IPA, a glass of unoaked Chardonnay, or an ice-cold glass of sparkling lemonade. \n\n## Variations and Substitutions\n\nWhile purists will argue that the classic recipe should never be altered, there is always room for a little culinary creativity. If you want to experiment with your Maine Lobster Roll New England creation, try these delicious variations:\n\nThe Connecticut Twist: Warm the lobster meat in a saucepan with a generous amount of melted butter, a pinch of garlic, and a squeeze of lemon before piling it into the toasted bun, skipping the mayonnaise entirely.\n\nHerb Infusion: Add chopped tarragon or dill to the mayonnaise mixture for a fragrant, garden-fresh herbal note that pairs beautifully with shellfish.\n\nSpicy Kick: Fold a teaspoon of sriracha, a dash of hot sauce, or a pinch of cayenne pepper into the mayo for a subtle, warming heat.\n\nWhether you grew up visiting the coast of Maine or are trying it for the very first time, mastering the Maine Lobster Roll New England style brings the unbeatable flavors of the American northeast directly to your table. Gather your ingredients, fire up the stove, and enjoy a true taste of coastal tradition.",
   "jsonLdSchema": {
     "@context": "https://schema.org",
     "@type": "Recipe",
     "name": "Maine Lobster Roll New England",
     "description": "Learn how to make authentic Maine Lobster Roll New England. This easy American recipe includes step-by-step instructions, tips, and serving ideas.",
     "image": [
-      "https://images.unsplash.com/photo-1693687900895-489b2d0d5a84?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBNYWluZSUyMExvYnN0ZXIlMjBSb2xsJTIwQW1lcmljYW4lMjBmb29kJTIwcGhvdG9ncmFwaHl8ZW58MHwwfHx8MTc5MzQzOTAyMXww&ixlib=rb-4.1.0&q=85",
-      "https://images.unsplash.com/photo-1603103750903-518e8bf57bf0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxhdXRoZW50aWMlMjBNYWluZSUyMExvYnN0ZXIlMjBSb2xsJTIwQW1lcmljYW4lMjBmb29kJTIwcGhvdG9ncmFwaHl8ZW58MHwwfHx8MTc5MzQzOTAyMXww&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1693687900895-489b2d0d5a84?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBNYWluZSUyMExvYnN0ZXIlMjBSb2xsJTIwQW1lcmljYW4lMjBmb29kJTIwcGhvdG9ncmFwaHl8ZW58MHwwfHx8MTc5NzY4NTIzNnww&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1603103750903-518e8bf57bf0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxhdXRoZW50aWMlMjBNYWluZSUyMExvYnN0ZXIlMjBSb2xsJTIwQW1lcmljYW4lMjBmb29kJTIwcGhvdG9ncmFwaHl8ZW58MHwwfHx8MTc5NzY4NTIzNnww&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "author": {
       "@type": "Organization",
       "name": "FoodHive World"
     },
-    "datePublished": "2026-10-31T09:30:49.822Z",
+    "datePublished": "2026-12-19T13:00:45.692Z",
     "prepTime": "PT20M",
     "cookTime": "PT35M",
     "totalTime": "PT55M",
@@ -197,55 +187,50 @@
     },
     "nutrition": {
       "@type": "NutritionInformation",
-      "calories": "380 kcal"
+      "calories": "420 kcal"
     },
     "recipeIngredient": [
-      "2 lbs Fresh whole lobsters",
-      "1/4 cup Good quality mayonnaise",
-      "1 tbsp Fresh lemon juice",
-      "1/4 tsp Salt",
-      "1/8 tsp Black pepper",
-      "4 New England style split-top hot dog buns",
-      "2 tbsp Unsalted butter",
-      "1 tbsp Fresh chives or parsley"
+      "2 lbs Live Maine Lobsters",
+      "3 tbsp Mayonnaise",
+      "1 tsp Lemon juice",
+      "2 tbsp Celery",
+      "4 New England style hot dog buns",
+      "3 tbsp Unsalted butter",
+      "1 tbsp Fresh chives",
+      "to taste Salt and black pepper"
     ],
     "recipeInstructions": [
       {
         "@type": "HowToStep",
-        "name": "Prepare the Lobster",
-        "text": "If using whole lobsters, bring a large pot of salted water to a rolling boil. Add lobsters headfirst, cover, and cook for 8-10 minutes for 1.25 lb lobsters, or until bright red. Remove lobsters and plunge into an ice bath to stop cooking. Once cool enough to handle, remove the meat from the tails, claws, and knuckles."
+        "name": "Boil the Lobster",
+        "text": "Bring a large pot of salted water to a boil. Add the live lobsters and cook for about 12 to 15 minutes until bright red and cooked through."
       },
       {
         "@type": "HowToStep",
-        "name": "Chop the Lobster Meat",
-        "text": "Roughly chop the cooked lobster meat into bite-sized pieces. Ensure no shell fragments remain. Place the chopped lobster meat into a medium-sized mixing bowl."
+        "name": "Cool and Extract Meat",
+        "text": "Remove the lobsters from the boiling water and plunge them into an ice bath to stop the cooking process. Once cooled, crack the shells and carefully extract all the meat from the claws, knuckles, and tail."
       },
       {
         "@type": "HowToStep",
-        "name": "Make the Dressing",
-        "text": "In a small bowl, whisk together the mayonnaise, fresh lemon juice, salt, and black pepper until well combined. This simple dressing allows the natural sweetness of the lobster to shine."
+        "name": "Chop Lobster Meat",
+        "text": "Chop the extracted lobster meat into bite-sized chunks, keeping some larger claw pieces intact for presentation."
       },
       {
         "@type": "HowToStep",
-        "name": "Combine and Chill",
-        "text": "Pour the mayonnaise mixture over the chopped lobster meat. Gently fold the ingredients together until the lobster is lightly coated. Avoid overmixing. Cover the bowl and refrigerate for at least 15 minutes to allow the flavors to meld and the mixture to chill."
+        "name": "Mix Lobster Salad",
+        "text": "In a mixing bowl, combine the mayonnaise, fresh lemon juice, minced celery, salt, and black pepper. Gently fold in the lobster meat until evenly coated."
       },
       {
         "@type": "HowToStep",
-        "name": "Toast the Buns",
-        "text": "Melt the unsalted butter in a large skillet over medium-low heat. Brush the outsides of the split-top hot dog buns with the melted butter. Place the buttered sides down in the skillet and toast for 2-3 minutes per side, or until golden brown and slightly crispy."
+        "name": "Butter and Toast Buns",
+        "text": "Brush the outside of each New England style split-top bun generously with melted butter. Heat a skillet over medium heat and toast the buns on both sides until golden brown and crispy."
       },
       {
         "@type": "HowToStep",
-        "name": "Assemble the Rolls",
-        "text": "Carefully open each toasted bun. Evenly divide the chilled lobster mixture among the four buns, piling it generously into the buttered crevices."
-      },
-      {
-        "@type": "HowToStep",
-        "name": "Garnish and Serve",
-        "text": "Garnish with a sprinkle of fresh chives or parsley, if desired. Serve immediately with a side of potato chips, coleslaw, or a pickle spear for a truly authentic New England experience."
+        "name": "Assemble and Serve",
+        "text": "Open the warm toasted buns and stuff them generously with the lobster salad mixture. Garnish with fresh chopped chives and serve immediately with lemon wedges."
       }
     ]
   },
-  "publishedAt": "2026-10-31T09:30:49.823Z"
+  "publishedAt": "2026-12-19T13:00:45.692Z"
 }
