@@ -51,24 +51,24 @@
   "servings": 4,
   "difficulty": "Medium",
   "cuisine": "Chinese",
-  "image1": "https://images.unsplash.com/photo-1710508787399-e3dc878838a8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBIb3QlMjBhbmQlMjBTb3VyJTIwQ2hpbmVzZSUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk2ODg3ODA3fDA&ixlib=rb-4.1.0&q=85",
-  "image2": "https://images.unsplash.com/photo-1684252801327-7e7794c4dd7f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxhdXRoZW50aWMlMjBIb3QlMjBhbmQlMjBTb3VyJTIwQ2hpbmVzZSUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk2ODg3ODA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-  "description": "Hot and Sour Soup is a legendary Chinese classic featuring a perfect balance of fiery white pepper and tangy Chinese black vinegar. Filled with nourishing mushrooms, tofu, and bamboo shoots, this comforting soup warms both body and soul.",
+  "image1": "https://images.unsplash.com/photo-1710508787399-e3dc878838a8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBIb3QlMjBhbmQlMjBTb3VyJTIwQ2hpbmVzZSUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk3NzQ4MjA3fDA&ixlib=rb-4.1.0&q=85",
+  "image2": "https://images.unsplash.com/photo-1684252801327-7e7794c4dd7f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxhdXRoZW50aWMlMjBIb3QlMjBhbmQlMjBTb3VyJTIwQ2hpbmVzZSUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk3NzQ4MjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "description": "Hot and Sour Soup is a classic Chinese comfort food featuring a harmonious balance of fiery white pepper and sharp Chinkiang vinegar. Packed with mushrooms, bamboo shoots, and tofu ribbons, it is a deeply satisfying broth that warms you from the inside out.",
   "ingredients": [
     {
       "item": "dried wood ear mushrooms",
       "amount": "1/2 cup",
-      "notes": "rehydrated and sliced"
+      "notes": "soaked and sliced"
     },
     {
       "item": "shiitake mushrooms",
-      "amount": "6 pieces",
-      "notes": "fresh, sliced thin"
+      "amount": "4 pieces",
+      "notes": "fresh and sliced"
     },
     {
       "item": "firm tofu",
       "amount": "1 cup",
-      "notes": "cut into matchsticks"
+      "notes": "cut into thin matchsticks"
     },
     {
       "item": "bamboo shoots",
@@ -83,17 +83,17 @@
     {
       "item": "soy sauce",
       "amount": "2 tablespoons",
-      "notes": "light soy sauce"
+      "notes": "regular"
     },
     {
-      "item": "Chinese black vinegar",
-      "amount": "1/4 cup",
-      "notes": "Chinkiang vinegar"
+      "item": "Chinkiang black vinegar",
+      "amount": "3 tablespoons",
+      "notes": "essential for authentic flavor"
     },
     {
-      "item": "ground white pepper",
+      "item": "white pepper powder",
       "amount": "1 teaspoon",
-      "notes": "adjust to taste"
+      "notes": "adjust to taste for heat"
     },
     {
       "item": "cornstarch",
@@ -101,7 +101,7 @@
       "notes": "mixed with water for slurry"
     },
     {
-      "item": "eggs",
+      "item": "egg",
       "amount": "2 large",
       "notes": "beaten"
     },
@@ -109,63 +109,57 @@
       "item": "sesame oil",
       "amount": "1 teaspoon",
       "notes": "for finishing"
-    },
-    {
-      "item": "green onions",
-      "amount": "2 stalks",
-      "notes": "chopped for garnish"
     }
   ],
   "instructions": [
     {
       "step": 1,
       "title": "Prep Ingredients",
-      "text": "Rehydrate the dried wood ear mushrooms in warm water until soft, then slice them into thin strips along with the shiitake mushrooms, tofu, and bamboo shoots.",
+      "text": "Soak the dried wood ear mushrooms in warm water until rehydrated, then slice them thinly along with the fresh shiitake mushrooms, tofu, and bamboo shoots into matchstick shapes.",
       "time": "15 min"
     },
     {
       "step": 2,
       "title": "Boil Broth",
-      "text": "Pour the chicken broth into a large pot and bring it to a boil over medium-high heat. Add the sliced mushrooms, bamboo shoots, and tofu.",
+      "text": "Bring the chicken broth to a boil in a medium pot over medium-high heat. Add the sliced mushrooms, bamboo shoots, and soy sauce, letting it simmer for five minutes to infuse flavors.",
       "time": "5 min"
     },
     {
       "step": 3,
       "title": "Season Soup",
-      "text": "Reduce the heat to a simmer and stir in the light soy sauce, ground white pepper, and Chinese black vinegar. Taste and adjust the seasoning if needed.",
-      "time": "5 min"
+      "text": "Stir in the Chinkiang vinegar and ground white pepper powder. Taste the broth and adjust the vinegar or pepper levels to achieve your preferred balance of hot and sour notes.",
+      "time": "3 min"
     },
     {
       "step": 4,
-      "title": "Thicken Soup",
-      "text": "Whisk the cornstarch and water mixture thoroughly, then slowly pour it into the simmering soup while stirring constantly until the liquid thickens to a glossy finish.",
+      "title": "Thicken Broth",
+      "text": "Slowly pour the cornstarch slurry into the simmering soup while stirring constantly in a circular motion until the broth thickens to a glossy, velvety consistency.",
       "time": "3 min"
     },
     {
       "step": 5,
-      "title": "Create Egg Ribbons",
-      "text": "Turn off the heat or reduce to the lowest setting. Slowly drizzle the beaten eggs in a circular motion, letting them sit for a few seconds before gently stirring to form soft egg ribbons.",
+      "title": "Add Egg Ribbons",
+      "text": "Reduce the heat to low. Slowly drizzle the beaten eggs into the soup in a thin stream while gently stirring in one direction to create delicate, beautiful egg ribbons.",
       "time": "2 min"
     },
     {
       "step": 6,
-      "title": "Garnish and Serve",
-      "text": "Drizzle with sesame oil and top with freshly chopped green onions. Ladle the hot soup into bowls and serve immediately.",
-      "time": "5 min"
+      "title": "Final Touches",
+      "text": "Turn off the heat, stir in the sesame oil for aroma, garnish with chopped green onions, and serve hot immediately.",
+      "time": "2 min"
     }
   ],
   "nutritionTable": {
     "calories": "180 kcal",
     "protein": "12g",
-    "carbs": "15g",
-    "fat": "8g",
+    "carbs": "16g",
+    "fat": "7g",
     "fiber": "3g",
     "sugar": "3g",
-    "sodium": "680mg",
+    "sodium": "650mg",
     "cholesterol": "95mg"
   },
   "tags": [
-    "Chinese",
     "Chinese",
     "authentic",
     "traditional",
@@ -173,27 +167,27 @@
     "Hot and Sour Soup"
   ],
   "tips": [
-    "Always use ground white pepper instead of black pepper for authentic flavor and visual appearance.",
-    "Chinkiang black vinegar is essential for the true tangy profile of traditional Hot and Sour Soup.",
-    "Add the cornstarch slurry gradually to achieve your desired soup thickness without making it too pasty."
+    "Always use authentic Chinkiang black vinegar instead of Western vinegars for the true traditional taste.",
+    "Adjust the white pepper rather than chili oil if you want a clean, authentic heat profile.",
+    "Stir the soup in one steady direction when pouring the egg to ensure professional-looking ribbons."
   ],
-  "rating": 4.8,
-  "reviews": 312,
-  "article": "There are few culinary creations quite as comforting, invigorating, and complex as a great bowl of Chinese soup. Among the vast pantheon of regional delicacies, one classic stands out for its bold, contrasting flavor profile: Hot and Sour Soup. Whether you are ordering takeout from your favorite local restaurant or looking to flex your culinary muscles at home, this iconic soup never fails to satisfy. Bursting with the fiery kick of white pepper and the bright, tangy punch of Chinese black vinegar, it is a masterclass in balancing bold tastes. If you have ever wanted to recreate this restaurant-favorite soup in your own kitchen, you are in the right place. \n\n## What is Hot and Sour Soup?\n\nHot and Sour Soup is a staple of traditional Chinese cuisine, most commonly associated with Sichuan and Beijing culinary styles. Unlike clear broths or heavy cream-based soups, this dish relies on a delicately thickened broth that suspends a rich variety of textures. The \"hot\" element traditionally comes from white peppercorns or white pepper powder, which delivers a sharp, clean heat that hits the back of the throat rather than lingering heavily on the tongue like chili oil. The \"sour\" element comes from Chinese black vinegar, known as Chinkiang vinegar, which imparts a deep, malt-like acidity that cuts through the richness of the broth. \n\nHistorically, this soup was enjoyed as a warming appetizer to awaken the palate before a large meal, or as a hearty home-style remedy during the colder winter months. Its ability to clear the sinuses and warm you from the inside out makes it a timeless favorite. \n\n## Ingredients You Need\n\nTo make an authentic and deeply flavorful bowl of Hot and Sour Soup, you will need a curated mix of pantry staples, aromatic vegetables, and traditional Chinese ingredients. \n\nFor the Broth and Aromatics:\n- 4 to 6 cups of good quality chicken stock or vegetable broth\n- 3 tablespoons soy sauce (regular or a mix of regular and dark)\n- 3 to 4 tablespoons Chinkiang vinegar (Chinese black vinegar)\n- 1 to 1.5 teaspoons ground white pepper (adjust to taste)\n- 1 tablespoon fresh ginger, minced\n\nFor the Textural Elements:\n- 1 block (about 8 oz) firm tofu, cut into thin matchstick strips\n- 1 cup shiitake mushrooms (fresh or rehydrated dried), sliced\n- 1/2 cup bamboo shoots, cut into matchsticks\n- 1/2 cup wood ear mushrooms, rehydrated and sliced thin (optional, but traditional)\n\nFor the Slurry and Finishing Touches:\n- 1/4 cup cornstarch mixed with 1/4 cup cold water (cornstarch slurry)\n- 2 large eggs, beaten\n- 1 to 2 teaspoons toasted sesame oil\n- 3 green",
+  "rating": 4.9,
+  "reviews": 425,
+  "article": "There is something deeply comforting about a bowl of soup that wakes up every single taste bud on your tongue. When you think of the ultimate comfort food from Chinese culinary traditions, the bold, contrasting flavors of Hot and Sour Soup immediately come to mind. Whether you are recovering from a cold, warming up on a chilly winter evening, or simply craving the dynamic flavors of takeout at home, this iconic soup never fails to deliver. \n\nChinese soups and stews occupy a special place in global cuisine, often blending medicinal philosophies with deeply layered umami flavors. While many Western soups rely on heavy creams or long-simmered bones for richness, this classic soup achieves its signature depth through a careful balance of fiery spices and sharp tanginess. Let us dive into everything you need to know about making this restaurant-favorite dish right in your own kitchen.\n\n## What is Hot and Sour Soup?\n\nOriginating in regional Chinese cuisine—specifically associated with Sichuan and Hunan provinces—Hot and Sour Soup is renowned for its contrasting flavor profile. True to its name, the dish relies on white pepper or chili oil for its welcoming heat, and Chinese black vinegar for its distinct, mouth-puckering sourness. \n\nUnlike clear broths, this soup is traditionally thickened with cornstarch or potato starch, giving it a glossy, velvety texture that coats the spoon. Suspended within this rich broth is a colorful array of ingredients, typically featuring earthy mushrooms, crunchy bamboo shoots, silky tofu, and ribbons of beaten egg. The result is a texturally complex soup where every spoonful offers a slightly different combination of soft, chewy, and crisp elements. \n\n## Ingredients You Need\n\nTo recreate an authentic Hot and Sour Soup at home, you will need a trip to your local Asian supermarket or the international aisle of your standard grocery store. The ingredient list looks long, but each component plays a crucial role in building the final flavor.\n\nFor the Broth and Base:\n- 4 to 6 cups good-quality chicken or vegetable broth\n- 8 dried wood ear mushrooms (rehydrated and sliced thin)\n- 5 dried shiitake mushrooms (rehydrated and sliced thin)\n- 1 cup bamboo shoots, cut into matchsticks\n- 1 cup firm or semi-firm tofu, cut into matchsticks\n\nFor the Seasoning:\n- 1/4 cup Chinese black vinegar (Chinkiang vinegar is the gold standard; do not substitute with standard white vinegar if possible)\n- 1 to 2 tablespoons white pepper (adjust to your heat preference)\n- 2 tablespoons soy sauce (light or regular)\n- 1 tablespoon chili oil or Sichuan peppercorn oil (optional, for extra heat)\n\nFor the Thickening and Finishing:\n- 1/4 cup cornstarch mixed with 1/4 cup cold water (to make a slurry)\n- 2 large eggs, lightly beaten\n- 1 teaspoon toasted sesame oil\n- 3 green onions, finely chopped for garnish\n\n## Step-by-Step Instructions\n\nMaking restaurant-quality Hot and Sour Soup at home is surprisingly fast, often taking less than thirty minutes from start to finish. Follow these simple steps for success.\n\nFirst, prepare your ingredients. Rehydrate your dried mushrooms in warm water for about 20 minutes, then slice them into thin strips along with the bamboo shoots and tofu. \n\nNext, bring your chicken or vegetable broth to a gentle boil in a medium pot. Add the sliced mushrooms, bamboo shoots, and soy sauce. Reduce the heat and let the mixture simmer for about 5 minutes so the broth absorbs the earthy flavors of the mushrooms.\n\nStir in the tofu, Chinese black vinegar, and white pepper. Taste the broth at this stage; you want a sharp balance of heat and tang. Remember that the sourness may mellow slightly as the soup cooks, so feel free to adjust to your liking.\n\nSlowly pour in the cornstarch slurry while stirring the soup constantly in a circular motion. Allow the soup to return to a gentle simmer for another minute until the broth thickens into a glossy, velvety consistency.\n\nTo create the iconic egg ribbons, turn off the heat or reduce it to the lowest setting. Slowly pour the beaten eggs in a thin stream over a fork or chopsticks into the pot, letting them sit for a few seconds before gently stirring the soup in one direction. This creates delicate, floating clouds of egg.\n\nFinally, stir in the toasted sesame oil and garnish with chopped green onions and an extra drizzle of chili oil if you prefer more heat. Ladle into bowls and serve immediately.\n\n## Pro Tips for the Best Results\n\nAchieving the absolute best Hot and Sour Soup comes down to mastering a few simple techniques. \n\nFirst, do not skimp on the white pepper. While red chili flakes or cayenne pepper provide a sharp, surface-level burn, white pepper delivers a deep, warming heat that is characteristic of authentic Chinese cooking. \n\nSecond, invest in Chinkiang black vinegar. This aged, fermented rice vinegar has a malty, woody, and complex flavor that standard vinegars simply cannot replicate. It is the secret ingredient that gives the soup its authentic depth.\n\nFinally, master the egg ribbon technique. Pouring the eggs into a swirling, boiling pot will result in tiny, stringy fragments. For beautiful, silky ribbons, wait until the vigorous boiling stops, pour the eggs slowly, and give the broth just one gentle stir.\n\n## Serving Suggestions\n\nWhile Hot and Sour Soup is traditionally enjoyed as a warming appetizer before a larger meal, it is hearty enough to stand on its own as a light lunch or dinner. Pair it with steamed pork dumplings, potstickers, or a plate of stir-fried noodles to round out your dining experience. The bright, acidic notes of the soup also act as a fantastic palate cleanser when served alongside richer, deep-fried main dishes like sweet and sour chicken or sesame beef.\n\n## Variations and Substitutions\n\nOne of the best things about making soup at home is the flexibility to customize it to your dietary needs and pantry inventory. \n\nIf you are following a vegetarian or vegan lifestyle, you can easily adapt Hot and Sour Soup by swapping chicken broth for a rich mushroom or vegetable stock. Simply omit the eggs or replace them with a plant-based egg alternative, and you have a completely meat-free masterpiece. \n\nIf you cannot find wood ear mushrooms, substitute them with sliced button mushrooms or sliced baby bellas. While traditional recipes rely on bamboo shoots for crunch, you can also add sliced water chestnuts or thinly sliced celery. \n\nWhether you like yours mouth-numbingly spicy or pleasantly tangy, mastering this classic recipe guarantees a deeply satisfying bowl of soup every single time.",
   "jsonLdSchema": {
     "@context": "https://schema.org",
     "@type": "Recipe",
     "name": "Hot and Sour Soup",
     "description": "Learn how to make authentic Hot and Sour Soup. This easy Chinese recipe includes step-by-step instructions, tips, and serving ideas.",
     "image": [
-      "https://images.unsplash.com/photo-1710508787399-e3dc878838a8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBIb3QlMjBhbmQlMjBTb3VyJTIwQ2hpbmVzZSUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk2ODg3ODA3fDA&ixlib=rb-4.1.0&q=85",
-      "https://images.unsplash.com/photo-1684252801327-7e7794c4dd7f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxhdXRoZW50aWMlMjBIb3QlMjBhbmQlMjBTb3VyJTIwQ2hpbmVzZSUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk2ODg3ODA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1710508787399-e3dc878838a8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBIb3QlMjBhbmQlMjBTb3VyJTIwQ2hpbmVzZSUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk3NzQ4MjA3fDA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1684252801327-7e7794c4dd7f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxhdXRoZW50aWMlMjBIb3QlMjBhbmQlMjBTb3VyJTIwQ2hpbmVzZSUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk3NzQ4MjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "author": {
       "@type": "Organization",
       "name": "FoodHive World"
     },
-    "datePublished": "2026-12-10T07:30:16.209Z",
+    "datePublished": "2026-12-20T06:30:17.169Z",
     "prepTime": "PT20M",
     "cookTime": "PT35M",
     "totalTime": "PT55M",
@@ -212,50 +206,49 @@
     },
     "recipeIngredient": [
       "1/2 cup dried wood ear mushrooms",
-      "6 pieces shiitake mushrooms",
+      "4 pieces shiitake mushrooms",
       "1 cup firm tofu",
       "1/2 cup bamboo shoots",
       "4 cups chicken broth",
       "2 tablespoons soy sauce",
-      "1/4 cup Chinese black vinegar",
-      "1 teaspoon ground white pepper",
+      "3 tablespoons Chinkiang black vinegar",
+      "1 teaspoon white pepper powder",
       "3 tablespoons cornstarch",
-      "2 large eggs",
-      "1 teaspoon sesame oil",
-      "2 stalks green onions"
+      "2 large egg",
+      "1 teaspoon sesame oil"
     ],
     "recipeInstructions": [
       {
         "@type": "HowToStep",
         "name": "Prep Ingredients",
-        "text": "Rehydrate the dried wood ear mushrooms in warm water until soft, then slice them into thin strips along with the shiitake mushrooms, tofu, and bamboo shoots."
+        "text": "Soak the dried wood ear mushrooms in warm water until rehydrated, then slice them thinly along with the fresh shiitake mushrooms, tofu, and bamboo shoots into matchstick shapes."
       },
       {
         "@type": "HowToStep",
         "name": "Boil Broth",
-        "text": "Pour the chicken broth into a large pot and bring it to a boil over medium-high heat. Add the sliced mushrooms, bamboo shoots, and tofu."
+        "text": "Bring the chicken broth to a boil in a medium pot over medium-high heat. Add the sliced mushrooms, bamboo shoots, and soy sauce, letting it simmer for five minutes to infuse flavors."
       },
       {
         "@type": "HowToStep",
         "name": "Season Soup",
-        "text": "Reduce the heat to a simmer and stir in the light soy sauce, ground white pepper, and Chinese black vinegar. Taste and adjust the seasoning if needed."
+        "text": "Stir in the Chinkiang vinegar and ground white pepper powder. Taste the broth and adjust the vinegar or pepper levels to achieve your preferred balance of hot and sour notes."
       },
       {
         "@type": "HowToStep",
-        "name": "Thicken Soup",
-        "text": "Whisk the cornstarch and water mixture thoroughly, then slowly pour it into the simmering soup while stirring constantly until the liquid thickens to a glossy finish."
+        "name": "Thicken Broth",
+        "text": "Slowly pour the cornstarch slurry into the simmering soup while stirring constantly in a circular motion until the broth thickens to a glossy, velvety consistency."
       },
       {
         "@type": "HowToStep",
-        "name": "Create Egg Ribbons",
-        "text": "Turn off the heat or reduce to the lowest setting. Slowly drizzle the beaten eggs in a circular motion, letting them sit for a few seconds before gently stirring to form soft egg ribbons."
+        "name": "Add Egg Ribbons",
+        "text": "Reduce the heat to low. Slowly drizzle the beaten eggs into the soup in a thin stream while gently stirring in one direction to create delicate, beautiful egg ribbons."
       },
       {
         "@type": "HowToStep",
-        "name": "Garnish and Serve",
-        "text": "Drizzle with sesame oil and top with freshly chopped green onions. Ladle the hot soup into bowls and serve immediately."
+        "name": "Final Touches",
+        "text": "Turn off the heat, stir in the sesame oil for aroma, garnish with chopped green onions, and serve hot immediately."
       }
     ]
   },
-  "publishedAt": "2026-12-10T07:30:16.209Z"
+  "publishedAt": "2026-12-20T06:30:17.170Z"
 }
