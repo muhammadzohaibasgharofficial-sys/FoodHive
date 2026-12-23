@@ -51,102 +51,97 @@
   "servings": 4,
   "difficulty": "Medium",
   "cuisine": "Korean",
-  "image1": "https://images.unsplash.com/photo-1498654896293-37aacf113fd9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxLb3JlYW4lMjB2ZWdldGFyaWFuJTIwZm9vZCUyMHRyYWRpdGlvbmFsfGVufDB8MHx8fDE3OTY5MjU2NDl8MA&ixlib=rb-4.1.0&q=85",
-  "image2": "https://images.unsplash.com/photo-1661366394743-fe30fe478ef7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxLb3JlYW4lMjB2ZWdldGFyaWFuJTIwZm9vZCUyMHRyYWRpdGlvbmFsfGVufDB8MHx8fDE3OTY5MjU2NDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
-  "description": "Dubu Jorim Spicy Braised Tofu is a deeply comforting and flavorful Korean side dish that transforms simple tofu into a savory masterpiece. Pan-fried until golden and then simmered in a rich garlic, soy, and gochugaru sauce, it offers the perfect balance of heat and umami. Enjoy it warm over a bed of freshly steamed white rice for a truly authentic meal.",
+  "image1": "https://images.unsplash.com/photo-1498654896293-37aacf113fd9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxLb3JlYW4lMjB2ZWdldGFyaWFuJTIwZm9vZCUyMHRyYWRpdGlvbmFsfGVufDB8MHx8fDE3OTgwMzQ0NzJ8MA&ixlib=rb-4.1.0&q=85",
+  "image2": "https://images.unsplash.com/photo-1661366394743-fe30fe478ef7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxLb3JlYW4lMjB2ZWdldGFyaWFuJTIwZm9vZCUyMHRyYWRpdGlvbmFsfGVufDB8MHx8fDE3OTgwMzQ0NzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "description": "Dubu Jorim is a classic Korean side dish featuring pan-fried tofu braised in a savory, spicy, and slightly sweet sauce. It is deeply comforting, incredibly flavorful, and pairs wonderfully with steamed white rice.",
   "ingredients": [
     {
-      "item": "firm tofu",
+      "item": "Firm tofu",
       "amount": "1 block",
-      "notes": "drained and sliced into thick pieces"
+      "notes": "drained and sliced"
     },
     {
-      "item": "soy sauce",
+      "item": "Vegetable oil",
+      "amount": "2 tablespoons",
+      "notes": "for pan-frying"
+    },
+    {
+      "item": "Soy sauce",
       "amount": "3 tablespoons",
       "notes": "regular or low sodium"
     },
     {
-      "item": "Korean chili flakes gochugaru",
+      "item": "Korean chili flakes",
       "amount": "1.5 tablespoons",
-      "notes": "adjust for spice level"
+      "notes": "gochugaru"
     },
     {
-      "item": "minced garlic",
+      "item": "Minced garlic",
       "amount": "1 tablespoon",
       "notes": "freshly minced"
     },
     {
-      "item": "sesame oil",
-      "amount": "1 tablespoon",
-      "notes": "for nutty aroma"
-    },
-    {
-      "item": "green onion",
-      "amount": "2 stalks",
-      "notes": "finely chopped"
-    },
-    {
-      "item": "sugar",
+      "item": "Sesame oil",
       "amount": "1 teaspoon",
-      "notes": "to balance the heat"
+      "notes": "for finishing"
     },
     {
-      "item": "water",
+      "item": "Green onion",
+      "amount": "2 stalks",
+      "notes": "chopped"
+    },
+    {
+      "item": "Water",
       "amount": "half cup",
-      "notes": "for the braising liquid"
-    },
-    {
-      "item": "cooking oil",
-      "amount": "2 tablespoons",
-      "notes": "for pan-frying the tofu"
+      "notes": "for braising liquid"
     }
   ],
   "instructions": [
     {
       "step": 1,
       "title": "Prep the Tofu",
-      "text": "Slice the firm tofu block into half-inch thick pieces and pat them dry thoroughly using paper towels to remove excess moisture.",
+      "text": "Cut the firm tofu block into half-inch thick slices and pat them dry thoroughly with paper towels to remove excess moisture.",
       "time": "5 min"
     },
     {
       "step": 2,
       "title": "Pan-Fry the Tofu",
-      "text": "Heat cooking oil in a skillet over medium heat and pan-fry the tofu slices until both sides turn golden brown and slightly crisp.",
+      "text": "Heat vegetable oil in a skillet over medium heat. Add the tofu slices and pan-fry until both sides turn golden brown and crispy.",
       "time": "10 min"
     },
     {
       "step": 3,
       "title": "Mix the Sauce",
-      "text": "In a small mixing bowl combine soy sauce, gochugaru, minced garlic, sugar, chopped green onions, sesame oil, and water.",
+      "text": "In a small mixing bowl, combine the soy sauce, Korean chili flakes, minced garlic, chopped green onions, water, and sesame oil.",
       "time": "5 min"
     },
     {
       "step": 4,
-      "title": "Pour and Simmer",
-      "text": "Pour the prepared sauce mixture directly over the pan-fried tofu in the skillet and bring the liquid to a gentle simmer.",
+      "title": "Braising Process",
+      "text": "Pour the prepared sauce mixture directly over the pan-fried tofu slices in the skillet.",
       "time": "3 min"
     },
     {
       "step": 5,
-      "title": "Braise the Tofu",
-      "text": "Lower the heat and spoon the simmering sauce continuously over the tofu pieces so they absorb all the rich flavors.",
-      "time": "7 min"
+      "title": "Simmer",
+      "text": "Reduce the heat to low, cover the skillet with a lid, and let the tofu simmer until the sauce thickens and deeply absorbs into the tofu.",
+      "time": "10 min"
     },
     {
       "step": 6,
       "title": "Garnish and Serve",
-      "text": "Turn off the heat, garnish with extra green onions and a sprinkle of toasted sesame seeds, then serve hot.",
-      "time": "5 min"
+      "text": "Remove from heat, garnish with extra green onions and a sprinkle of toasted sesame seeds, then serve hot.",
+      "time": "2 min"
     }
   ],
   "nutritionTable": {
-    "calories": "180 kcal",
-    "protein": "12g",
+    "calories": "210 kcal",
+    "protein": "14g",
     "carbs": "8g",
-    "fat": "11g",
+    "fat": "13g",
     "fiber": "2g",
     "sugar": "3g",
-    "sodium": "480mg",
+    "sodium": "680mg",
     "cholesterol": "0mg"
   },
   "tags": [
@@ -154,31 +149,30 @@
     "authentic",
     "traditional",
     "vegetarian",
-    "Dubu Jorim Spicy Braised Tofu",
-    "spicy tofu"
+    "Dubu Jorim Spicy Braised Tofu"
   ],
   "tips": [
-    "Pat the tofu completely dry before frying to prevent oil splattering and ensure a crispy golden crust.",
-    "Use authentic Korean gochugaru chili flakes for the best vibrant color and smoky flavor profile.",
-    "Store any leftovers in an airtight container in the refrigerator and reheat gently on the stovetop."
+    "Always pat the tofu dry completely to ensure a crispy golden crust during pan-frying.",
+    "Adjust the amount of Korean chili flakes to suit your personal spice preference.",
+    "Store any leftover braised tofu in an airtight container in the refrigerator for up to three days."
   ],
-  "rating": 4.9,
-  "reviews": 345,
-  "article": "If you are looking for a vibrant, flavor-packed dish that comes together in under thirty minutes, look no further than Korean cuisine. One of the most beloved and comforting side dishes in Korean households is **Dubu Jorim Spicy Braised Tofu**. Naturally vegetarian and vegan-friendly, this dish transforms humble blocks of tofu into a culinary masterpiece bursting with savory, spicy, and slightly sweet notes. Whether you are a dedicated plant-based eater or simply looking to incorporate more meatless meals into your weekly routine, this recipe is guaranteed to become a fast favorite.\n\n## What is Dubu Jorim Spicy Braised Tofu?\n\nIn Korean, \"dubu\" means tofu, and \"jorim\" refers to a style of dish that is braised or simmered in a seasoned sauce. Dubu Jorim Spicy Braised Tofu features pan-fried tofu slices that are simmered in a rich, reduction-style sauce made from soy sauce, gochugaru (Korean red pepper flakes), garlic, sesame oil, and a touch of sweetness. \n\nWhat makes this dish so special is the contrast in textures. The tofu is first pan-fried until it develops a golden, slightly chewy outer crust. When the spicy sauce is added, the crispy exterior absorbs the liquid like a sponge, while the inside remains meltingly tender. It is traditionally served as a banchan (side dish) alongside a steaming bowl of white rice, but it is hearty enough to take center stage as a main course.\n\n## Ingredients You Need\n\nTo make an authentic batch of **Dubu Jorim Spicy Braised Tofu**, you only need a handful of pantry staples, many of which can be found at your local Asian supermarket or the international aisle of a well-stocked grocery store.\n\nFor the Tofu:\n- 1 block (14 to 16 ounces) firm or extra-firm tofu\n- 2 tablespoons neutral cooking oil (avocado, canola, or grapeseed)\n- A generous pinch of salt\n\nFor the Braising Sauce:\n- 3 tablespoons regular soy sauce (or tamari for a gluten-free option)\n- 1 to 2 tablespoons gochugaru (Korean red pepper flakes, adjust to your spice preference)\n- 1 tablespoon minced garlic\n- 1 teaspoon toasted sesame oil\n- 1 tablespoon maple syrup, brown sugar, or honey (use maple or brown sugar to keep it vegan)\n- 1/2 cup water or vegetable broth\n- 1 green onion, finely chopped\n- 1 teaspoon toasted sesame seeds for garnish\n\nOptionally, you can add a tablespoon of gochujang (Korean chili paste) if you want an even deeper, fermented kick and a thicker sauce, though traditional homestyle versions often rely primarily on gochugaru for a cleaner heat.\n\n## Step-by-Step Instructions\n\nMaking this delicious recipe is wonderfully straightforward. Follow these simple steps to achieve restaurant-quality results right in your own kitchen.\n\nStep 1: Prep and Drain the Tofu\nRemove the block of tofu from its package and drain any excess liquid. Place the tofu on a plate lined with paper towels, and place another paper towel on top. Gently press down to remove as much moisture as possible. This step is crucial because dry tofu absorbs the oil better and gets crispier when fried. Cut the tofu into slices that are about half-inch thick. You can cut them into squares or triangles.\n\nStep 2: Pan-Fry the Tofu\nHeat a skillet (cast iron or non-stick works best) over medium-high heat and add the neutral oil. Once the oil is shimmering, carefully place the tofu slices in the pan in a single layer. Sprinkle a tiny bit of salt over them. Fry for about 3 to 4 minutes on each side until they develop a golden-brown, crispy crust. Remove the tofu and set it aside on a plate.\n\nStep 3: Mix the Sauce\nWhile the tofu is frying, whisk together the soy sauce, gochugaru, minced garlic, sweetener, sesame oil, and water in a small bowl until the sugar dissolves. \n\nStep 4: Braise the Tofu\nIn the same skillet you used for the tofu, pour in the prepared sauce mixture. Bring the sauce to a gentle simmer over medium heat. Once it starts bubbling, carefully add the pan-fried tofu slices back into the pan, overlapping them slightly if necessary. \n\nStep 5: Reduce and Garnish\nSpoon the bubbling sauce continuously over the top of the tofu slices so they absorb all the vibrant flavors. Let it simmer for 3 to 5 minutes until most of the liquid has reduced and coated the tofu in a glossy glaze. Turn off the heat, sprinkle the chopped green onions and toasted sesame seeds over the top, and get ready to serve your steaming **Dubu Jorim Spicy Braised Tofu**.\n\n## Pro Tips for the Best Results\n\nTo elevate your cooking and ensure your **Dubu Jorim Spicy Braised Tofu** turns out perfectly every single time, keep these expert tips in mind:\n\nChoose the Right Tofu: Always use firm or extra-firm tofu. Silken or soft tofu will fall apart the moment you try to flip it in the pan. \n\nDon't Skip the Drying Step: Excess water is the enemy of crispy pan-fried tofu. Taking five minutes to press out the moisture makes a massive difference in texture.\n\nAdjust the Heat: Gochugaru has a fruity, smoky heat that is distinct from cayenne pepper. Start with one tablespoon if you are sensitive to spice, and work your way up to two tablespoons or more if you love fiery food.\n\n## Serving Suggestions\n\nWhile **Dubu Jorim Spicy Braised Tofu** is technically a Korean side dish, it makes a wonderfully satisfying vegetarian meal when served correctly. \n\nThe absolute best way to enjoy it is alongside a hot bowl of freshly cooked short-grain white rice or multi-grain rice. The neutral rice acts as the perfect canvas to balance the bold, spicy, and savory flavors of the braised tofu. You can also round out the meal with other Korean side dishes like seasoned spinach (sigeumchi-namul), quick cucumber kimchi, or steamed broccoli. If you want to bulk it up into a full bowl meal, place the tofu over a bed of warm grains, add some steamed greens, and drizzle any remaining pan sauce right over the top.\n\n## Variations and Substitutions\n\nKorean cooking is inherently flexible, allowing you to adapt recipes based on what you have in your refrigerator. \n\nIf you want to add more vegetables to your **Dubu Jorim Spicy Braised Tofu**, you can toss in sliced onions, julienned carrots, or mushrooms right before pouring the sauce into the pan. They will braise alongside the tofu and absorb the delicious garlic-soy glaze. \n\nFor those who enjoy a bit of extra tang, a splash of rice vinegar can be added to the sauce mixture. If you prefer a milder, non-spicy version of this dish (often called Dubu Gui Jorim), simply omit the gochugaru entirely and rely on soy sauce, garlic, and a bit of onion for flavor. \n\nNo matter how you choose to customize it, this classic Korean dish proves that plant-based eating is never boring. Whip up a batch tonight and enjoy the bold, comforting flavors of authentic Korean home cooking!",
+  "rating": 4.8,
+  "reviews": 312,
+  "article": "If you are looking for a quick, flavorful, and deeply satisfying dish to add to your weeknight rotation, look no further than Korean cuisine. One of the greatest gifts Korean cooking gives plant-based eaters is its incredible mastery of tofu. Forget bland, watery cubes; Korean side dishes treat tofu as the star of the show. Today, we are diving into the world of **Dubu Jorim Spicy Braised Tofu**, a classic banchan (side dish) and main meal component that packs a serious punch of flavor. \n\nWhether you are a seasoned fan of Korean food or a curious beginner looking to explore meatless meals, this dish is guaranteed to become a household favorite. Let’s explore what makes this humble block of soybeans so extraordinary.\n\n## What is Dubu Jorim Spicy Braised Tofu?\n\nTo understand the magic of this dish, it helps to look at the name. In Korean, \"dubu\" means tofu, and \"jorim\" refers to a traditional cooking method where ingredients are simmered or braised in a seasoned broth until the liquid reduces and coats the main ingredient. \n\nTraditional **Dubu Jorim Spicy Braised Tofu** starts with firm tofu, sliced into neat rectangles and pan-fried until golden and slightly crisp on the outside. Once the tofu has achieved that wonderful texture, it is bathed in a rich, savory, and spicy braising sauce made from soy sauce, gochugaru (Korean red pepper flakes), garlic, sesame oil, and a touch of sweetness. As the sauce bubbles and reduces, the tofu absorbs all those bold, umami-packed flavors like a sponge. \n\nThe result is a dish that offers textural contrast—a slight crispness on the edges giving way to a tender, pillow-soft interior—all wrapped in a fiery, sticky glaze. Best of all, it comes together in less than thirty minutes, making it the ultimate fast comfort food.\n\n## Ingredients You Need\n\nOne of the best things about making **Dubu Jorim Spicy Braised Tofu** at home is that the ingredient list relies heavily on pantry staples found in most Asian grocery stores. Here is what you will need to gather:\n\nFor the Tofu:\n- 1 block (14-16 oz) of extra firm or firm tofu\n- 1 tablespoon neutral cooking oil (like avocado or canola)\n- A generous pinch of salt\n\nFor the Braising Sauce:\n- 3 tablespoons soy sauce (regular or tamari for gluten-free)\n- 1 to 2 tablespoons gochugaru (Korean red pepper flakes, adjust to your heat preference)\n- 1 tablespoon minced garlic\n- 1 teaspoon toasted sesame oil\n- 1 tablespoon maple syrup, brown sugar, or honey (adjust for sweetness)\n- 3/4 cup water or vegetable broth\n- 1 tablespoon toasted sesame seeds for garnish\n- 2 green onions (scallions), thinly sliced\n\nOptional Add-ins:\n- 1 small onion, thinly sliced\n- 1 red or green chili pepper, sliced, for extra heat\n\n## Step-by-Step Instructions\n\nCooking this dish is delightfully straightforward. Follow these simple steps to master **Dubu Jorim Spicy Braised Tofu** in your own kitchen.\n\nStep 1: Prep and Drain the Tofu\nRemove the tofu from its packaging and pat it thoroughly dry with paper towels. Removing excess moisture is crucial because it helps the tofu brown better in the pan and prevents oil from splattering. Slice the block of tofu crosswise into slabs that are about half-inch thick. \n\nStep 2: Pan-Fry the Tofu\nHeat a skillet over medium heat and add your neutral cooking oil. Gently place the tofu slices in the pan in a single layer. Lightly season with salt. Pan-fry them for about 4 to 5 minutes on each side until golden brown and slightly crispy. Transfer the fried tofu to a plate while you prepare the sauce.\n\nStep 3: Mix the Sauce\nIn a small bowl, whisk together the soy sauce, gochugaru, minced garlic, sweetener of choice, sesame oil, and water (or vegetable broth). Taste the sauce; it should be a well-balanced mixture of salty, spicy, and slightly sweet.\n\nStep 4: Braise the Tofu\nIn the same skillet (you can wipe out any excess oil), layer the sliced onions if you are using them, followed by the pan-fried tofu slices. Pour the prepared sauce directly over the tofu. \n\nStep 5: Simmer and Reduce\nBring the liquid to a gentle boil over medium heat, then lower the heat to a simmer. Spoon the bubbling sauce continuously over the tops of the tofu pieces so they absorb the flavor evenly. Allow it to simmer for 5 to 7 minutes until the sauce has reduced into a thick, glossy glaze.\n\nStep 6: Garnish and Serve\nTurn off the heat and garnish generously with sliced green onions and toasted sesame seeds. Serve hot and enjoy!\n\n## Pro Tips for the Best Results\n\nWhile the recipe is simple, a few expert tips can elevate your cooking:\n\nAlways use firm or extra firm tofu. Silken or soft tofu will fall apart the moment you try to flip it or braise it.\nDon't skip the pan-frying step. While some braised tofu recipes skip frying, taking those few minutes to get a golden crust creates a barrier that holds the structure of the tofu together and creates a wonderful texture.\nAdjust the heat level. Gochugaru has a fruity, mild-to-moderate heat that is distinct from cayenne or chili powder. Start with one tablespoon if you are sensitive to spice, and work your way up to two tablespoons or add fresh chilies if you love the burn.\n\n## Serving Suggestions\n\nTraditionally, **Dubu Jorim Spicy Braised Tofu** is served as part of a Korean spread alongside a steaming bowl of short-grain white rice and various vegetable banchan like kimchi, seasoned spinach, or pickled radishes. The neutrality of plain rice serves as the perfect canvas to balance the intense, savory flavors of the braised tofu. You can also place a couple of pieces inside crisp lettuce leaves with a dollop of ssamjang for a handheld wrap experience.\n\n## Variations and Substitutions\n\nKorean cooking is wonderfully adaptable. If you want to switch things up, try adding thinly sliced zucchini, mushrooms, or diced potatoes to the bottom of the pan before pouring in the sauce—they will braise alongside the tofu and soak up the delicious liquid. For a vegan-friendly version, simply ensure you use maple syrup or agave nectar instead of honey to sweeten the sauce. No matter how you tweak it, this comforting, spicy classic is sure to satisfy your cravings.",
   "jsonLdSchema": {
     "@context": "https://schema.org",
     "@type": "Recipe",
     "name": "Dubu Jorim Spicy Braised Tofu",
     "description": "Learn how to make authentic Dubu Jorim Spicy Braised Tofu. This easy Korean recipe includes step-by-step instructions, tips, and serving ideas.",
     "image": [
-      "https://images.unsplash.com/photo-1498654896293-37aacf113fd9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxLb3JlYW4lMjB2ZWdldGFyaWFuJTIwZm9vZCUyMHRyYWRpdGlvbmFsfGVufDB8MHx8fDE3OTY5MjU2NDl8MA&ixlib=rb-4.1.0&q=85",
-      "https://images.unsplash.com/photo-1661366394743-fe30fe478ef7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxLb3JlYW4lMjB2ZWdldGFyaWFuJTIwZm9vZCUyMHRyYWRpdGlvbmFsfGVufDB8MHx8fDE3OTY5MjU2NDl8MA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1498654896293-37aacf113fd9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxLb3JlYW4lMjB2ZWdldGFyaWFuJTIwZm9vZCUyMHRyYWRpdGlvbmFsfGVufDB8MHx8fDE3OTgwMzQ0NzJ8MA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1661366394743-fe30fe478ef7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxLb3JlYW4lMjB2ZWdldGFyaWFuJTIwZm9vZCUyMHRyYWRpdGlvbmFsfGVufDB8MHx8fDE3OTgwMzQ0NzJ8MA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "author": {
       "@type": "Organization",
       "name": "FoodHive World"
     },
-    "datePublished": "2026-12-10T18:01:02.046Z",
+    "datePublished": "2026-12-23T14:01:31.961Z",
     "prepTime": "PT20M",
     "cookTime": "PT35M",
     "totalTime": "PT55M",
@@ -193,51 +187,50 @@
     },
     "nutrition": {
       "@type": "NutritionInformation",
-      "calories": "180 kcal"
+      "calories": "210 kcal"
     },
     "recipeIngredient": [
-      "1 block firm tofu",
-      "3 tablespoons soy sauce",
-      "1.5 tablespoons Korean chili flakes gochugaru",
-      "1 tablespoon minced garlic",
-      "1 tablespoon sesame oil",
-      "2 stalks green onion",
-      "1 teaspoon sugar",
-      "half cup water",
-      "2 tablespoons cooking oil"
+      "1 block Firm tofu",
+      "2 tablespoons Vegetable oil",
+      "3 tablespoons Soy sauce",
+      "1.5 tablespoons Korean chili flakes",
+      "1 tablespoon Minced garlic",
+      "1 teaspoon Sesame oil",
+      "2 stalks Green onion",
+      "half cup Water"
     ],
     "recipeInstructions": [
       {
         "@type": "HowToStep",
         "name": "Prep the Tofu",
-        "text": "Slice the firm tofu block into half-inch thick pieces and pat them dry thoroughly using paper towels to remove excess moisture."
+        "text": "Cut the firm tofu block into half-inch thick slices and pat them dry thoroughly with paper towels to remove excess moisture."
       },
       {
         "@type": "HowToStep",
         "name": "Pan-Fry the Tofu",
-        "text": "Heat cooking oil in a skillet over medium heat and pan-fry the tofu slices until both sides turn golden brown and slightly crisp."
+        "text": "Heat vegetable oil in a skillet over medium heat. Add the tofu slices and pan-fry until both sides turn golden brown and crispy."
       },
       {
         "@type": "HowToStep",
         "name": "Mix the Sauce",
-        "text": "In a small mixing bowl combine soy sauce, gochugaru, minced garlic, sugar, chopped green onions, sesame oil, and water."
+        "text": "In a small mixing bowl, combine the soy sauce, Korean chili flakes, minced garlic, chopped green onions, water, and sesame oil."
       },
       {
         "@type": "HowToStep",
-        "name": "Pour and Simmer",
-        "text": "Pour the prepared sauce mixture directly over the pan-fried tofu in the skillet and bring the liquid to a gentle simmer."
+        "name": "Braising Process",
+        "text": "Pour the prepared sauce mixture directly over the pan-fried tofu slices in the skillet."
       },
       {
         "@type": "HowToStep",
-        "name": "Braise the Tofu",
-        "text": "Lower the heat and spoon the simmering sauce continuously over the tofu pieces so they absorb all the rich flavors."
+        "name": "Simmer",
+        "text": "Reduce the heat to low, cover the skillet with a lid, and let the tofu simmer until the sauce thickens and deeply absorbs into the tofu."
       },
       {
         "@type": "HowToStep",
         "name": "Garnish and Serve",
-        "text": "Turn off the heat, garnish with extra green onions and a sprinkle of toasted sesame seeds, then serve hot."
+        "text": "Remove from heat, garnish with extra green onions and a sprinkle of toasted sesame seeds, then serve hot."
       }
     ]
   },
-  "publishedAt": "2026-12-10T18:01:02.046Z"
+  "publishedAt": "2026-12-23T14:01:31.961Z"
 }
