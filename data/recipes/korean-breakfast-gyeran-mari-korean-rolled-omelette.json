@@ -45,48 +45,38 @@
       }
     ]
   },
-  "prepTime": "20 min",
+  "prepTime": "10 min",
   "cookTime": "15 min",
-  "totalTime": "35 min",
+  "totalTime": "25 min",
   "servings": 4,
   "difficulty": "Medium",
   "cuisine": "Korean",
-  "image1": "https://images.unsplash.com/photo-1498654896293-37aacf113fd9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxHeWVyYW4lMjBNYXJpJTIwS29yZWFuJTIwS29yZWFuJTIwZGlzaCUyMHRyYWRpdGlvbmFsfGVufDB8MHx8fDE3ODUyODY4MTZ8MA&ixlib=rb-4.1.0&q=85",
-  "image2": "https://images.unsplash.com/photo-1661366394743-fe30fe478ef7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxHeWVyYW4lMjBNYXJpJTIwS29yZWFuJTIwS29yZWFuJTIwZGlzaCUyMHRyYWRpdGlvbmFsfGVufDB8MHx8fDE3ODUyODY4MTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-  "description": "Gyeran Mari, or Korean Rolled Omelette, is a popular and versatile side dish enjoyed across Korea. It features thinly layered eggs rolled into a beautiful log, often filled with finely chopped vegetables. This savory and slightly sweet egg dish is perfect for breakfast, lunch boxes, or as part of a larger Korean meal.",
+  "image1": "https://images.unsplash.com/photo-1498654896293-37aacf113fd9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxHeWVyYW4lMjBNYXJpJTIwS29yZWFuJTIwS29yZWFuJTIwZGlzaCUyMHRyYWRpdGlvbmFsfGVufDB8MHx8fDE3OTgwMTY0NDd8MA&ixlib=rb-4.1.0&q=85",
+  "image2": "https://images.unsplash.com/photo-1661366394743-fe30fe478ef7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxHeWVyYW4lMjBNYXJpJTIwS29yZWFuJTIwS29yZWFuJTIwZGlzaCUyMHRyYWRpdGlvbmFsfGVufDB8MHx8fDE3OTgwMTY0NDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "description": "Gyeran Mari Korean Rolled Omelette is a classic side dish and breakfast favorite in Korea featuring delicately layered and rolled eggs. Filled with finely minced vegetables and seasoned to savory perfection, it offers a soft texture and beautiful presentation. It is a wonderful addition to any traditional Korean meal or lunchbox.",
   "ingredients": [
     {
-      "item": "Large eggs",
-      "amount": "6",
-      "notes": ""
+      "item": "eggs",
+      "amount": "4 large",
+      "notes": "beaten thoroughly"
     },
     {
-      "item": "Carrot",
-      "amount": "1/4 cup",
-      "notes": "finely diced"
-    },
-    {
-      "item": "Green onion",
+      "item": "carrot",
       "amount": "2 tablespoons",
-      "notes": "finely chopped"
+      "notes": "finely minced"
     },
     {
-      "item": "Salt",
-      "amount": "1/4 teaspoon",
-      "notes": "or to taste"
+      "item": "green onion",
+      "amount": "2 tablespoons",
+      "notes": "finely minced"
     },
     {
-      "item": "Sugar",
+      "item": "salt",
       "amount": "1/2 teaspoon",
-      "notes": "optional, for a hint of sweetness"
+      "notes": "to taste"
     },
     {
-      "item": "Milk or water",
-      "amount": "1 tablespoon",
-      "notes": "optional, for softer texture"
-    },
-    {
-      "item": "Cooking oil",
+      "item": "cooking oil",
       "amount": "1 tablespoon",
       "notes": "for pan frying"
     }
@@ -94,87 +84,90 @@
   "instructions": [
     {
       "step": 1,
-      "title": "Prepare the Egg Mixture",
-      "text": "Crack the eggs into a medium bowl. Add the finely diced carrot, chopped green onion, salt, and optional sugar and milk or water. Whisk everything together thoroughly until well combined and light yellow, but avoid over-whisking which can create too many bubbles.",
-      "time": "5 min"
+      "title": "Prepare Vegetables",
+      "text": "Finely mince the carrot and green onion into tiny pieces so they blend smoothly into the egg batter.",
+      "time": "3 min"
     },
     {
       "step": 2,
-      "title": "Heat the Pan",
-      "text": "Heat a non-stick rectangular or round pan over medium-low heat. Lightly brush the bottom and sides of the pan with cooking oil. Ensure the pan is evenly coated to prevent sticking.",
-      "time": "2 min"
+      "title": "Mix Egg Batter",
+      "text": "In a bowl, crack the eggs and whisk them together with the minced carrot, green onion, and salt until completely combined.",
+      "time": "3 min"
     },
     {
       "step": 3,
-      "title": "Pour the First Layer",
-      "text": "Pour about 1/4 to 1/3 of the egg mixture into the hot pan, tilting the pan to spread it thinly and evenly across the entire surface. Let it cook until the bottom is set and the top is still slightly wet but mostly firm.",
+      "title": "Heat Pan",
+      "text": "Lightly oil a rectangular or round frying pan over medium-low heat and wipe away excess oil with a paper towel.",
       "time": "2 min"
     },
     {
       "step": 4,
-      "title": "Start Rolling the Omelette",
-      "text": "Once the egg layer is mostly set, gently start rolling the omelette from one end to the other using a spatula or chopsticks. Roll it tightly into a log and push the rolled omelette to one side of the pan.",
+      "title": "Pour First Layer",
+      "text": "Pour a thin layer of the egg mixture into the pan, tilting it to cover the entire bottom surface evenly.",
       "time": "2 min"
     },
     {
       "step": 5,
-      "title": "Add Subsequent Layers",
-      "text": "Brush a little more oil onto the empty part of the pan if needed. Pour another 1/4 to 1/3 of the egg mixture into the empty space, making sure some of the new egg mixture goes underneath the rolled omelette log. Let it cook until set, then roll the existing omelette log over the new layer, incorporating it. Repeat this process with the remaining egg mixture until all the egg is used and you have a thick, multi-layered roll.",
-      "time": "6 min"
+      "title": "Roll Omelette",
+      "text": "When the bottom is set but the top is still slightly wet, gently roll the egg layer from one side to the other using spatulas.",
+      "time": "3 min"
     },
     {
       "step": 6,
-      "title": "Finish and Serve",
-      "text": "Once the Gyeran Mari is fully rolled and cooked through, remove it from the pan and place it on a cutting board. Let it cool for a minute or two, then slice it into 1-inch thick pieces. Serve warm as a side dish, for breakfast, or in lunch boxes.",
+      "title": "Repeat and Finish",
+      "text": "Push the rolled omelette to the side, pour more egg mixture into the empty space, and continue rolling until all batter is used.",
+      "time": "4 min"
+    },
+    {
+      "step": 7,
+      "title": "Slice and Serve",
+      "text": "Let the rolled omelette cool slightly before cutting it into even bite-sized rounds for serving.",
       "time": "3 min"
     }
   ],
   "nutritionTable": {
     "calories": "180 kcal",
     "protein": "12g",
-    "carbs": "5g",
+    "carbs": "3g",
     "fat": "13g",
     "fiber": "1g",
-    "sugar": "2g",
-    "sodium": "350mg",
-    "cholesterol": "300mg"
+    "sugar": "1g",
+    "sodium": "320mg",
+    "cholesterol": "185mg"
   },
   "tags": [
-    "Korean",
     "Korean",
     "authentic",
     "traditional",
     "breakfast",
     "Gyeran Mari Korean Rolled Omelette",
-    "egg dish",
-    "side dish",
-    "omelette"
+    "side dish"
   ],
   "tips": [
-    "For a perfectly smooth omelette, strain the egg mixture through a fine-mesh sieve to remove any stringy bits or chalazae.",
-    "Using a rectangular pan (tamagoyaki pan) makes rolling easier and results in a more uniform shape, but a regular round non-stick pan works just fine.",
-    "Do not cook the egg layers on too high heat; medium-low heat ensures even cooking without browning too quickly, allowing for easier rolling."
+    "Keep the heat on low to prevent the eggs from browning too quickly.",
+    "Strain the beaten eggs through a mesh sieve for an ultra-smooth texture.",
+    "Let the cooked omelette rest on a bamboo sushi mat to shape it into a neat cylinder."
   ],
-  "rating": 4.8,
-  "reviews": 312,
-  "article": "Gyeran Mari, the delightful Korean rolled omelette, is a staple in Korean households, gracing breakfast tables, lunchboxes, and banchan spreads alike. More than just a simple egg dish, it's a testament to the Korean culinary art of transforming everyday ingredients into something both beautiful and incredibly satisfying. If you're looking to explore Korean breakfast recipes beyond kimchi and rice, learning how to make Gyeran Mari Korean Rolled Omelette is an excellent place to start. Its fluffy texture, savory flavor, and customizable fillings make it a universally loved dish that’s surprisingly simple to master.\n\n## What is Gyeran Mari Korean Rolled Omelette?\n\nAt its heart, Gyeran Mari Korean Rolled Omelette is a savory egg dish characterized by its distinctive layered and rolled appearance. Unlike a typical flat omelette, Gyeran Mari is made by cooking thin layers of seasoned egg mixture, then rolling them up repeatedly to form a thick, cylindrical log. This technique results in a unique texture that is simultaneously soft, tender, and slightly chewy, with distinct layers visible when sliced. While the most basic version is simply made with eggs, salt, and perhaps a touch of pepper, it’s common to find versions speckled with finely diced vegetables like carrots, scallions, and onions, or even small pieces of ham or seaweed. It's not just a breakfast item; Gyeran Mari is a popular banchan (side dish) served with almost any Korean meal, a beloved component of dosirak (Korean lunchboxes), and a comforting snack.\n\n## Ingredients You Need\n\nMaking a delicious Gyeran Mari Korean Rolled Omelette starts with fresh, quality ingredients. Here's what you'll typically need for a standard serving, which yields a decent-sized roll:\n\n*   **Eggs:** 4-6 large eggs. These are the star of the show, so ensure they are fresh.\n*   **Salt:** 1/4 teaspoon (or to taste). Essential for seasoning.\n*   **Black Pepper:** A pinch (optional, but adds a subtle kick).\n*   **Water or Milk:** 1-2 tablespoons. A small amount helps create a lighter, fluffier texture. Some prefer dashi stock for added umami.\n*   **Finely Chopped Carrots:** 1 tablespoon. Adds color and a touch of sweetness.\n*   **Finely Chopped Scallions (Green Onions):** 1 tablespoon. Provides a fresh, oniony flavor.\n*   **Finely Chopped Onion:** 1 tablespoon. Contributes to the savory depth.\n*   **Vegetable Oil:** For greasing the pan.\n\n**Optional Additions:**\n*   **Finely Diced Ham or Bacon:** 1 tablespoon. For a meaty flavor.\n*   **Shredded Gim (Roasted Seaweed):** 1 tablespoon. Adds a unique umami and texture.\n*   **A dash of Soy Sauce:** For extra savory depth in the egg mixture.\n\nThe key to beautiful Gyeran Mari is finely dicing any solid ingredients so they integrate smoothly into the egg mixture and don't tear the omelette during rolling.\n\n## Step-by-Step Instructions\n\nCreating the perfect Gyeran Mari Korean Rolled Omelette is a skill that improves with practice, but the process itself is straightforward.\n\n1.  **Prepare the Egg Mixture:** Crack the eggs into a medium bowl. Add salt, pepper, and water/milk. Whisk thoroughly until the yolks and whites are fully combined and the mixture is slightly frothy. Do not over-whisk, as too much air can cause bubbles.\n2.  **Add Fillings (Optional):** If using, stir in the finely chopped carrots, scallions, onion, ham, or seaweed into the egg mixture. Ensure they are evenly distributed.\n3.  **Heat the Pan:** Place a non-stick frying pan (a rectangular pan designed for tamagoyaki or Gyeran Mari works best, but a round 8-10 inch non-stick pan is perfectly fine) over low to medium-low heat. Brush the pan lightly with vegetable oil. You want just enough oil to coat the surface thinly, not pool.\n4.  **Pour the First Layer:** Once the pan is gently heated, pour about 1/4 to 1/3 of the egg mixture into the pan, tilting it to spread the egg evenly into a thin, rectangular layer. The heat should be low enough that the egg cooks slowly without browning.\n5.  **Partially Cook:** Let the egg cook until it's mostly set but still slightly moist and jiggly on top. This partial setting is crucial for the rolling process.\n6.  **Start Rolling:** Using a spatula (or two, if easier), gently start rolling the egg from one end of the pan towards the center. Roll it tightly but carefully to avoid tearing. Once rolled about halfway, push the partially rolled omelette to one side of the pan, leaving about half of the pan empty.\n7.  **Pour the Next Layer:** Lightly re-oil the empty part of the pan if needed. Pour another 1/4 to 1/3 of the egg mixture into the empty space. Lift the already rolled omelette slightly and let some of the new egg mixture seep underneath it, ensuring the layers connect seamlessly.\n8.  **Continue Rolling:** Let the new layer partially set. Once it's mostly cooked but still slightly wet, continue rolling the existing omelette over the new layer, integrating it. Push the larger roll to the side again.\n9.  **Repeat:** Continue this process – pouring new egg mixture, letting it partially set, and rolling – until all the egg mixture is used up. With each roll, the Gyeran Mari will grow thicker.\n10. **Final Cook:** Once all the egg is rolled, gently cook the entire Gyeran Mari for another minute or two, rotating it to ensure all sides are lightly cooked through and firm.\n11. **Slice and Serve:** Carefully transfer the finished Gyeran Mari to a cutting board. Let it cool for a minute or two, which makes it easier to slice without crumbling. Using a sharp knife, slice the roll into 1/2 to 1-inch thick pieces. Serve immediately.\n\n## Pro Tips for the Best Results\n\nAchieving that perfect, fluffy Gyeran Mari Korean Rolled Omelette takes a little finesse. Here are some pro tips to help you succeed:\n\n*   **Low and Slow Heat:** This is perhaps the most important tip. Cooking on low to medium-low heat prevents the eggs from browning too quickly and allows them to cook evenly, resulting in a tender texture and beautiful yellow color. High heat will make the omelette tough and prone to tearing.\n*   **Thin Layers are Key:** Don't pour too much egg mixture at once. Thin layers are easier to roll and create more distinct, appealing layers in the final product.\n*   **Non-Stick Pan is Your Best Friend:** A good quality non-stick pan is essential to prevent sticking and ensure smooth rolling.\n*   **Lightly Oil Between Layers:** A very thin brush of oil (or a paper towel dipped in oil) on the empty part of the pan before pouring each new layer helps prevent sticking and ensures a smooth transfer.\n*   **Don't Overcook Each Layer:** The egg should still be slightly moist on top when you start rolling. If it's fully cooked and dry, it will crack and break when you try to roll it.\n*   **Evenly Chopped Fillings:** Make sure any vegetables or other additions are very finely diced. Larger pieces can create bumps and tears in the delicate egg layers.\n*   **Practice Makes Perfect:** Don't get discouraged if your first Gyeran Mari isn't perfectly symmetrical. The rolling technique takes a little practice. Each attempt will get better!\n\n## Serving Suggestions\n\nGyeran Mari is incredibly versatile and can be enjoyed in many ways. It's often served as:\n\n*   **Part of a Traditional Korean Breakfast:** Alongside a bowl of rice, kimchi, and other banchan (side dishes).\n*   **In a Dosirak (Korean Lunchbox):** Its neat, sliceable form makes it perfect for packed lunches.\n*   **A Snack:** Delicious on its own, perhaps dipped in a little soy sauce.\n*   **With Dipping Sauces:** A simple mixture of soy sauce and a dash of sesame oil, or even a dollop of ketchup or gochujang (Korean chili paste) for a bolder flavor.\n\n## Variations and Substitutions\n\nWhile the classic Gyeran Mari Korean Rolled Omelette is wonderful, feel free to experiment with different fillings and seasonings to suit your taste:\n\n*   **Cheese:** Sprinkle a thin layer of shredded mozzarella or cheddar cheese over a partially set egg layer before rolling for a gooey, cheesy twist.\n*   **Kimchi:** Finely chopped and squeezed dry kimchi can be added to the egg mixture for a spicy, tangy kick.\n*   **Seaweed (Gim):** Lay a sheet of roasted seaweed over a partially cooked layer before rolling for a distinct umami flavor and visual appeal.\n*   **Other Vegetables:** Bell peppers, spinach (squeezed dry), or mushrooms can be finely diced and added.\n*   **Meats:** Besides ham, try finely chopped imitation crab meat or even cooked bulgogi for a heartier version.\n*   **Seasonings:** A small amount of mirin (rice wine) can add a subtle sweetness and depth to the egg mixture. A tiny bit of sesame oil whisked in also provides a fragrant aroma.\n\nGyeran Mari Korean Rolled Omelette is more than just a dish; it’s a comforting expression of Korean home cooking. Whether you're making it for a special breakfast, packing it for lunch, or serving it as a delightful side dish, its simple elegance and satisfying taste are sure to impress. So, gather your ingredients, follow these steps, and enjoy the delicious journey of creating your very own Gyeran Mari!",
+  "rating": 4.9,
+  "reviews": 420,
+  "article": "Start your morning with a delightful twist on a classic breakfast staple by bringing the flavors of Korea straight to your kitchen. If you are tired of the same old scrambled eggs or plain sunny-side-ups, it is time to explore the vibrant world of Korean breakfast recipes. Among the most beloved and visually appealing morning dishes is Gyeran Mari Korean Rolled Omelette. This comforting, savory dish is a staple in Korean households, appearing on breakfast tables, tucked inside lunchboxes, and served as a popular side dish, known as banchan, in Korean restaurants worldwide.\n\n## What is Gyeran Mari Korean Rolled Omelette?\n\nGyeran Mari, which literally translates to \"rolled eggs,\" is a traditional Korean side dish made by whisking eggs and cooking them in thin layers that are carefully rolled into a neat, cylindrical log. Unlike its fluffy French or American counterparts, **Gyeran Mari Korean Rolled Omelette** features a denser, velvety texture and is typically packed with finely diced vegetables. \n\nWhat makes this dish so special is its versatility and stunning presentation. When sliced into neat bite-sized rounds, each piece reveals a colorful mosaic of green scallions, bright red carrots, and golden egg. Not only is it pleasing to the eye, but it is also remarkably easy to master once you get the hang of the rolling technique. Whether you are cooking a cozy weekend brunch or prepping a quick weekday meal, this classic Korean breakfast recipe adds a touch of creativity and wholesome nutrition to your morning routine.\n\n## Ingredients You Need\n\nOne of the best things about making a **Gyeran Mari Korean Rolled Omelette** is that you likely already have all the necessary ingredients sitting in your refrigerator and pantry. This recipe is wonderfully budget-friendly and relies on simple, fresh components.\n\nHere is your shopping list:\n- 4 to 5 large eggs: The star of the dish.\n- 2 tablespoons finely minced carrots: Adds a touch of sweetness and a pop of orange color.\n- 2 tablespoons finely minced green onions or scallions: Provides a mild, aromatic onion flavor.\n- 1 tablespoon finely minced yellow onion: Optional, but adds extra depth.\n- 1/2 teaspoon salt: To season the eggs properly.\n- A pinch of black pepper: For a subtle kick.\n- 1 teaspoon mirin or cooking sake: Optional, but helps neutralize any eggy smell and adds a hint of sweetness.\n- Neutral cooking oil: Such as canola, vegetable, or grapeseed oil, for greasing the pan.\n\nHaving your vegetables chopped as finely as possible is the secret to a smooth, uniform roll that won't tear apart when you manipulate it in the pan.\n\n## Step-by-Step Instructions\n\nMastering this classic Korean breakfast recipe is all about patience, low heat, and a gentle touch. Follow these simple steps to create a flawless **Gyeran Mari Korean Rolled Omelette** on your very first try.\n\nStep 1: Prep the Veggies\nFinely mince your carrots, green onions, and yellow onions. Remember that the smaller the pieces, the easier it will be to roll your eggs later. \n\nStep 2: Whisk the Eggs\nCrack the eggs into a medium-sized bowl. Add the salt, black pepper, and mirin. Whisk vigorously until the yolks and whites are completely combined and slightly frothy. Pass the mixture through a fine-mesh strainer if you want an ultra-smooth, restaurant-quality texture, though this step is optional for everyday cooking.\n\nStep 3: Add the Mix-ins\nStir the minced carrots and scallions directly into the whisked eggs. \n\nStep 4: Cook the First Layer\nHeat a rectangular tamagoyaki pan or a small round non-stick skillet over medium-low heat. Lightly coat the surface with neutral oil using a paper towel to wipe away any excess. Pour in just enough egg mixture to thinly coat the bottom of the pan. \n\nStep 5: The First Roll\nAs soon as the edges begin to set and the bottom is mostly cooked but the top is still slightly runny, use a spatula or chopsticks to gently fold the egg over itself, creating a small log about an inch wide. Push the rolled egg to one side of the pan.\n\nStep 6: Layer and Roll Again\nLightly oil the empty space in the pan. Pour another thin layer of the remaining egg mixture, making sure it flows underneath and connects to the existing roll. Once the new layer is partially set, roll the first log back over the new layer to make it thicker. Repeat this process until all the egg mixture is used up.\n\nStep 7: Shape and Cool\nOnce your **Gyeran Mari Korean Rolled Omelette** is fully formed, press gently on the sides using your spatula to give it a neat, rectangular shape. Remove it from the heat and let it rest on a cutting board for a few minutes before slicing into equal-sized pieces.\n\n## Pro Tips for the Best Results\n\nAchieving that perfect, professional look requires just a few insider techniques. First, keep your stove on low to medium-low heat. If the pan is too hot, the eggs will brown too quickly, ruining the bright yellow color. Second, do not skip greasing the pan between layers; this ensures the egg won't stick and tear. Finally, let the finished roll rest before slicing. Cutting it while piping hot can cause the delicate layers to squish and lose their shape.\n\n## Serving Suggestions\n\nTraditionally served as part of a multi-dish Korean meal, your homemade **Gyeran Mari Korean Rolled Omelette** pairs wonderfully with a warm bowl of steamed white rice and a side of fermented kimchi. For a complete breakfast spread, you can serve it alongside roasted seaweed sheets, a warm bowl of soup, or a drizzle of ketchup or spicy sriracha for dipping. \n\n## Variations and Substitutions\n\nWhile the classic vegetable version is a timeless favorite, Korean breakfast recipes are wonderfully adaptable to whatever you have in your fridge. You can easily elevate your **Gyeran Mari Korean Rolled Omelette** by adding finely diced luncheon meat, ham, or crispy bacon bits. Seafood lovers often add chopped imitation crab meat or tiny dried shrimp for extra umami. If you want a rich, gooey center, place a slice of cheddar or mozzarella cheese inside the folds during the rolling process. Vegetarians can also enjoy this dish by sticking strictly to veggies or tossing in some nutritional yeast for a savory boost. Give this recipe a try tomorrow morning and elevate your breakfast game with authentic Korean flavors!",
   "jsonLdSchema": {
     "@context": "https://schema.org",
     "@type": "Recipe",
     "name": "Gyeran Mari Korean Rolled Omelette",
     "description": "Learn how to make authentic Gyeran Mari Korean Rolled Omelette. This easy Korean recipe includes step-by-step instructions, tips, and serving ideas.",
     "image": [
-      "https://images.unsplash.com/photo-1498654896293-37aacf113fd9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxHeWVyYW4lMjBNYXJpJTIwS29yZWFuJTIwS29yZWFuJTIwZGlzaCUyMHRyYWRpdGlvbmFsfGVufDB8MHx8fDE3ODUyODY4MTZ8MA&ixlib=rb-4.1.0&q=85",
-      "https://images.unsplash.com/photo-1661366394743-fe30fe478ef7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxHeWVyYW4lMjBNYXJpJTIwS29yZWFuJTIwS29yZWFuJTIwZGlzaCUyMHRyYWRpdGlvbmFsfGVufDB8MHx8fDE3ODUyODY4MTZ8MA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1498654896293-37aacf113fd9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxHeWVyYW4lMjBNYXJpJTIwS29yZWFuJTIwS29yZWFuJTIwZGlzaCUyMHRyYWRpdGlvbmFsfGVufDB8MHx8fDE3OTgwMTY0NDd8MA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1661366394743-fe30fe478ef7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxHeWVyYW4lMjBNYXJpJTIwS29yZWFuJTIwS29yZWFuJTIwZGlzaCUyMHRyYWRpdGlvbmFsfGVufDB8MHx8fDE3OTgwMTY0NDd8MA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "author": {
       "@type": "Organization",
       "name": "FoodHive World"
     },
-    "datePublished": "2026-07-29T01:00:47.355Z",
-    "prepTime": "PT20M",
+    "datePublished": "2026-12-23T09:01:05.169Z",
+    "prepTime": "PT10M",
     "cookTime": "PT15M",
-    "totalTime": "PT35M",
+    "totalTime": "PT25M",
     "recipeYield": "4 servings",
     "recipeCategory": "Breakfast Recipes",
     "recipeCuisine": "Korean",
@@ -189,46 +182,49 @@
       "calories": "180 kcal"
     },
     "recipeIngredient": [
-      "6 Large eggs",
-      "1/4 cup Carrot",
-      "2 tablespoons Green onion",
-      "1/4 teaspoon Salt",
-      "1/2 teaspoon Sugar",
-      "1 tablespoon Milk or water",
-      "1 tablespoon Cooking oil"
+      "4 large eggs",
+      "2 tablespoons carrot",
+      "2 tablespoons green onion",
+      "1/2 teaspoon salt",
+      "1 tablespoon cooking oil"
     ],
     "recipeInstructions": [
       {
         "@type": "HowToStep",
-        "name": "Prepare the Egg Mixture",
-        "text": "Crack the eggs into a medium bowl. Add the finely diced carrot, chopped green onion, salt, and optional sugar and milk or water. Whisk everything together thoroughly until well combined and light yellow, but avoid over-whisking which can create too many bubbles."
+        "name": "Prepare Vegetables",
+        "text": "Finely mince the carrot and green onion into tiny pieces so they blend smoothly into the egg batter."
       },
       {
         "@type": "HowToStep",
-        "name": "Heat the Pan",
-        "text": "Heat a non-stick rectangular or round pan over medium-low heat. Lightly brush the bottom and sides of the pan with cooking oil. Ensure the pan is evenly coated to prevent sticking."
+        "name": "Mix Egg Batter",
+        "text": "In a bowl, crack the eggs and whisk them together with the minced carrot, green onion, and salt until completely combined."
       },
       {
         "@type": "HowToStep",
-        "name": "Pour the First Layer",
-        "text": "Pour about 1/4 to 1/3 of the egg mixture into the hot pan, tilting the pan to spread it thinly and evenly across the entire surface. Let it cook until the bottom is set and the top is still slightly wet but mostly firm."
+        "name": "Heat Pan",
+        "text": "Lightly oil a rectangular or round frying pan over medium-low heat and wipe away excess oil with a paper towel."
       },
       {
         "@type": "HowToStep",
-        "name": "Start Rolling the Omelette",
-        "text": "Once the egg layer is mostly set, gently start rolling the omelette from one end to the other using a spatula or chopsticks. Roll it tightly into a log and push the rolled omelette to one side of the pan."
+        "name": "Pour First Layer",
+        "text": "Pour a thin layer of the egg mixture into the pan, tilting it to cover the entire bottom surface evenly."
       },
       {
         "@type": "HowToStep",
-        "name": "Add Subsequent Layers",
-        "text": "Brush a little more oil onto the empty part of the pan if needed. Pour another 1/4 to 1/3 of the egg mixture into the empty space, making sure some of the new egg mixture goes underneath the rolled omelette log. Let it cook until set, then roll the existing omelette log over the new layer, incorporating it. Repeat this process with the remaining egg mixture until all the egg is used and you have a thick, multi-layered roll."
+        "name": "Roll Omelette",
+        "text": "When the bottom is set but the top is still slightly wet, gently roll the egg layer from one side to the other using spatulas."
       },
       {
         "@type": "HowToStep",
-        "name": "Finish and Serve",
-        "text": "Once the Gyeran Mari is fully rolled and cooked through, remove it from the pan and place it on a cutting board. Let it cool for a minute or two, then slice it into 1-inch thick pieces. Serve warm as a side dish, for breakfast, or in lunch boxes."
+        "name": "Repeat and Finish",
+        "text": "Push the rolled omelette to the side, pour more egg mixture into the empty space, and continue rolling until all batter is used."
+      },
+      {
+        "@type": "HowToStep",
+        "name": "Slice and Serve",
+        "text": "Let the rolled omelette cool slightly before cutting it into even bite-sized rounds for serving."
       }
     ]
   },
-  "publishedAt": "2026-07-29T01:00:47.355Z"
+  "publishedAt": "2026-12-23T09:01:05.170Z"
 }
