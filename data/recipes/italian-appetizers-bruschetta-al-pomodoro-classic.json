@@ -46,33 +46,28 @@
     ]
   },
   "prepTime": "20 min",
-  "cookTime": "15 min",
-  "totalTime": "35 min",
+  "cookTime": "35 min",
+  "totalTime": "55 min",
   "servings": 4,
-  "difficulty": "Easy",
+  "difficulty": "Medium",
   "cuisine": "Italian",
-  "image1": "https://images.unsplash.com/photo-1594978583693-8dfdfc93f052?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBCcnVzY2hldHRhJTIwYWwlMjBQb21vZG9ybyUyMEl0YWxpYW4lMjBmb29kJTIwcGhvdG9ncmFwaHl8ZW58MHwwfHx8MTc5NzYyNDA0NHww&ixlib=rb-4.1.0&q=85",
-  "image2": "https://images.unsplash.com/photo-1558679582-4d81ce75993a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxhdXRoZW50aWMlMjBCcnVzY2hldHRhJTIwYWwlMjBQb21vZG9ybyUyMEl0YWxpYW4lMjBmb29kJTIwcGhvdG9ncmFwaHl8ZW58MHwwfHx8MTc5NzYyNDA0NHww&ixlib=rb-4.1.0&q=80&w=1080",
-  "description": "Bruschetta al Pomodoro Classic is a timeless Italian antipasto featuring toasted rustic bread rubbed with garlic and topped with fresh vine-ripened tomatoes, fragrant basil, and extra virgin olive oil. This simple yet flavorful dish celebrates the vibrant flavors of the Mediterranean with every single bite.",
+  "image1": "https://images.unsplash.com/photo-1594978583693-8dfdfc93f052?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBCcnVzY2hldHRhJTIwYWwlMjBQb21vZG9ybyUyMEl0YWxpYW4lMjBmb29kJTIwcGhvdG9ncmFwaHl8ZW58MHwwfHx8MTc5ODM2MzgxMHww&ixlib=rb-4.1.0&q=85",
+  "image2": "https://images.unsplash.com/photo-1558679582-4d81ce75993a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxhdXRoZW50aWMlMjBCcnVzY2hldHRhJTIwYWwlMjBQb21vZG9ybyUyMEl0YWxpYW4lMjBmb29kJTIwcGhvdG9ncmFwaHl8ZW58MHwwfHx8MTc5ODM2MzgxMHww&ixlib=rb-4.1.0&q=80&w=1080",
+  "description": "Experience the vibrant flavors of Italy with this traditional Bruschetta al Pomodoro Classic. Featuring sun-ripened tomatoes, fresh basil, and extra virgin olive oil atop rustic toasted bread, it is the ultimate Italian appetizer.",
   "ingredients": [
     {
-      "item": "Rustic Italian bread",
-      "amount": "1 loaf",
-      "notes": "sliced into thick pieces"
-    },
-    {
-      "item": "Ripe Roma tomatoes",
+      "item": "Ripe tomatoes",
       "amount": "4 large",
-      "notes": "diced small"
+      "notes": "finely diced"
     },
     {
       "item": "Fresh basil leaves",
-      "amount": "10 leaves",
+      "amount": "1/2 cup",
       "notes": "torn into pieces"
     },
     {
       "item": "Garlic cloves",
-      "amount": "2 cloves",
+      "amount": "3 cloves",
       "notes": "peeled and halved"
     },
     {
@@ -81,97 +76,106 @@
       "notes": "high quality"
     },
     {
+      "item": "Balsamic vinegar",
+      "amount": "1 tablespoon",
+      "notes": "optional drizzle"
+    },
+    {
+      "item": "Rustic Italian bread",
+      "amount": "1 loaf",
+      "notes": "sliced into thick pieces"
+    },
+    {
       "item": "Sea salt",
       "amount": "1 teaspoon",
       "notes": "to taste"
     },
     {
       "item": "Black pepper",
-      "amount": "0.5 teaspoon",
-      "notes": "freshly ground"
+      "amount": "1/2 teaspoon",
+      "notes": "freshly cracked"
     }
   ],
   "instructions": [
     {
       "step": 1,
-      "title": "Prepare the tomatoes",
-      "text": "Wash and dice the ripe tomatoes into small cubes. Place them in a bowl and let them rest at room temperature.",
+      "title": "Prep the Tomatoes",
+      "text": "Wash the ripe tomatoes thoroughly, core them, and dice them into small uniform cubes.",
       "time": "5 min"
     },
     {
       "step": 2,
-      "title": "Season the tomatoes",
-      "text": "Add torn fresh basil leaves, extra virgin olive oil, sea salt, and black pepper to the diced tomatoes. Toss gently and set aside.",
-      "time": "5 min"
+      "title": "Marinate the Mixture",
+      "text": "In a mixing bowl, combine the diced tomatoes, torn fresh basil, half of the olive oil, sea salt, and black pepper. Let it marinate at room temperature.",
+      "time": "10 min"
     },
     {
       "step": 3,
-      "title": "Toast the bread",
-      "text": "Slice the rustic Italian bread into thick slices and toast them on a grill pan or in the oven until golden brown and crispy.",
+      "title": "Slice the Bread",
+      "text": "Cut the rustic Italian bread into thick slices, ensuring they are sturdy enough to hold the tomato topping.",
       "time": "5 min"
     },
     {
       "step": 4,
-      "title": "Rub with garlic",
-      "text": "While the toasted bread is still warm, take the halved garlic cloves and rub them generously over one side of each slice.",
-      "time": "3 min"
+      "title": "Toast the Bread",
+      "text": "Toast the bread slices on a grill pan or in the oven until golden brown and crispy on the outside.",
+      "time": "15 min"
     },
     {
       "step": 5,
-      "title": "Assemble the bruschetta",
-      "text": "Spoon the tomato mixture generously over the garlic-rubbed toasted bread slices, letting the juices soak into the bread slightly.",
+      "title": "Rub with Garlic",
+      "text": "While the toasted bread is still warm, gently rub one side of each slice with a halved garlic clove to infuse flavor.",
       "time": "5 min"
     },
     {
       "step": 6,
-      "title": "Final touch and serve",
-      "text": "Drizzle a little extra virgin olive oil on top of each assembled bruschetta and serve immediately while the bread is still crunchy.",
-      "time": "2 min"
+      "title": "Assemble and Serve",
+      "text": "Spoon the marinated tomato mixture generously over the garlic-rubbed bread. Drizzle with remaining olive oil and serve immediately.",
+      "time": "5 min"
     }
   ],
   "nutritionTable": {
-    "calories": "220 kcal",
-    "protein": "5g",
-    "carbs": "28g",
-    "fat": "10g",
-    "fiber": "3g",
-    "sugar": "3g",
-    "sodium": "350mg",
-    "cholesterol": "0mg"
+    "calories": "380 kcal",
+    "protein": "18g",
+    "carbs": "45g",
+    "fat": "14g",
+    "fiber": "4g",
+    "sugar": "5g",
+    "sodium": "520mg",
+    "cholesterol": "60mg"
   },
   "tags": [
     "Italian",
     "authentic",
     "traditional",
     "appetizers",
-    "Bruschetta al Pomodoro Classic",
-    "vegetarian"
+    "Bruschetta al Pomodoro Classic"
   ],
   "tips": [
-    "Use room temperature vine-ripened tomatoes for the best natural sweetness and flavor depth.",
-    "Rub the garlic onto the bread while it is still hot so the bread absorbs the aromatic oils.",
-    "Serve immediately after assembling so the bread retains its wonderful crispy texture."
+    "Use room temperature vine-ripened tomatoes for the best authentic flavor and texture.",
+    "Rub the garlic onto the bread while it is hot so the pores absorb the aromatic oils.",
+    "Serve immediately after assembling to prevent the bread from becoming soggy."
   ],
-  "rating": 4.9,
-  "reviews": 412,
-  "article": "Transport your taste belt straight to the sun-drenched hills of central Italy with one of the world's most beloved and enduring culinary creations. When it comes to Italian appetizers, nothing captures the essence of Mediterranean simplicity quite like **Bruschetta al Pomodoro Classic**. This iconic dish proves that you do not need a long list of complicated ingredients to create something truly extraordinary. With just a handful of fresh, high-quality components, you can whip up a crowd-pleasing starter that bursts with vibrant flavor, texture, and rustic charm.\n\n## What is Bruschetta al Pomodoro Classic?\n\nTo truly appreciate this dish, it helps to understand its origins and what the name actually means. Rooted in the agricultural traditions of rural Italy, particularly regions like Tuscany and Lazio, the word \"bruschetta\" comes from the Italian verb \"bruscare,\" meaning to roast over coals. Traditionally, working-class farmers would toast stale bread over an open fire, rub it generously with raw garlic, and drizzle it with freshly pressed olive oil to create a quick, nourishing snack.\n\nOver time, this humble grilled bread evolved into a canvas for seasonal toppings. While toppings can range from chicken liver pâté to white beans and kale, the version topped with ripe tomatoes, fresh basil, and extra virgin olive oil became a global phenomenon. **Bruschetta al Pomodoro Classic** is not just food; it is a celebration of the Italian philosophy of *cucina povera*—simple cooking that relies on the absolute highest quality of fresh, seasonal ingredients rather than heavy manipulation or masking flavors.\n\n## Ingredients You Need\n\nBecause this recipe features so few components, every single ingredient plays a starring role. There are nowhere to hide culinary shortcuts, so aim for the best quality you can find and afford.\n\n1. Bread: The foundation of the dish. Look for a rustic, artisan Italian loaf such as a country boule, ciabatta, or sourdough. You want a loaf with a thick, chewy crust and an open, airy crumb that can absorb the olive oil and juices without turning into mush. Avoid soft sandwich breads at all costs.\n\n2. Tomatoes: Ripe, juicy, and bursting with summer flavor. Roma, San Marzano, or vine-ripened beefsteak tomatoes work wonderfully. Avoid mealy, out-of-season supermarket tomatoes, as they lack the natural sweetness and acidity required for a stellar **Bruschetta al Pomodoro Classic**.\n\n3. Garlic: Fresh cloves are an absolute must. You will need one clove peeled and halved to rub directly onto the toasted bread, and optionally a tiny minced clove to fold into the tomato mixture if you prefer a sharper garlic punch.\n\n4. Fresh Basil: A handful of fresh sweet basil leaves, rolled and sliced into thin ribbons (chiffonade), adds an unmistakable herbaceous aroma that ties the tomato and garlic together.\n\n5. Extra Virgin Olive Oil: This is where you want to splurge on a good-quality, cold-pressed extra virgin olive oil with a fruity, peppery finish. It acts as both a binding agent and a primary flavor driver.\n\n6. Salt and Pepper: Flaky sea salt and freshly cracked black pepper elevate the natural sweetness of the tomatoes.\n\n## Step-by-Step Instructions\n\nMaking authentic **Bruschetta al Pomodoro Classic** is remarkably straightforward, but technique matters. Follow these steps for the ultimate Italian appetizer experience.\n\nStep 1: Prep the Tomatoes\nStart by coring and dicing your tomatoes into uniform, bite-sized cubes. For the best texture, place the diced tomatoes in a colander over a bowl and sprinkle lightly with salt. Let them drain for about 10 to 15 minutes to release excess watery liquid. This prevents your bread from getting soggy. Transfer the drained tomatoes to a mixing bowl.\n\nStep 2: Season the Tomato Mixture\nAdd the sliced fresh basil ribbons, a generous drizzle of your best extra virgin olive oil, a pinch of sea salt, and a crack of black pepper to the tomatoes. Gently toss everything together. Let the mixture sit at room temperature for 15 to 20 minutes so the flavors can meld and marry.\n\nStep 3: Toast the Bread\nSlice your artisan loaf into pieces that are roughly three-quarters of an inch thick. You want slices that are sturdy enough to hold the topping. Toast the bread slices either on a preheated grill, in a cast-iron grill pan over medium-high heat, or in a toaster oven until golden brown and slightly charred at the edges. The bread should be crispy on the outside while retaining a slightly soft interior.\n\nStep 4: The Garlic Rub\nThe moment the bread comes off the heat, take a peeled clove of raw garlic and rub it vigorously across the rough surface of the warm bread. The abrasive texture of the toasted bread acts like a cheese grater, melting the garlic juices directly into the crumb.\n\nStep 5: Assemble and Serve\nDrizzle each clove-rubbed slice of toasted bread with a little extra virgin olive oil. Using a slotted spoon to avoid excess liquid, generously mound the marinated tomato and basil mixture onto each piece of bread. Serve immediately on a rustic platter while the bread is still warm and the tomatoes are at room temperature.\n\n## Pro Tips for the Best Results\n\nAchieving perfection with your **Bruschetta al Pomodoro Classic** comes down to a few insider secrets. First, never refrigerate your tomatoes. Cold temperatures destroy their cell walls, turning them mealy and robbing them of their vibrant flavor. Always use room-temperature tomatoes.\n\nSecond, do not skip the draining step. Too much tomato juice will ruin the structural integrity of your toasted bread, turning a delightful crunch into a disappointing mess. \n\nFinally, assemble the dish right before serving. While you can prep the diced tomatoes and toast the bread a little ahead of time, putting them together at the last second ensures maximum crunch and freshness.\n\n## Serving Suggestions\n\nThis versatile Italian appetizer makes a stunning addition to any dining table. Serve it alongside a crisp, chilled Pinot Grigio or a light-bodied Chianti for an authentic pairing. It works wonderfully as a starter for a pasta night, a welcoming bite at a summer dinner party, or even as a light, refreshing lunch accompanied by a simple arugula and parmesan salad. \n\n## Variations and Substitutions\n\nWhile the traditional preparation is timeless, culinary creativity is always welcome in the kitchen. If you want to experiment with your **Bruschetta al Pomodoro Classic**, try adding a dollop of fresh burrata cheese or a slice of creamy fresh mozzarella underneath the tomatoes. For an extra savory kick, drape a piece of prosciutto over the bread before adding the tomato topping. In colder months when fresh tomatoes are hard to come by, you can roast cherry tomatoes in the oven with garlic and olive oil until they burst, creating a warm, comforting winter variation. No matter how you choose to adapt it, this classic Italian recipe will always remain a crowd favorite.",
+  "rating": 4.8,
+  "reviews": 312,
+  "article": "Transport your taste buds straight to a sun-drenched terrace in the Italian countryside with one of the world's most beloved culinary creations. There is something undeniably magical about taking a few everyday pantry staples and turning them into a masterpiece of flavor. Enter **Bruschetta al Pomodoro Classic**, the ultimate Italian appetizer that celebrates the beauty of fresh, high-quality ingredients. Whether you are hosting a summer dinner party or simply looking for a quick, mouth-watering afternoon snack, this iconic dish never fails to impress.\n\n## What is Bruschetta al Pomodoro Classic?\n\nMany people make the common mistake of calling the topping itself \"bruschetta.\" In reality, the word comes from the Italian verb *bruscare*, which means \"to roast over coals,\" referring specifically to the method of toasting the bread. Bruschetta al Pomodoro Classic is a traditional antipasto originating from central Italy. It consists of grilled or toasted rustic bread rubbed with raw garlic and drizzled with golden extra virgin olive oil, then crowned with a vibrant mixture of diced fresh tomatoes, fragrant basil, salt, and pepper. It is the absolute definition of Italian cucina povera—simple peasant cooking that relies on the supreme freshness of its components rather than complicated techniques.\n\n## Ingredients You Need\n\nBecause this recipe features so few components, every single ingredient plays a starring role. To make an authentic Bruschetta al Pomodoro Classic, you will need:\n\n- 1 loaf of rustic Italian bread, such as ciabatta, sourdough, or a traditional country boule, sliced into 3/4-inch thick slices.\n- 4 large, ripe Roma or vine-ripened tomatoes, cored and finely diced.\n- 3 cloves of fresh garlic (2 minced or pressed for the tomatoes, and 1 peeled and halved for rubbing the bread).\n- A handful of fresh basil leaves, finely torn or chiffonaded.\n- 3 tablespoons of high-quality extra virgin olive oil, plus extra for drizzling.\n- 1 tablespoon of aged balsamic vinegar (optional, though traditionalists often skip this, a tiny splash adds a lovely tang).\n- Flaky sea salt and freshly cracked black pepper to taste.\n\n## Step-by-Step Instructions\n\nCreating this Italian masterpiece is wonderfully straightforward, taking just about fifteen minutes from start to finish. Follow these simple steps to make the best Bruschetta al Pomodoro Classic in your own kitchen:\n\n1. Prepare the Tomatoes: Start by dicing your tomatoes. To avoid a soggy bread base, place the diced tomatoes in a colander over a bowl and sprinkle them with a pinch of salt. Let them drain for about 10 to 15 minutes to release excess water. \n\n2. Mix the Topping: Transfer the drained tomatoes to a medium mixing bowl. Add the minced garlic, torn basil leaves, extra virgin olive oil, and optional balsamic vinegar. Gently toss to combine. Taste the mixture and season with flaky sea salt and freshly cracked black pepper. Cover and let it marinate at room temperature for at least 15 minutes so the flavors can meld together.\n\n3. Toast the Bread: Heat a grill pan, outdoor grill, or your oven's broiler. Grill or toast the bread slices until they are golden brown and have nice char marks on the outside, but still retain a slightly soft center. \n\n4. Rub with Garlic: As soon as the bread comes off the heat and is still hot and slightly rough, take the halved garlic clove and gently rub the cut side across the top surface of each piece of toast. The heat from the bread will melt the raw garlic flavor directly into the pores of the crust.\n\n5. Assemble and Serve: Spoon the tomato mixture generously over the garlic-rubbed toast. Drizzle a tiny bit more extra virgin olive oil over the top, add a final crack of black pepper, and serve immediately.\n\n## Pro Tips for the Best Results\n\nWhile the recipe is simple, a few expert secrets can elevate your Bruschetta al Pomodoro Classic from good to unforgettable. \n\nFirst, choose the right tomatoes. Ripe, in-season field tomatoes or sweet Roma tomatoes are ideal because they have a lower moisture content and a deeply concentrated flavor. Avoid mealy, pale supermarket tomatoes out of season, as they will lack the necessary sweetness and acidity.\n\nSecond, do not skip the garlic-rubbing step. Rubbing the toasted bread with a raw clove of garlic imparts a pungent, aromatic kick that permeates the entire bite without overpowering the freshness of the tomatoes.\n\nThird, serve it immediately. The battle against soggy bread is real. To keep your bread delightfully crunchy, spoon the tomato topping onto the toast just moments before eating. If you are serving a crowd, place the toasted bread on a platter alongside a bowl of the tomato mixture and let guests assemble their own.\n\n## Serving Suggestions\n\nBruschetta al Pomodoro Classic is incredibly versatile and shines in various settings. As an Italian appetizer, it sets the stage perfectly for hearty pasta dishes, grilled meats, or roasted fish. Pair it with a crisp, chilled glass of Pinot Grigio or a light Chianti to complete the Mediterranean experience. \n\nYou can also turn this appetizer into a light meal by serving it alongside a large arugula salad tossed with shaved parmesan and lemon vinaigrette. For an al fresco summer lunch, it pairs wonderfully with a board of cured Italian meats like prosciutto and mortadella, along with marinated artichoke hearts and olives.\n\n## Variations and Substitutions\n\nWhile keeping it traditional is always a crowd-pleaser, there is plenty of room for culinary creativity. If you want to experiment, try adding finely diced fresh mozzarella or creamy burrata cheese to the top for a richer, creamier texture. \n\nFor a punch of umami, finely chop a few Kalamata olives or capers and fold them into the tomato mixture. If you enjoy a touch of heat, a pinch of red pepper flakes mixed into the tomatoes works wonders. \n\nNo matter how you choose to customize it, mastering Bruschetta al Pomodoro Classic is a rewarding skill that will transport you and your guests straight to Italy with every single crunchy, flavorful bite.",
   "jsonLdSchema": {
     "@context": "https://schema.org",
     "@type": "Recipe",
     "name": "Bruschetta al Pomodoro Classic",
     "description": "Learn how to make authentic Bruschetta al Pomodoro Classic. This easy Italian recipe includes step-by-step instructions, tips, and serving ideas.",
     "image": [
-      "https://images.unsplash.com/photo-1594978583693-8dfdfc93f052?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBCcnVzY2hldHRhJTIwYWwlMjBQb21vZG9ybyUyMEl0YWxpYW4lMjBmb29kJTIwcGhvdG9ncmFwaHl8ZW58MHwwfHx8MTc5NzYyNDA0NHww&ixlib=rb-4.1.0&q=85",
-      "https://images.unsplash.com/photo-1558679582-4d81ce75993a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxhdXRoZW50aWMlMjBCcnVzY2hldHRhJTIwYWwlMjBQb21vZG9ybyUyMEl0YWxpYW4lMjBmb29kJTIwcGhvdG9ncmFwaHl8ZW58MHwwfHx8MTc5NzYyNDA0NHww&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1594978583693-8dfdfc93f052?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBCcnVzY2hldHRhJTIwYWwlMjBQb21vZG9ybyUyMEl0YWxpYW4lMjBmb29kJTIwcGhvdG9ncmFwaHl8ZW58MHwwfHx8MTc5ODM2MzgxMHww&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1558679582-4d81ce75993a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxhdXRoZW50aWMlMjBCcnVzY2hldHRhJTIwYWwlMjBQb21vZG9ybyUyMEl0YWxpYW4lMjBmb29kJTIwcGhvdG9ncmFwaHl8ZW58MHwwfHx8MTc5ODM2MzgxMHww&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "author": {
       "@type": "Organization",
       "name": "FoodHive World"
     },
-    "datePublished": "2026-12-18T20:01:02.122Z",
+    "datePublished": "2026-12-27T09:30:19.801Z",
     "prepTime": "PT20M",
-    "cookTime": "PT15M",
-    "totalTime": "PT35M",
+    "cookTime": "PT35M",
+    "totalTime": "PT55M",
     "recipeYield": "4 servings",
     "recipeCategory": "Appetizers",
     "recipeCuisine": "Italian",
@@ -183,49 +187,50 @@
     },
     "nutrition": {
       "@type": "NutritionInformation",
-      "calories": "220 kcal"
+      "calories": "380 kcal"
     },
     "recipeIngredient": [
-      "1 loaf Rustic Italian bread",
-      "4 large Ripe Roma tomatoes",
-      "10 leaves Fresh basil leaves",
-      "2 cloves Garlic cloves",
+      "4 large Ripe tomatoes",
+      "1/2 cup Fresh basil leaves",
+      "3 cloves Garlic cloves",
       "4 tablespoons Extra virgin olive oil",
+      "1 tablespoon Balsamic vinegar",
+      "1 loaf Rustic Italian bread",
       "1 teaspoon Sea salt",
-      "0.5 teaspoon Black pepper"
+      "1/2 teaspoon Black pepper"
     ],
     "recipeInstructions": [
       {
         "@type": "HowToStep",
-        "name": "Prepare the tomatoes",
-        "text": "Wash and dice the ripe tomatoes into small cubes. Place them in a bowl and let them rest at room temperature."
+        "name": "Prep the Tomatoes",
+        "text": "Wash the ripe tomatoes thoroughly, core them, and dice them into small uniform cubes."
       },
       {
         "@type": "HowToStep",
-        "name": "Season the tomatoes",
-        "text": "Add torn fresh basil leaves, extra virgin olive oil, sea salt, and black pepper to the diced tomatoes. Toss gently and set aside."
+        "name": "Marinate the Mixture",
+        "text": "In a mixing bowl, combine the diced tomatoes, torn fresh basil, half of the olive oil, sea salt, and black pepper. Let it marinate at room temperature."
       },
       {
         "@type": "HowToStep",
-        "name": "Toast the bread",
-        "text": "Slice the rustic Italian bread into thick slices and toast them on a grill pan or in the oven until golden brown and crispy."
+        "name": "Slice the Bread",
+        "text": "Cut the rustic Italian bread into thick slices, ensuring they are sturdy enough to hold the tomato topping."
       },
       {
         "@type": "HowToStep",
-        "name": "Rub with garlic",
-        "text": "While the toasted bread is still warm, take the halved garlic cloves and rub them generously over one side of each slice."
+        "name": "Toast the Bread",
+        "text": "Toast the bread slices on a grill pan or in the oven until golden brown and crispy on the outside."
       },
       {
         "@type": "HowToStep",
-        "name": "Assemble the bruschetta",
-        "text": "Spoon the tomato mixture generously over the garlic-rubbed toasted bread slices, letting the juices soak into the bread slightly."
+        "name": "Rub with Garlic",
+        "text": "While the toasted bread is still warm, gently rub one side of each slice with a halved garlic clove to infuse flavor."
       },
       {
         "@type": "HowToStep",
-        "name": "Final touch and serve",
-        "text": "Drizzle a little extra virgin olive oil on top of each assembled bruschetta and serve immediately while the bread is still crunchy."
+        "name": "Assemble and Serve",
+        "text": "Spoon the marinated tomato mixture generously over the garlic-rubbed bread. Drizzle with remaining olive oil and serve immediately."
       }
     ]
   },
-  "publishedAt": "2026-12-18T20:01:02.122Z"
+  "publishedAt": "2026-12-27T09:30:19.802Z"
 }
