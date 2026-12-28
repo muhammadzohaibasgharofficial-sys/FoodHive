@@ -51,161 +51,149 @@
   "servings": 4,
   "difficulty": "Medium",
   "cuisine": "Chinese",
-  "image1": "https://images.unsplash.com/photo-1788537330018-5bdc6ae1ff4c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBNYXBvJTIwVG9mdSUyMFZlZ2V0YXJpYW4lMjBDaGluZXNlJTIwZm9vZCUyMHBob3RvZ3JhcGh5fGVufDB8MHx8fDE3OTE3MDU2MzN8MA&ixlib=rb-4.1.0&q=85",
-  "image2": "https://images.unsplash.com/photo-1773196275043-8d6e367b0bca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxhdXRoZW50aWMlMjBNYXBvJTIwVG9mdSUyMFZlZ2V0YXJpYW4lMjBDaGluZXNlJTIwZm9vZCUyMHBob3RvZ3JhcGh5fGVufDB8MHx8fDE3OTE3MDU2MzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
-  "description": "This vegetarian Mapo Tofu brings the iconic fiery, numbing, and savory flavors of Sichuan cuisine to your table without meat. Silken tofu cubes are simmered in a rich, spicy sauce, creating a deeply satisfying and aromatic dish. It is a comforting and robust meal perfect for any occasion, showcasing the vibrant tastes of China.",
+  "image1": "https://images.unsplash.com/photo-1788537330018-5bdc6ae1ff4c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBNYXBvJTIwVG9mdSUyMFZlZ2V0YXJpYW4lMjBDaGluZXNlJTIwZm9vZCUyMHBob3RvZ3JhcGh5fGVufDB8MHx8fDE3OTg0OTUyMzJ8MA&ixlib=rb-4.1.0&q=85",
+  "image2": "https://images.unsplash.com/photo-1773196275043-8d6e367b0bca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxhdXRoZW50aWMlMjBNYXBvJTIwVG9mdSUyMFZlZ2V0YXJpYW4lMjBDaGluZXNlJTIwZm9vZCUyMHBob3RvZ3JhcGh5fGVufDB8MHx8fDE3OTg0OTUyMzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "description": "Experience the rich and spicy flavors of a traditional Mapo Tofu Vegetarian dish. This plant-based masterpiece features tender silken tofu simmered in a fragrant chili and fermented bean paste sauce. Perfect for comforting weeknight dinners.",
   "ingredients": [
     {
-      "item": "Silken or medium-firm tofu",
-      "amount": "2 blocks (about 700g)",
-      "notes": "drained and cut into 2cm cubes"
+      "item": "firm tofu",
+      "amount": "1 pound",
+      "notes": "cut into small cubes"
     },
     {
-      "item": "Neutral cooking oil",
-      "amount": "3 tbsp",
-      "notes": "such as rapeseed or vegetable oil"
+      "item": "shiitake mushrooms",
+      "amount": "1 cup",
+      "notes": "finely minced"
+    },
+    {
+      "item": "fermented black beans",
+      "amount": "1 tablespoon",
+      "notes": "rinsed and mashed"
+    },
+    {
+      "item": "doubanjiang",
+      "amount": "2 tablespoons",
+      "notes": "spicy broad bean paste"
+    },
+    {
+      "item": "soy sauce",
+      "amount": "1 tablespoon",
+      "notes": "regular"
+    },
+    {
+      "item": "vegetable broth",
+      "amount": "1 cup",
+      "notes": "low sodium"
+    },
+    {
+      "item": "garlic",
+      "amount": "3 cloves",
+      "notes": "minced"
+    },
+    {
+      "item": "ginger",
+      "amount": "1 tablespoon",
+      "notes": "minced"
+    },
+    {
+      "item": "scallions",
+      "amount": "3 stalks",
+      "notes": "chopped"
     },
     {
       "item": "Sichuan peppercorns",
-      "amount": "1.5 tbsp",
-      "notes": "whole"
+      "amount": "1 teaspoon",
+      "notes": "ground"
     },
     {
-      "item": "Doubanjiang",
-      "amount": "3 tbsp",
-      "notes": "Sichuan fermented broad bean paste"
+      "item": "cornstarch slurry",
+      "amount": "2 tablespoons",
+      "notes": "equal parts cornstarch and water"
     },
     {
-      "item": "Fermented black beans",
-      "amount": "1 tbsp",
-      "notes": "rinsed and roughly chopped"
-    },
-    {
-      "item": "Garlic",
-      "amount": "4 cloves",
-      "notes": "minced"
-    },
-    {
-      "item": "Ginger",
-      "amount": "1 inch piece",
-      "notes": "minced"
-    },
-    {
-      "item": "Chili flakes or powder",
-      "amount": "1-2 tbsp",
-      "notes": "adjust to taste"
-    },
-    {
-      "item": "Vegetable broth",
-      "amount": "1.5 cups",
-      "notes": "or water"
-    },
-    {
-      "item": "Light soy sauce",
-      "amount": "1 tbsp",
-      "notes": ""
-    },
-    {
-      "item": "Cornstarch",
-      "amount": "1.5 tbsp",
-      "notes": ""
-    },
-    {
-      "item": "Water",
-      "amount": "3 tbsp",
-      "notes": "for cornstarch slurry"
-    },
-    {
-      "item": "Scallions",
-      "amount": "2 stalks",
-      "notes": "chopped, for garnish"
-    },
-    {
-      "item": "Sesame oil",
-      "amount": "0.5 tsp",
-      "notes": "optional, for finishing"
+      "item": "cooking oil",
+      "amount": "2 tablespoons",
+      "notes": "neutral oil"
     }
   ],
   "instructions": [
     {
       "step": 1,
-      "title": "Prepare Tofu and Sichuan Peppercorns",
-      "text": "Gently drain the tofu and cut it into 2cm cubes. Bring a pot of water to a boil, add a pinch of salt, and blanch the tofu cubes for 2-3 minutes. This helps firm them up and removes any raw taste. Drain carefully and set aside. In a dry wok or pan, toast the whole Sichuan peppercorns over medium heat for 2-3 minutes until fragrant. Remove, let cool, and then grind them into a coarse powder using a mortar and pestle or a spice grinder. Set aside.",
-      "time": "10 min"
+      "title": "Prepare Tofu",
+      "text": "Bring a pot of salted water to a gentle boil. Gently add the tofu cubes and blanch for two minutes to remove the raw soybean taste, then drain carefully.",
+      "time": "5 min"
     },
     {
       "step": 2,
-      "title": "Sauté Aromatics and Pastes",
-      "text": "Heat the neutral cooking oil in a wok or large skillet over medium-high heat until shimmering. Add the doubanjiang and stir-fry for 1-2 minutes until the oil turns red and fragrant, releasing its chili oil. Be careful not to burn it. Add the chopped fermented black beans, minced garlic, and minced ginger. Stir-fry for another minute until aromatic.",
-      "time": "5 min"
+      "title": "Aromatics",
+      "text": "Heat cooking oil in a wok over medium heat. Add the minced garlic, ginger, and white parts of the scallions, stirring until fragrant.",
+      "time": "3 min"
     },
     {
       "step": 3,
-      "title": "Build the Sauce Base",
-      "text": "Stir in the chili flakes or powder into the wok, cooking for about 30 seconds until fragrant. Pour in the vegetable broth and light soy sauce. Bring the mixture to a gentle simmer, scraping any bits from the bottom of the wok. Taste the sauce and adjust seasoning if needed; it should be robust and spicy.",
-      "time": "5 min"
+      "title": "Build Sauce Base",
+      "text": "Add the spicy broad bean paste and mashed fermented black beans to the wok. Stir fry continuously until the oil turns a vibrant red color.",
+      "time": "4 min"
     },
     {
       "step": 4,
-      "title": "Add Tofu and Simmer",
-      "text": "Carefully add the blanched tofu cubes to the simmering sauce. Gently fold them in to coat without breaking the tofu. Reduce the heat to medium-low and let the tofu simmer in the sauce for about 5-7 minutes, allowing it to absorb the flavors.",
-      "time": "7 min"
+      "title": "Add Mushrooms",
+      "text": "Toss in the finely minced shiitake mushrooms to create a rich umami base, cooking for another three minutes.",
+      "time": "3 min"
     },
     {
       "step": 5,
-      "title": "Thicken the Sauce",
-      "text": "While the tofu simmers, prepare the cornstarch slurry by mixing the cornstarch with 3 tablespoons of cold water until smooth. Slowly pour the slurry into the simmering tofu, stirring gently but constantly until the sauce thickens to your desired consistency. You may not need all of the slurry. Cook for another minute to ensure the cornstarch is fully cooked out.",
-      "time": "5 min"
+      "title": "Simmer Tofu",
+      "text": "Pour in the vegetable broth and soy sauce, bringing the mixture to a gentle boil. Carefully slide in the blanched tofu cubes and simmer gently.",
+      "time": "8 min"
     },
     {
       "step": 6,
-      "title": "Finish and Serve",
-      "text": "Remove the wok from the heat. Stir in half of the ground Sichuan peppercorns. If desired, drizzle with a little sesame oil for extra aroma. Transfer the Mapo Tofu Vegetarian to a serving dish. Garnish generously with the remaining ground Sichuan peppercorns and chopped scallions. Serve immediately with steamed white rice.",
-      "time": "3 min"
+      "title": "Thicken and Serve",
+      "text": "Pour in the cornstarch slurry gradually to thicken the sauce. Garnish with ground Sichuan peppercorns and remaining chopped scallions before serving.",
+      "time": "2 min"
     }
   ],
   "nutritionTable": {
-    "calories": "380 kcal",
-    "protein": "18g",
-    "carbs": "45g",
-    "fat": "14g",
-    "fiber": "4g",
-    "sugar": "5g",
-    "sodium": "520mg",
+    "calories": "280 kcal",
+    "protein": "14g",
+    "carbs": "18g",
+    "fat": "16g",
+    "fiber": "3g",
+    "sugar": "4g",
+    "sodium": "680mg",
     "cholesterol": "0mg"
   },
   "tags": [
     "Chinese",
-    "Sichuan",
     "authentic",
     "traditional",
     "vegetarian",
     "Mapo Tofu Vegetarian",
-    "spicy",
-    "tofu"
+    "spicy"
   ],
   "tips": [
-    "Blanching the tofu in salted water before adding it to the sauce helps firm it up, prevents it from breaking easily, and allows it to absorb flavors better.",
-    "For an extra layer of flavor and aroma, toast the whole Sichuan peppercorns until fragrant before grinding them. This enhances their numbing and citrusy notes.",
-    "Adjust the amount of doubanjiang and chili flakes to control the spice level. If you prefer less heat, start with smaller quantities and taste as you go."
+    "Blanching the tofu in salted water prevents it from breaking apart easily during stir-frying.",
+    "Adjust the amount of doubanjiang and Sichuan peppercorns to suit your spice tolerance.",
+    "Serve hot over a bed of steamed white jasmine rice for the best dining experience."
   ],
-  "rating": 4.8,
-  "reviews": 312,
-  "article": "Mapo Tofu is a legendary dish from the Sichuan province of China, celebrated for its bold, complex flavors – a thrilling combination of spicy, numbing, savory, and aromatic. While traditionally made with minced meat, the vegetarian rendition, often called Mapo Tofu Vegetarian, has gained immense popularity, proving that you don't need meat to create a truly authentic and deeply satisfying Chinese culinary experience. This article will guide you through understanding, preparing, and enjoying this incredible plant-based dish.\n\n## What is Mapo Tofu Vegetarian?\n\nOriginating in Chengdu, Sichuan, the name \"Mapo Tofu\" literally translates to \"Pockmarked Old Woman's Tofu,\" attributed to its alleged creator. The dish is characterized by its signature \"mala\" flavor – a unique blend of \"ma\" (numbing, from Sichuan peppercorns) and \"la\" (spicy, from chili bean paste and chili oil). The traditional version typically features silken tofu bathed in a rich, fiery sauce with fermented broad bean paste (doubanjiang), fermented black beans (douchi), garlic, ginger, and minced beef or pork.\n\nMapo Tofu Vegetarian brilliantly reimagines this classic, swapping the meat for equally flavorful plant-based alternatives like finely chopped mushrooms, crumbled firm tofu, or even plant-based mince. The essence of the dish – its vibrant spices, tender tofu, and irresistible \"mala\" kick – remains perfectly intact, making Mapo Tofu Vegetarian a beloved choice for those seeking authentic Chinese flavors without animal products. It's not merely a substitute; it's a culinary masterpiece in its own right, showcasing the incredible depth and versatility of Chinese vegetarian cooking.\n\n## Ingredients You Need\n\nCrafting the perfect Mapo Tofu Vegetarian requires a specific set of ingredients, many of which are staples in authentic Chinese cooking. Don't be intimidated by the list; most are readily available in Asian grocery stores.\n\n*   **Tofu:** 1 block (about 14-16 oz) silken or soft tofu, cut into 3/4-inch cubes. Silken tofu provides the most authentic melt-in-your-mouth texture.\n*   **Vegetable \"Meat\":** 1 cup finely chopped shiitake mushrooms (fresh or rehydrated dried), or 1/2 cup crumbled firm tofu, or plant-based mince.\n*   **Aromatics:** 2 tablespoons finely minced fresh ginger, 3 cloves garlic finely minced, 2-3 scallions (green onions), white and green parts separated and chopped.\n*   **Oil:** 3 tablespoons neutral cooking oil (like canola or grapeseed).\n*   **Sichuan Peppercorns:** 1 tablespoon whole Sichuan peppercorns, plus 1/2 teaspoon ground Sichuan peppercorns for garnish.\n*   **Chili Bean Paste (Doubanjiang):** 2-3 tablespoons Pixian doubanjiang (essential for authentic flavor and color).\n*   **Fermented Black Beans (Douchi):** 1 tablespoon, rinsed and roughly chopped.\n*   **Chili Flakes/Dried Chilies:** 1 teaspoon Chinese chili flakes or 2-3 dried red chilies (optional, for extra heat).\n*   **Sauce Base:**\n    *   1 cup vegetable broth (or water).\n    *   1 tablespoon light soy sauce.\n    *   1 teaspoon dark soy sauce (for color).\n    *   1 teaspoon sugar.\n*   **Thickener:** 1 tablespoon cornstarch mixed with 2 tablespoons cold water (cornstarch slurry).\n*   **Finishing Touches:** 1 teaspoon chili oil (optional, for extra heat and aroma), chopped green parts of scallions.\n\n## Step-by-Step Instructions\n\nFollow these steps for a truly delicious Mapo Tofu Vegetarian:\n\n1.  **Prepare Tofu:** Gently cut the tofu into cubes. For a firmer texture and to remove any raw taste, you can blanch the tofu cubes in lightly salted boiling water for 2-3 minutes, then drain carefully. Set aside.\n2.  **Toast Sichuan Peppercorns:** Heat 1 tablespoon of cooking oil in a wok or large non-stick pan over medium heat. Add the whole Sichuan peppercorns and toast for 1-2 minutes until fragrant. Be careful not to burn them. You can either remove the peppercorns (for flavor without texture) or leave them in.\n3.  **Sauté Aromatics and Paste:** Add the remaining 2 tablespoons of oil to the pan. Add the white parts of the chopped scallions, minced ginger, and minced garlic. Sauté for 30 seconds until fragrant. Stir in the doubanjiang, douchi, and chili flakes (if using). Cook for 1-2 minutes, stirring constantly, until the oil turns a rich red color and the paste is very fragrant.\n4.  **Cook Vegetarian \"Meat\":** Add your chosen vegetarian \"meat\" substitute (chopped mushrooms, crumbled tofu, or plant-based mince) to the pan. Cook for 3-5 minutes, stirring occasionally, until it's slightly browned and cooked through.\n5.  **Build the Sauce:** Pour in the vegetable broth, light soy sauce, dark soy sauce, and sugar. Bring the mixture to a gentle simmer.\n6.  **Add Tofu:** Carefully add the blanched tofu cubes to the simmering sauce. Gently stir or swirl the pan to coat the tofu without breaking it. Simmer for 3-5 minutes, allowing the tofu to absorb the flavors.\n7.  **Thicken the Sauce:** Give the cornstarch slurry a quick stir and gradually add it to the simmering sauce, stirring gently as you pour. Continue to stir until the sauce thickens to your desired consistency.\n8.  **Finish and Serve:** Remove from heat. Drizzle with chili oil (if using) and sprinkle with the remaining ground Sichuan peppercorns and green parts of the scallions. Serve immediately.\n\n## Pro Tips for the Best Results\n\nAchieving the perfect Mapo Tofu Vegetarian involves more than just following a recipe; it's about understanding the nuances of the ingredients and techniques.\n\n*   **Quality of Doubanjiang:** This is the heart of Mapo Tofu. Invest in a good quality Pixian doubanjiang (fermented broad bean paste with chili). Its deep umami, spice, and fermented notes are irreplaceable. It should be reddish-brown and chunky.\n*   **Sichuan Peppercorns are Key:** Don't skip these! Toasting them fresh brings out their potent citrusy aroma and signature numbing sensation. Grind them just before using for maximum impact. You can use a spice grinder or a mortar and pestle.\n*   **Handle Tofu Gently:** Silken tofu is delicate. Use a wide, shallow spoon or spatula to gently fold it into the sauce to prevent it from breaking apart. Blanching helps it hold its shape slightly better and removes any \"beany\" aftertaste.\n*   **Adjust Spice and Numbing Levels:** Taste as you go. You can increase or decrease the amount of doubanjiang, chili flakes, and Sichuan peppercorns to suit your preference. Remember, Mapo Tofu is meant to be bold.\n*   **Don't Rush the Aromatics:** Allow the ginger, garlic, and especially the doubanjiang to cook slowly until very fragrant and the oil turns red. This step builds the foundational flavor of the sauce.\n*   **Use a Wok if Possible:** A wok's high sides and even heat distribution are ideal for stir-frying and simmering, allowing for quicker cooking and better flavor development.\n\n## Serving Suggestions\n\nMapo Tofu Vegetarian is a rich and flavorful dish that truly shines when paired with simple accompaniments that allow its complex flavors to be the star.\n\n*   **Steamed Jasmine Rice:** This is the quintessential pairing. The fluffy, slightly sticky rice perfectly soaks up the spicy, numbing, and savory sauce, providing a comforting contrast to the intense flavors of the Mapo Tofu Vegetarian.\n*   **Plain Congee:** For a lighter, more soothing meal, serve Mapo Tofu Vegetarian alongside a bowl of plain rice congee. The mildness of the congee beautifully balances the dish's boldness.\n*   **Simple Green Vegetables:** A side of blanched or lightly stir-fried green vegetables, such as bok choy, gai lan (Chinese broccoli), or spinach, offers a refreshing crunch and helps cleanse the palate. Dress them simply with a drizzle of soy sauce or sesame oil.\n*   **As Part of a Larger Meal:** Mapo Tofu Vegetarian can also be a highlight of a multi-dish Chinese meal, providing a vibrant, spicy element alongside milder dishes.\n\n## Variations and Substitutions\n\nOne of the joys of cooking Mapo Tofu Vegetarian is its adaptability. Feel free to experiment with these variations to suit your taste and pantry.\n\n*   **Tofu Type:** While silken tofu is traditional, you can use medium or firm tofu for a chewier texture. Cut it into cubes and pan-fry or deep-fry it until golden before adding to the sauce for extra texture and a \"skin\" that absorbs sauce well.\n*   **Vegetarian \"Meat\" Options:** Beyond mushrooms and crumbled tofu, consider rehydrated soy curls, textured vegetable protein (TVP), or even finely diced eggplant for a different texture and flavor profile.\n*   **Vegetable Additions:** For a more vegetable-rich dish, you can add other quick-cooking vegetables like diced bell peppers, bamboo shoots, or snow peas alongside the tofu. Add them during the simmering stage, ensuring they cook through but retain some crispness.\n*   **Spice Level:** To increase the heat, add more fresh chilies (like bird's eye chilies) or a stronger chili oil. For less heat, reduce the amount of doubanjiang and omit the chili flakes and chili oil.\n*   **Gluten-Free:** Ensure your doubanjiang is gluten-free (some contain wheat flour), and substitute regular soy sauce with tamari.\n*   **Nut-Free:** Mapo Tofu Vegetarian is naturally nut-free, making it a safe choice for those with nut allergies.\n\nMapo Tofu Vegetarian is a magnificent dish that truly captures the spirit of Sichuan cuisine. Its harmonious blend of heat, numbness, and savory goodness makes it an unforgettable culinary adventure. Whether you're a seasoned chef or a home cook, venturing into the world of Mapo Tofu Vegetarian promises a rewarding and incredibly delicious experience.",
+  "rating": 4.9,
+  "reviews": 415,
+  "article": "Craving something bold, spicy, and deeply comforting for dinner tonight? Look no further than the iconic flavors of Sichuan cuisine, reimagined for plant-based eaters. Mapo Tofu Vegetarian is a sensational dish that proves you do not need meat to create a meal bursting with rich, complex flavors. Traditionally made with minced beef or pork, this vegetarian adaptation loses none of the signature punch, fiery heat, and tongue-tingling numbness that has made the original version famous worldwide. Whether you are a dedicated vegan, a vegetarian, or simply looking to incorporate more meatless meals into your weekly routine, this recipe is guaranteed to become a household favorite. \n\n## What is Mapo Tofu Vegetarian?\n\nOriginating in the Sichuan province of China, Mapo Tofu has a legendary history dating back to the Qing dynasty. The name roughly translates to \"pockmarked grandma's bean curd,\" named after the elderly woman who reportedly invented it. The classic dish relies on a heavy-hitting combination of chili bean paste, fermented black beans, and Sichuan peppercorns to build its signature flavor profile. \n\nWhen making **Mapo Tofu Vegetarian**, the traditional meat is replaced with plant-based alternatives that absorb the glossy, fiery sauce just as effectively. Finely chopped shiitake mushrooms, textured vegetable protein, or even finely crumbled firm tofu can step in to provide that essential meaty texture. The result is a vibrant, deeply savory dish where silky cubes of bean curd float in a crimson sea of chili oil and aromatic spices. It is a masterclass in how Sichuan cooking balances heat, aroma, and texture.\n\n## Ingredients You Need\n\nTo recreate this authentic yet cruelty-free feast at home, you will need a trip to your local Asian supermarket or a well-stocked grocery store. Here is your shopping list for the ultimate **Mapo Tofu Vegetarian** experience:\n\nThe Star of the Show:\n- 1 block of medium or firm silken tofu (avoid extra-firm, as traditional mapo tofu requires a soft, melt-in-your-mouth texture).\n- 1 cup of finely diced fresh shiitake mushrooms or finely minced walnuts (to mimic the savory bite of meat).\n\nThe Flavor Foundation:\n- 2 tablespoons Doubanjiang (Sichuan fermented broad bean chili paste)—this is the non-negotiable heart of the dish.\n- 1 tablespoon Douchi (fermented black beans), rinsed and lightly mashed.\n- 1 tablespoon garlic, finely minced.\n- 1 tablespoon ginger, finely minced.\n- 2 scallions (green onions), finely chopped, separating the white and green parts.\n\nThe Sauce and Spices:\n- 1 cup vegetable broth or water.\n- 1 tablespoon light soy sauce.\n- 1 teaspoon sugar (to balance the salt and heat).\n- 1 teaspoon Sichuan peppercorns (toasted and ground into a powder).\n- 1 tablespoon cornstarch mixed with 2 tablespoons cold water (slurry).\n- Chili oil, to taste.\n- 2 tablespoons neutral cooking oil.\n\n## Step-by-Step Instructions\n\nCooking this dish is fast and furious, so having your ingredients prepped and ready next to the stove (a technique known as mise en place) is essential. \n\nStep 1: Prep the Tofu\nCut your block of tofu into gentle, bite-sized cubes (about 3/4-inch). Bring a pot of salted water to a gentle boil, carefully drop in the tofu cubes, and blanch them for 2 minutes. This removes any raw soybean taste and helps the tofu hold its shape when stirred. Drain gently and set aside.\n\nStep 2: Build the Aromatics\nHeat your wok or a large skillet over medium-high heat. Add the neutral cooking oil. Once hot, toss in the minced shiitake mushrooms and cook for 2 to 3 minutes until browned and fragrant. Add the minced garlic, ginger, and the white parts of the scallions. Stir-fry for about 30 seconds until the kitchen smells incredible, taking care not to burn the garlic.\n\nStep 3: Fry the Paste\nTurn the heat down to medium-low. Add the Doubanjiang and mashed fermented black beans to the wok. Stir continuously for 1 to 2 minutes. You will notice the oil turning a gorgeous, vibrant red as the chili paste releases its natural pigments and flavors.\n\nStep 4: Simmer\nPour in the vegetable broth, soy sauce, and sugar. Bring the mixture to a gentle simmer. Carefully slide your blanched tofu cubes into the bubbling sauce. Spoon the sauce gently over the tofu so it penetrates the bean curd. Let it simmer for 3 to 5 minutes to allow the flavors to marry.\n\nStep 5: Thicken and Finish\nPour in the cornstarch slurry, stirring gently in a circular motion so you do not break the delicate tofu cubes. Cook for another minute until the sauce glosses up and thickens into a rich, clinging gravy. Remove from heat, drizzle with a little chili oil, and garnish with the remaining green scallions and the freshly ground Sichuan peppercorns. Serve your homemade **Mapo Tofu Vegetarian** immediately while it is piping hot.\n\n## Pro Tips for the Best Results\n\nAchieving restaurant-quality results at home comes down to a few expert techniques. First, do not skip the blanching step. Boiling the tofu in salted water firms up the outer edges while keeping the inside pillowy and tender, and it prevents the tofu from releasing too much water into your sauce. \n\nSecond, respect the Doubanjiang. This fermented bean paste is quite salty, so hold off on adding extra salt until the very end, when you can taste the finished sauce. \n\nThird, invest in genuine Sichuan peppercorns. Regular black peppercorns will provide heat, but they lack the unique citrusy aroma and tongue-tingling sensation (known as *málà*) that makes Sichuan food so addictive. Toasting the peppercorns in a dry pan before grinding them will elevate the aroma tenfold. Finally, keep your movements in the wok gentle. Use a spatula to push ingredients around rather than scraping aggressively, preserving the pristine shape of your tofu cubes.\n\n## Serving Suggestions\n\nBecause the flavor profile of **Mapo Tofu Vegetarian** is intensely savory, spicy, and rich, it cries out for a neutral companion to balance the palate. \n\nThe absolute classic pairing is a steaming, fluffy bowl of plain white jasmine rice. The rice acts as a brilliant canvas, soaking up every last drop of the glossy, fiery sauce. If you want to up the nutritional ante, serve it over brown rice, quinoa, or cauliflower rice. \n\nTo round out your meal and create a traditional Chinese dining experience, pair your mapo tofu with a refreshing, cooling side dish. Smashed cucumber salad dressed in rice vinegar, sesame oil, and a touch of garlic offers a crisp, tangy contrast to the heavy heat of the main event. You can also serve steamed bok choy or gai lan (Chinese broccoli) with a drizzle of vegetarian oyster sauce on the side. \n\n## Variations and Substitutions\n\nOne of the greatest joys of cooking is making a recipe your own. While the core components of **Mapo Tofu Vegetarian** are rooted in tradition, there is plenty of room for creative tweaks based on your pantry and preferences.\n\nIf you cannot find authentic Sichuan Doubanjiang, you can substitute it with Korean gochujang or a thick chili garlic sauce, though keep in mind the flavor profile will shift slightly away from traditional Chinese notes. \n\nTo add extra protein and varied texture, feel free to toss in cubed firm tofu puffs, edamame, or finely chopped water chestnuts for a pleasant crunch. If you prefer a less spicy dish, reduce the amount of chili paste and chili oil, and lean more heavily on the fermented black beans for deep, umami-rich flavor. Conversely, if you love heat, throw in a handful of finely sliced fresh bird's eye chilies right at the end of cooking. \n\nHowever you choose to adapt it, this comforting, fiery plant-based dish is sure to impress your family and friends. Gather your ingredients, fire up the wok, and enjoy a bowl of pure Sichuan comfort tonight!",
   "jsonLdSchema": {
     "@context": "https://schema.org",
     "@type": "Recipe",
     "name": "Mapo Tofu Vegetarian",
     "description": "Learn how to make authentic Mapo Tofu Vegetarian. This easy Chinese recipe includes step-by-step instructions, tips, and serving ideas.",
     "image": [
-      "https://images.unsplash.com/photo-1788537330018-5bdc6ae1ff4c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBNYXBvJTIwVG9mdSUyMFZlZ2V0YXJpYW4lMjBDaGluZXNlJTIwZm9vZCUyMHBob3RvZ3JhcGh5fGVufDB8MHx8fDE3OTE3MDU2MzN8MA&ixlib=rb-4.1.0&q=85",
-      "https://images.unsplash.com/photo-1773196275043-8d6e367b0bca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxhdXRoZW50aWMlMjBNYXBvJTIwVG9mdSUyMFZlZ2V0YXJpYW4lMjBDaGluZXNlJTIwZm9vZCUyMHBob3RvZ3JhcGh5fGVufDB8MHx8fDE3OTE3MDU2MzN8MA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1788537330018-5bdc6ae1ff4c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBNYXBvJTIwVG9mdSUyMFZlZ2V0YXJpYW4lMjBDaGluZXNlJTIwZm9vZCUyMHBob3RvZ3JhcGh5fGVufDB8MHx8fDE3OTg0OTUyMzJ8MA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1773196275043-8d6e367b0bca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxhdXRoZW50aWMlMjBNYXBvJTIwVG9mdSUyMFZlZ2V0YXJpYW4lMjBDaGluZXNlJTIwZm9vZCUyMHBob3RvZ3JhcGh5fGVufDB8MHx8fDE3OTg0OTUyMzJ8MA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "author": {
       "@type": "Organization",
       "name": "FoodHive World"
     },
-    "datePublished": "2026-10-11T08:01:29.527Z",
+    "datePublished": "2026-12-28T22:00:50.104Z",
     "prepTime": "PT20M",
     "cookTime": "PT35M",
     "totalTime": "PT55M",
@@ -220,56 +208,54 @@
     },
     "nutrition": {
       "@type": "NutritionInformation",
-      "calories": "380 kcal"
+      "calories": "280 kcal"
     },
     "recipeIngredient": [
-      "2 blocks (about 700g) Silken or medium-firm tofu",
-      "3 tbsp Neutral cooking oil",
-      "1.5 tbsp Sichuan peppercorns",
-      "3 tbsp Doubanjiang",
-      "1 tbsp Fermented black beans",
-      "4 cloves Garlic",
-      "1 inch piece Ginger",
-      "1-2 tbsp Chili flakes or powder",
-      "1.5 cups Vegetable broth",
-      "1 tbsp Light soy sauce",
-      "1.5 tbsp Cornstarch",
-      "3 tbsp Water",
-      "2 stalks Scallions",
-      "0.5 tsp Sesame oil"
+      "1 pound firm tofu",
+      "1 cup shiitake mushrooms",
+      "1 tablespoon fermented black beans",
+      "2 tablespoons doubanjiang",
+      "1 tablespoon soy sauce",
+      "1 cup vegetable broth",
+      "3 cloves garlic",
+      "1 tablespoon ginger",
+      "3 stalks scallions",
+      "1 teaspoon Sichuan peppercorns",
+      "2 tablespoons cornstarch slurry",
+      "2 tablespoons cooking oil"
     ],
     "recipeInstructions": [
       {
         "@type": "HowToStep",
-        "name": "Prepare Tofu and Sichuan Peppercorns",
-        "text": "Gently drain the tofu and cut it into 2cm cubes. Bring a pot of water to a boil, add a pinch of salt, and blanch the tofu cubes for 2-3 minutes. This helps firm them up and removes any raw taste. Drain carefully and set aside. In a dry wok or pan, toast the whole Sichuan peppercorns over medium heat for 2-3 minutes until fragrant. Remove, let cool, and then grind them into a coarse powder using a mortar and pestle or a spice grinder. Set aside."
+        "name": "Prepare Tofu",
+        "text": "Bring a pot of salted water to a gentle boil. Gently add the tofu cubes and blanch for two minutes to remove the raw soybean taste, then drain carefully."
       },
       {
         "@type": "HowToStep",
-        "name": "Sauté Aromatics and Pastes",
-        "text": "Heat the neutral cooking oil in a wok or large skillet over medium-high heat until shimmering. Add the doubanjiang and stir-fry for 1-2 minutes until the oil turns red and fragrant, releasing its chili oil. Be careful not to burn it. Add the chopped fermented black beans, minced garlic, and minced ginger. Stir-fry for another minute until aromatic."
+        "name": "Aromatics",
+        "text": "Heat cooking oil in a wok over medium heat. Add the minced garlic, ginger, and white parts of the scallions, stirring until fragrant."
       },
       {
         "@type": "HowToStep",
-        "name": "Build the Sauce Base",
-        "text": "Stir in the chili flakes or powder into the wok, cooking for about 30 seconds until fragrant. Pour in the vegetable broth and light soy sauce. Bring the mixture to a gentle simmer, scraping any bits from the bottom of the wok. Taste the sauce and adjust seasoning if needed; it should be robust and spicy."
+        "name": "Build Sauce Base",
+        "text": "Add the spicy broad bean paste and mashed fermented black beans to the wok. Stir fry continuously until the oil turns a vibrant red color."
       },
       {
         "@type": "HowToStep",
-        "name": "Add Tofu and Simmer",
-        "text": "Carefully add the blanched tofu cubes to the simmering sauce. Gently fold them in to coat without breaking the tofu. Reduce the heat to medium-low and let the tofu simmer in the sauce for about 5-7 minutes, allowing it to absorb the flavors."
+        "name": "Add Mushrooms",
+        "text": "Toss in the finely minced shiitake mushrooms to create a rich umami base, cooking for another three minutes."
       },
       {
         "@type": "HowToStep",
-        "name": "Thicken the Sauce",
-        "text": "While the tofu simmers, prepare the cornstarch slurry by mixing the cornstarch with 3 tablespoons of cold water until smooth. Slowly pour the slurry into the simmering tofu, stirring gently but constantly until the sauce thickens to your desired consistency. You may not need all of the slurry. Cook for another minute to ensure the cornstarch is fully cooked out."
+        "name": "Simmer Tofu",
+        "text": "Pour in the vegetable broth and soy sauce, bringing the mixture to a gentle boil. Carefully slide in the blanched tofu cubes and simmer gently."
       },
       {
         "@type": "HowToStep",
-        "name": "Finish and Serve",
-        "text": "Remove the wok from the heat. Stir in half of the ground Sichuan peppercorns. If desired, drizzle with a little sesame oil for extra aroma. Transfer the Mapo Tofu Vegetarian to a serving dish. Garnish generously with the remaining ground Sichuan peppercorns and chopped scallions. Serve immediately with steamed white rice."
+        "name": "Thicken and Serve",
+        "text": "Pour in the cornstarch slurry gradually to thicken the sauce. Garnish with ground Sichuan peppercorns and remaining chopped scallions before serving."
       }
     ]
   },
-  "publishedAt": "2026-10-11T08:01:29.527Z"
+  "publishedAt": "2026-12-28T22:00:50.104Z"
 }
