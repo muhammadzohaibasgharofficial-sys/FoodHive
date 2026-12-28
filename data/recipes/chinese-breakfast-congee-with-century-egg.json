@@ -51,9 +51,9 @@
   "servings": 4,
   "difficulty": "Medium",
   "cuisine": "Chinese",
-  "image1": "https://images.unsplash.com/photo-1707013533606-62919aa3aa29?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxDb25nZWUlMjB3aXRoJTIwQ2VudHVyeSUyMENoaW5lc2UlMjBkaXNoJTIwdHJhZGl0aW9uYWx8ZW58MHwwfHx8MTc5NzQ1MTI0NXww&ixlib=rb-4.1.0&q=85",
-  "image2": "https://images.unsplash.com/photo-1622643944007-450264a5f9a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxDb25nZWUlMjB3aXRoJTIwQ2VudHVyeSUyMENoaW5lc2UlMjBkaXNoJTIwdHJhZGl0aW9uYWx8ZW58MHwwfHx8MTc5NzQ1MTI0NXww&ixlib=rb-4.1.0&q=80&w=1080",
-  "description": "Congee with Century Egg is a quintessential Chinese comfort food featuring silky smooth rice porridge paired with cured century eggs and lean pork. As a professional chef, I love how this warm, nourishing dish offers a deeply satisfying contrast of rich, earthy flavors and comforting textures that start the morning right.",
+  "image1": "https://images.unsplash.com/photo-1707013533606-62919aa3aa29?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxDb25nZWUlMjB3aXRoJTIwQ2VudHVyeSUyMENoaW5lc2UlMjBkaXNoJTIwdHJhZGl0aW9uYWx8ZW58MHwwfHx8MTc5ODQ4MjYwN3ww&ixlib=rb-4.1.0&q=85",
+  "image2": "https://images.unsplash.com/photo-1622643944007-450264a5f9a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxDb25nZWUlMjB3aXRoJTIwQ2VudHVyeSUyMENoaW5lc2UlMjBkaXNoJTIwdHJhZGl0aW9uYWx8ZW58MHwwfHx8MTc5ODQ4MjYwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+  "description": "Congee with Century Egg is a quintessential Chinese comfort food featuring silky smooth rice porridge paired with cured duck eggs and savory lean pork. As a professional chef, I love how the creamy texture of the congee balances the rich, unique flavor of the century eggs. It is the ultimate heartwarming breakfast to start your morning right.",
   "ingredients": [
     {
       "item": "Jasmine rice",
@@ -63,7 +63,7 @@
     {
       "item": "Water or chicken stock",
       "amount": "8 cups",
-      "notes": "hot"
+      "notes": "divided"
     },
     {
       "item": "Century eggs",
@@ -71,19 +71,14 @@
       "notes": "peeled and diced"
     },
     {
-      "item": "Lean pork",
+      "item": "Lean pork loin",
       "amount": "200g",
-      "notes": "julienned and marinated"
+      "notes": "minced or sliced thin"
     },
     {
       "item": "Fresh ginger",
       "amount": "1 inch",
       "notes": "julienned"
-    },
-    {
-      "item": "Green onions",
-      "amount": "3 stalks",
-      "notes": "finely chopped"
     },
     {
       "item": "Salt",
@@ -94,44 +89,54 @@
       "item": "White pepper",
       "amount": "1/2 tsp",
       "notes": "ground"
+    },
+    {
+      "item": "Green onions",
+      "amount": "3 stalks",
+      "notes": "chopped for garnish"
+    },
+    {
+      "item": "Sesame oil",
+      "amount": "1 tsp",
+      "notes": "for finishing"
     }
   ],
   "instructions": [
     {
       "step": 1,
-      "title": "Prepare Rice",
-      "text": "Rinse the jasmine rice thoroughly and mix with a few drops of oil and a pinch of salt to help break down the grains during cooking.",
-      "time": "5 min"
+      "title": "Prepare the Rice",
+      "text": "Wash the jasmine rice thoroughly in cold water and drain. Mix the drained rice with a few drops of vegetable oil and a pinch of salt, letting it rest for 15 minutes to help break down the grains during cooking.",
+      "time": "15 min"
     },
     {
       "step": 2,
-      "title": "Boil Liquid",
-      "text": "Bring water or chicken stock to a rolling boil in a heavy-bottomed pot over high heat.",
+      "title": "Boil the Base",
+      "text": "In a large pot, bring six cups of water or chicken stock to a rolling boil over high heat. Add the prepared rice and stir continuously for five minutes to prevent the grains from sticking to the bottom of the pot.",
       "time": "5 min"
     },
     {
       "step": 3,
-      "title": "Simmer Congee",
-      "text": "Add the prepared rice to the boiling water, reduce heat to low, and let it simmer partially covered, stirring occasionally to prevent sticking.",
+      "title": "Simmer the Congee",
+      "text": "Lower the heat to medium-low, partially cover the pot with a lid, and let the mixture simmer gently for about 30 minutes. Stir occasionally until the rice grains completely burst open and create a thick, velvety porridge consistency.",
       "time": "30 min"
     },
     {
       "step": 4,
-      "title": "Marinate Pork",
-      "text": "While the rice breaks down into a creamy porridge, marinate the julienned pork with a dash of soy sauce, white pepper, and cornstarch.",
+      "title": "Marinate and Cook Pork",
+      "text": "While the congee simmers, season the minced pork with a dash of white pepper and light soy sauce. Add the pork and half of the julienned ginger into the bubbling congee, stirring well to ensure the meat cooks evenly.",
       "time": "5 min"
     },
     {
       "step": 5,
-      "title": "Add Pork and Ginger",
-      "text": "Stir the marinated pork and julienned ginger into the simmering congee, cooking until the pork is tender and fully cooked through.",
-      "time": "5 min"
+      "title": "Add Century Eggs",
+      "text": "Dice the peeled century eggs into bite-sized pieces. Gently fold half of the diced century eggs into the hot congee, allowing them to warm through and infuse their rich, savory flavor into the rice porridge.",
+      "time": "3 min"
     },
     {
       "step": 6,
-      "title": "Incorporate Century Egg",
-      "text": "Gently fold in half of the diced century eggs and season with salt and white pepper. Garnish with remaining century eggs and green onions before serving.",
-      "time": "5 min"
+      "title": "Garnish and Serve",
+      "text": "Ladle the hot congee into serving bowls. Top each bowl with the remaining century egg pieces, fresh ginger, chopped green onions, a drizzle of sesame oil, and a dash of white pepper before serving.",
+      "time": "2 min"
     }
   ],
   "nutritionTable": {
@@ -149,31 +154,30 @@
     "authentic",
     "traditional",
     "breakfast",
-    "Congee with Century Egg",
-    "porridge"
+    "Congee with Century Egg"
   ],
   "tips": [
-    "Coating the rinsed rice with a small amount of oil before boiling accelerates the breakdown of starches for that signature velvety congee texture.",
-    "Add half of the century eggs into the congee late in the cooking process so they retain their unique texture while infusing flavor.",
-    "Serve piping hot with Chinese fried dough crullers for the ultimate traditional breakfast experience."
+    "Coating the rinsed rice with a little oil before boiling accelerates the breakdown of starches for that signature smooth congee texture.",
+    "If you prefer a thinner consistency, add an extra cup of warm water or chicken stock near the end of the cooking time.",
+    "Store leftover congee in an airtight container in the refrigerator for up to three days and reheat with a splash of water."
   ],
   "rating": 4.8,
   "reviews": 312,
-  "article": "Start",
+  "article": "Start your day the traditional Cantonese way with a bowl of warm, comforting Congee with Century Egg. If you have ever traveled to Southern China or visited a bustling dim sum parlor in Hong Kong, you have likely encountered this breakfast staple. Also known as \"Pidan Zhou,\" this dish is the ultimate Chinese comfort food. It transforms simple, humble rice into a velvety, savory porridge that warms you from the inside out. \n\nWhether you are looking to recreate fond travel memories or searching for a nourishing, easy-to-digest morning meal, mastering this classic recipe is a rewarding culinary adventure. Here is everything you need to know to make the ultimate bowl at home.\n\n## What is Congee with Century Egg?\n\nAt its core, congee is a slow-cooked rice porridge. Unlike Western oatmeal, which is thick and heavy, properly made congee has a smooth, creamy texture where the rice grains practically melt into the broth. \n\nWhen you add century eggs—also known as preserved eggs, thousand-year-old eggs, or pidan—the dish reaches a whole new level of flavor. Century eggs are traditionally duck, chicken, or quail eggs preserved in a mixture of clay, ash, salt, quicklime, and rice hulls for several weeks or months. The process turns the egg white into a translucent, dark brown jelly and the yolk into a creamy, dark green paste with a rich, earthy, and slightly cheesy aroma. \n\nPaired with tender marinated pork, **Congee with Century Egg** offers a complex balance of savory, earthy, and umami flavors that soothe the stomach and energize the body.\n\n## Ingredients You Need\n\nMaking authentic **Congee with Century Egg** requires just a few pantry staples and fresh ingredients. The secret lies in using quality components that work harmoniously together.\n\nFor the Rice Base:\n- 1 cup Jasmine rice or short-grain white rice (rinsed and drained)\n- 8 to 10 cups water or low-sodium chicken broth\n- 1 small piece of fresh ginger, peeled and sliced into thin matchsticks\n- 1 tablespoon vegetable oil or sesame oil\n- Salt and white pepper to taste\n\nFor the Protein and Add-ins:\n- 1/2 lb pork tenderloin or pork shoulder, cut into thin strips\n- 1 tablespoon soy sauce\n- 1 teaspoon Shaoxing rice wine\n- 1/2 teaspoon cornstarch\n- 2 to 3 century eggs, shelled and diced\n\nFor the Garnish:\n- 3 stalks of fresh green onions (scallions), thinly sliced\n- A small handful of fresh cilantro, chopped\n- Chinese fried bread sticks (youtiao), cut into bite-sized pieces (optional, but highly recommended)\n- A drizzle of toasted sesame oil or white pepper\n\n## Step-by-Step Instructions\n\nWhile it takes time to cook, making **Congee with Century Egg** is surprisingly hands-off. Follow these steps for restaurant-quality results.\n\nStep 1: Prep and Marinate the Pork\nIn a small bowl, combine the sliced pork with soy sauce, Shaoxing rice wine, and cornstarch. Mix well and let it marinate for about 15 to 20 minutes while you prepare the rice.\n\nStep 2: Crack the Rice Trick\nTake your rinsed and drained rice and place it in a bowl. Toss it with 1 tablespoon of oil and a pinch of salt. Let it sit for 15 to 30 minutes. This coating helps the rice grains break down faster during cooking, giving you that signature velvety texture.\n\nStep 3: Simmer the Porridge\nIn a large, heavy-bottomed pot or Dutch oven, bring 8 cups of water or chicken broth to a boil. Add the oiled rice and the ginger slices. Stir well to prevent the rice from sticking to the bottom. Once boiling, reduce the heat to low, cover the pot with the lid slightly ajar, and let it simmer for about 45 to 60 minutes. Stir occasionally.\n\nStep 4: Add the Pork\nAs the rice breaks down and the congee thickens, add the marinated pork strips. Break them up with a spoon so they don't clump together. Simmer for another 5 to 10 minutes until the pork is cooked through and tender.\n\nStep 5: Incorporate the Century Eggs\nChop your peeled century eggs into bite-sized cubes. Add about two-thirds of the diced eggs into the hot congee, stirring gently. The heat will warm through the eggs while releasing their rich, savory flavors into the porridge. Save the remaining eggs for garnish.\n\nStep 6: Season and Serve\nTaste your **Congee with Century Egg** and season with salt and white pepper as needed. Ladle the hot porridge into bowls, top with the remaining century egg pieces, fresh scallions, cilantro, a drizzle of sesame oil, and crunchy youtiao.\n\n## Pro Tips for the Best Results\n\nAchieving the perfect bowl of **Congee with Century Egg** is all about technique. Keep these expert tips in mind:\n\n- Don't Skip the Oil Treatment: Coating the raw rice in oil before boiling creates micro-fractures in the grains as they hit the boiling water, drastically speeding up the cooking time and ensuring a smooth texture.\n- Adjust the Consistency: Congee naturally thickens as it sits. If your porridge becomes too thick, simply stir in a splash of boiling water or hot chicken broth until you reach your desired consistency.\n- Watch the Heat: Rice has a tendency to stick and burn at the bottom of the pot. Stir your congee every 5 to 10 minutes, especially during the last 20 minutes of cooking.\n\n## Serving Suggestions\n\nIn Chinese culture, breakfast is rarely eaten alone. To round out your meal, serve your bowl alongside other traditional Chinese breakfast items. Crispy Chinese crullers (youtiao) are a must for dipping into the warm porridge. You can also pair it with savory pan-fried radish cakes, steamed pork buns, or a plate of blanched Chinese broccoli drizzled with oyster sauce.\n\n## Variations and Substitutions\n\nFeel free to customize your recipe based on what you have in your kitchen. If you do not eat pork, you can easily substitute it with sliced chicken breast, shredded turkey, or even fresh white fish fillets. For a vegetarian version, omit the meat entirely, use rich vegetable broth, and load the congee up with shiitake mushrooms and fried tofu skin. \n\nIf you are new to century eggs, you can start by using just one egg to test your palate, gradually working your way up to two or three as you grow to love their unique, savory depth. \n\nEmbrace the tradition, turn on your stove, and enjoy a steaming bowl of this timeless Chinese classic today.",
   "jsonLdSchema": {
     "@context": "https://schema.org",
     "@type": "Recipe",
     "name": "Congee with Century Egg",
     "description": "Learn how to make authentic Congee with Century Egg. This easy Chinese recipe includes step-by-step instructions, tips, and serving ideas.",
     "image": [
-      "https://images.unsplash.com/photo-1707013533606-62919aa3aa29?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxDb25nZWUlMjB3aXRoJTIwQ2VudHVyeSUyMENoaW5lc2UlMjBkaXNoJTIwdHJhZGl0aW9uYWx8ZW58MHwwfHx8MTc5NzQ1MTI0NXww&ixlib=rb-4.1.0&q=85",
-      "https://images.unsplash.com/photo-1622643944007-450264a5f9a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxDb25nZWUlMjB3aXRoJTIwQ2VudHVyeSUyMENoaW5lc2UlMjBkaXNoJTIwdHJhZGl0aW9uYWx8ZW58MHwwfHx8MTc5NzQ1MTI0NXww&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1707013533606-62919aa3aa29?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxDb25nZWUlMjB3aXRoJTIwQ2VudHVyeSUyMENoaW5lc2UlMjBkaXNoJTIwdHJhZGl0aW9uYWx8ZW58MHwwfHx8MTc5ODQ4MjYwN3ww&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1622643944007-450264a5f9a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxDb25nZWUlMjB3aXRoJTIwQ2VudHVyeSUyMENoaW5lc2UlMjBkaXNoJTIwdHJhZGl0aW9uYWx8ZW58MHwwfHx8MTc5ODQ4MjYwN3ww&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "author": {
       "@type": "Organization",
       "name": "FoodHive World"
     },
-    "datePublished": "2026-12-16T20:01:03.075Z",
+    "datePublished": "2026-12-28T18:30:23.432Z",
     "prepTime": "PT20M",
     "cookTime": "PT35M",
     "totalTime": "PT55M",
@@ -194,44 +198,45 @@
       "1 cup Jasmine rice",
       "8 cups Water or chicken stock",
       "2 Century eggs",
-      "200g Lean pork",
+      "200g Lean pork loin",
       "1 inch Fresh ginger",
-      "3 stalks Green onions",
       "1 tsp Salt",
-      "1/2 tsp White pepper"
+      "1/2 tsp White pepper",
+      "3 stalks Green onions",
+      "1 tsp Sesame oil"
     ],
     "recipeInstructions": [
       {
         "@type": "HowToStep",
-        "name": "Prepare Rice",
-        "text": "Rinse the jasmine rice thoroughly and mix with a few drops of oil and a pinch of salt to help break down the grains during cooking."
+        "name": "Prepare the Rice",
+        "text": "Wash the jasmine rice thoroughly in cold water and drain. Mix the drained rice with a few drops of vegetable oil and a pinch of salt, letting it rest for 15 minutes to help break down the grains during cooking."
       },
       {
         "@type": "HowToStep",
-        "name": "Boil Liquid",
-        "text": "Bring water or chicken stock to a rolling boil in a heavy-bottomed pot over high heat."
+        "name": "Boil the Base",
+        "text": "In a large pot, bring six cups of water or chicken stock to a rolling boil over high heat. Add the prepared rice and stir continuously for five minutes to prevent the grains from sticking to the bottom of the pot."
       },
       {
         "@type": "HowToStep",
-        "name": "Simmer Congee",
-        "text": "Add the prepared rice to the boiling water, reduce heat to low, and let it simmer partially covered, stirring occasionally to prevent sticking."
+        "name": "Simmer the Congee",
+        "text": "Lower the heat to medium-low, partially cover the pot with a lid, and let the mixture simmer gently for about 30 minutes. Stir occasionally until the rice grains completely burst open and create a thick, velvety porridge consistency."
       },
       {
         "@type": "HowToStep",
-        "name": "Marinate Pork",
-        "text": "While the rice breaks down into a creamy porridge, marinate the julienned pork with a dash of soy sauce, white pepper, and cornstarch."
+        "name": "Marinate and Cook Pork",
+        "text": "While the congee simmers, season the minced pork with a dash of white pepper and light soy sauce. Add the pork and half of the julienned ginger into the bubbling congee, stirring well to ensure the meat cooks evenly."
       },
       {
         "@type": "HowToStep",
-        "name": "Add Pork and Ginger",
-        "text": "Stir the marinated pork and julienned ginger into the simmering congee, cooking until the pork is tender and fully cooked through."
+        "name": "Add Century Eggs",
+        "text": "Dice the peeled century eggs into bite-sized pieces. Gently fold half of the diced century eggs into the hot congee, allowing them to warm through and infuse their rich, savory flavor into the rice porridge."
       },
       {
         "@type": "HowToStep",
-        "name": "Incorporate Century Egg",
-        "text": "Gently fold in half of the diced century eggs and season with salt and white pepper. Garnish with remaining century eggs and green onions before serving."
+        "name": "Garnish and Serve",
+        "text": "Ladle the hot congee into serving bowls. Top each bowl with the remaining century egg pieces, fresh ginger, chopped green onions, a drizzle of sesame oil, and a dash of white pepper before serving."
       }
     ]
   },
-  "publishedAt": "2026-12-16T20:01:03.076Z"
+  "publishedAt": "2026-12-28T18:30:23.433Z"
 }
