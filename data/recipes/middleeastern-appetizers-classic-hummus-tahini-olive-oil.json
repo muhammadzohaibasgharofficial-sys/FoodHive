@@ -51,97 +51,87 @@
   "servings": 4,
   "difficulty": "Medium",
   "cuisine": "Middle Eastern",
-  "image1": "https://images.unsplash.com/photo-1786573407437-743e7f7b2b1b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBDbGFzc2ljJTIwSHVtbXVzJTIwVGFoaW5pJTIwTWlkZGxlJTIwRWFzdGVybiUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk1NTE4MDgxfDA&ixlib=rb-4.1.0&q=85",
-  "image2": "https://images.unsplash.com/photo-1786174045075-84f111fa4314?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxhdXRoZW50aWMlMjBDbGFzc2ljJTIwSHVtbXVzJTIwVGFoaW5pJTIwTWlkZGxlJTIwRWFzdGVybiUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk1NTE4MDgxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-  "description": "Classic Hummus Tahini Olive Oil is a creamy, rich dip, a true staple of Middle Eastern cuisine. Made with chickpeas, tahini, lemon juice, and garlic, it is a wonderfully versatile appetizer or side dish. Drizzled with high-quality olive oil and often garnished with paprika or fresh herbs, it offers a delightful balance of earthy and tangy flavors.",
+  "image1": "https://images.unsplash.com/photo-1786573407437-743e7f7b2b1b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBDbGFzc2ljJTIwSHVtbXVzJTIwVGFoaW5pJTIwTWlkZGxlJTIwRWFzdGVybiUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk4NjYyNjEzfDA&ixlib=rb-4.1.0&q=85",
+  "image2": "https://images.unsplash.com/photo-1786174045075-84f111fa4314?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxhdXRoZW50aWMlMjBDbGFzc2ljJTIwSHVtbXVzJTIwVGFoaW5pJTIwTWlkZGxlJTIwRWFzdGVybiUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk4NjYyNjEzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "description": "Experience the velvety texture and rich flavor of traditional Middle Eastern Classic Hummus Tahini Olive Oil. Blending tender chickpeas with creamy sesame paste and aromatic olive oil creates an unforgettable dip. Perfect for sharing with warm pita bread at any gathering.",
   "ingredients": [
     {
-      "item": "Dried chickpeas",
+      "item": "dried chickpeas",
       "amount": "1 cup",
       "notes": "soaked overnight"
     },
     {
-      "item": "Tahini",
+      "item": "baking soda",
+      "amount": "1/2 tsp",
+      "notes": "for softening chickpeas"
+    },
+    {
+      "item": "tahini paste",
       "amount": "1/2 cup",
-      "notes": "high-quality, light in color"
+      "notes": "good quality sesame paste"
     },
     {
-      "item": "Fresh lemon juice",
+      "item": "lemon juice",
       "amount": "1/4 cup",
-      "notes": "about 2 lemons"
+      "notes": "freshly squeezed"
     },
     {
-      "item": "Garlic cloves",
-      "amount": "2-3",
+      "item": "garlic cloves",
+      "amount": "2 cloves",
       "notes": "minced"
     },
     {
-      "item": "Salt",
-      "amount": "1/2 teaspoon",
-      "notes": "or to taste"
+      "item": "ice water",
+      "amount": "3 tbsp",
+      "notes": "to fluff the hummus"
     },
     {
-      "item": "Ground cumin",
-      "amount": "1/4 teaspoon",
-      "notes": "optional, but recommended"
+      "item": "extra virgin olive oil",
+      "amount": "1/4 cup",
+      "notes": "for drizzling"
     },
     {
-      "item": "Cold water or ice water",
-      "amount": "2-4 tablespoons",
-      "notes": "or reserved chickpea cooking liquid"
-    },
-    {
-      "item": "Extra virgin olive oil",
-      "amount": "for drizzling",
-      "notes": ""
-    },
-    {
-      "item": "Paprika or sumac",
-      "amount": "for garnish",
-      "notes": "optional"
-    },
-    {
-      "item": "Fresh parsley",
-      "amount": "2 tablespoons",
-      "notes": "chopped, for garnish (optional)"
+      "item": "salt",
+      "amount": "1 tsp",
+      "notes": "to taste"
     }
   ],
   "instructions": [
     {
       "step": 1,
-      "title": "Soak Chickpeas (if using dried)",
-      "text": "Rinse 1 cup of dried chickpeas thoroughly. Place them in a large bowl, cover with plenty of cold water (at least 3 inches above chickpeas), and let them soak overnight for 8-12 hours. Drain and rinse well before cooking.",
-      "time": "8-12 hr (passive)"
+      "title": "Soak and Boil",
+      "text": "Drain soaked chickpeas and place them in a pot with fresh water and baking soda. Simmer until the chickpeas are extremely tender and the skins begin to shed.",
+      "time": "30 min"
     },
     {
       "step": 2,
-      "title": "Cook Chickpeas",
-      "text": "Transfer the soaked and drained chickpeas to a large pot. Cover with fresh water by about 2 inches. Bring to a boil, then reduce heat to a simmer. Cook for 30-45 minutes, or until the chickpeas are very tender and easily crushed between your fingers. Skim off any foam that rises. Drain, reserving about 1/2 cup of the cooking liquid.",
-      "time": "35 min"
-    },
-    {
-      "step": 3,
-      "title": "Prepare Tahini Paste",
-      "text": "In a food processor, combine the tahini, fresh lemon juice, and minced garlic. Process for 1-2 minutes until the mixture becomes pale and thick. This step is crucial for a smooth and creamy hummus.",
-      "time": "2 min"
-    },
-    {
-      "step": 4,
-      "title": "Blend Hummus",
-      "text": "Add the cooked, tender chickpeas, salt, and cumin (if using) to the tahini mixture in the food processor. Process for 3-5 minutes, scraping down the sides occasionally, until very smooth. If the mixture is too thick, gradually add 1-2 tablespoons of the reserved chickpea cooking liquid (or ice water) until desired consistency is reached.",
+      "title": "Drain and Cool",
+      "text": "Drain the cooked chickpeas thoroughly, reserving a small amount of cooking water just in case you need to adjust the consistency later.",
       "time": "5 min"
     },
     {
+      "step": 3,
+      "title": "Blend Tahini and Lemon",
+      "text": "In a food processor, whip the tahini paste and fresh lemon juice together for a couple of minutes until the mixture turns pale and creamy.",
+      "time": "3 min"
+    },
+    {
+      "step": 4,
+      "title": "Add Garlic and Salt",
+      "text": "Add the minced garlic cloves and salt into the whipped tahini and lemon mixture, blending continuously until fully incorporated.",
+      "time": "2 min"
+    },
+    {
       "step": 5,
-      "title": "Adjust Seasoning and Chill",
-      "text": "Taste the hummus and adjust salt or lemon juice as needed. For the best flavor and texture, transfer the hummus to a serving bowl, cover, and refrigerate for at least 30 minutes to allow the flavors to meld and the hummus to firm up slightly.",
-      "time": "30 min (passive)"
+      "title": "Incorporate Chickpeas",
+      "text": "Add the warm, tender chickpeas to the food processor and blend on high speed until completely smooth and velvety.",
+      "time": "5 min"
     },
     {
       "step": 6,
-      "title": "Serve and Garnish",
-      "text": "Before serving, give the hummus a final stir. Spread it onto a shallow dish, creating a swirl with the back of a spoon. Drizzle generously with extra virgin olive oil and sprinkle with paprika or sumac and fresh chopped parsley, if desired. Serve with warm pita bread or fresh vegetables.",
-      "time": "3 min"
+      "title": "Fluff and Serve",
+      "text": "With the processor running, slowly drizzle in the ice water to aerate and fluff the hummus. Transfer to a shallow bowl, create a well in the center, and generously drizzle with extra virgin olive oil.",
+      "time": "5 min"
     }
   ],
   "nutritionTable": {
@@ -152,42 +142,37 @@
     "fiber": "4g",
     "sugar": "5g",
     "sodium": "520mg",
-    "cholesterol": "60mg"
+    "cholesterol": "0mg"
   },
   "tags": [
     "Middle Eastern",
-    "hummus",
     "authentic",
     "traditional",
     "appetizers",
-    "Classic Hummus Tahini Olive Oil",
-    "vegetarian",
-    "vegan",
-    "dip",
-    "chickpea"
+    "Classic Hummus Tahini Olive Oil"
   ],
   "tips": [
-    "For the smoothest hummus, remove the skins from the cooked chickpeas before blending. This extra step makes a remarkable difference in texture and is worth the effort.",
-    "Always use high-quality tahini; its flavor is central to authentic hummus. Look for tahini that is light in color and has a smooth, pourable consistency, not thick or gritty.",
-    "Hummus tastes best at room temperature, allowing its full flavors to develop. If chilled, let it sit out for 15-20 minutes before serving. Store leftovers in an airtight container in the refrigerator for up to 4-5 days."
+    "Use ice-cold water while blending to whip air into the hummus and achieve an ultra-smooth texture.",
+    "Removing the chickpea skins manually yields the creamiest restaurant-quality results.",
+    "Serve at room temperature with a generous well filled with high-quality extra virgin olive oil."
   ],
   "rating": 4.8,
   "reviews": 312,
-  "article": "The culinary landscape of the Middle East is rich with vibrant flavors, ancient traditions, and dishes that have captivated palates for centuries. Among these, one appetizer stands out as a true icon: hummus. More specifically, the timeless and universally adored Classic Hummus Tahini Olive Oil. This creamy, savory dip isn't just a dish; it's a cultural cornerstone, a symbol of hospitality, and a testament to the power of simple, wholesome ingredients transformed into something extraordinary. Whether you're a seasoned chef or a home cook looking to explore new horizons, mastering this staple will unlock a world of delicious possibilities.\n\n## What is Classic Hummus Tahini Olive Oil?\n\nAt its heart, Classic Hum hummus Tahini Olive Oil is a simple yet profound blend of cooked chickpeas, tahini (sesame paste), fresh lemon juice, garlic, and a generous drizzle of extra virgin olive oil. Originating from the Levant region, hummus has been a dietary staple for thousands of years, evolving from basic chickpea paste to the refined, creamy dip we know and love today. The \"classic\" designation emphasizes the traditional preparation methods and core ingredients, ensuring an authentic taste that respects its heritage. It's more than just a dip; it's a nutritional powerhouse, packed with protein, fiber, healthy fats, and essential vitamins and minerals, making it a favorite for health-conscious eaters and food lovers alike. The combination of earthy chickpeas, nutty tahini, bright lemon, pungent garlic, and smooth olive oil creates a symphony of flavors and textures that is both comforting and exhilarating.\n\n## Ingredients You Need\n\nCrafting the perfect Classic Hummus Tahini Olive Oil begins with selecting the right ingredients. Quality matters immensely here, as each component plays a crucial role in the final flavor and texture.\n\n*   **Chickpeas (Garbanzo Beans):** You can use dried or canned. For the absolute smoothest hummus, starting with dried chickpeas, soaking them overnight, and then cooking them until very tender (some even advocate for peeling them individually) is ideal. However, good quality canned chickpeas, rinsed thoroughly, can yield excellent results for convenience.\n*   **Tahini:** This is perhaps the most critical ingredient. Tahini is a paste made from ground sesame seeds. Look for a brand that is light in color, has a runny consistency when stirred, and tastes slightly nutty, not bitter. High-quality tahini makes a world of difference.\n*   **Fresh Lemon Juice:** Always use fresh lemons. Bottled lemon juice simply doesn't compare in terms of brightness and acidity.\n*   **Garlic:** Fresh garlic cloves, peeled and crushed, are essential for that characteristic pungent kick. Adjust the amount to your preference.\n*   **Extra Virgin Olive Oil:** A good quality extra virgin olive oil is used both in the blending process and, crucially, as a drizzle over the finished hummus. Choose one with a fruity, peppery note for the best finish.\n*   **Salt:** Fine sea salt or kosher salt works best for seasoning.\n*   **Ice Water (Optional, but Recommended):** This secret ingredient helps achieve an incredibly light and fluffy texture, emulsifying with the tahini and lemon juice.\n*   **Cumin (Optional):** A pinch of ground cumin can add a warm, earthy depth to your hummus.\n\n## Step-by-Step Instructions\n\nMaking Classic Hummus Tahini Olive Oil is surprisingly simple, especially once you get the hang of it. Follow these steps for a smooth, creamy, and flavorful result.\n\n1.  **Prepare the Chickpeas:** If using dried chickpeas, soak 1 cup overnight, then drain and rinse. Cook in a pot of water with a pinch of baking soda (this helps soften the skins) until extremely tender, about 1-2 hours. Drain, reserving some of the cooking liquid. If using canned chickpeas, drain and rinse thoroughly. For an ultra-smooth texture, you can gently rub the chickpeas between your hands to remove some of the skins, or simply blanch them in hot water for a few minutes.\n2.  **Process the Chickpeas:** Place the drained chickpeas in the bowl of a food processor. Process for 1-2 minutes until they form a thick paste. Scrape down the sides of the bowl.\n3.  **Add Tahini, Lemon, and Garlic:** Add 1/2 cup of tahini, 1/4 cup of fresh lemon juice, 2-3 cloves of crushed garlic, and 1 teaspoon of salt to the food processor. Process for another 2-3 minutes until the mixture is light and creamy. The mixture might seize up slightly at this stage; this is normal.\n4.  **Emulsify with Water:** With the food processor running, slowly drizzle in 1/4 cup of very cold ice water (or reserved chickpea cooking liquid). Continue processing until the hummus is incredibly smooth, light, and fluffy. You may need to add a little more water, one tablespoon at a time, until you reach your desired consistency. The amount can vary based on the dryness of your chickpeas and the thickness of your tahini.\n5.  **Taste and Adjust:** Taste the hummus and adjust seasonings as needed. You might want more salt, lemon juice, or even a pinch of ground cumin. Process for another 30 seconds to incorporate.\n6.  **Serve:** Transfer the Classic Hummus Tahini Olive Oil to a serving bowl. Use the back of a spoon to create a swirl or well in the center. Drizzle generously with high-quality extra virgin olive oil. Garnish with a sprinkle of paprika, sumac, chopped fresh parsley, or a few whole chickpeas, if desired.\n\n## Pro Tips for the Best Results\n\nAchieving truly spectacular Classic Hummus Tahini Olive Oil involves a few expert tricks that elevate it from good to unforgettable.\n\n*   **Peel Your Chickpeas (for ultimate smoothness):** While optional, taking the time to peel the outer skins off your cooked chickpeas will result in an incredibly silky-smooth hummus. It's tedious, but worth it for a gourmet texture.\n*   **Use Ice Water:** The cold water helps to create a lighter, fluffier texture and aids in emulsifying the tahini and lemon juice, preventing the mixture from becoming too thick or pasty.\n*   **Don't Skimp on Tahini Quality:** As mentioned, good tahini is paramount. A bitter or overly thick tahini will compromise the entire batch. Invest in a reputable brand.\n*   **Fresh Lemon Juice is Non-Negotiable:** The bright acidity of fresh lemon is crucial for balancing the richness of the chickpeas and tahini.\n*   **Process, Process, Process:** Don't be afraid to let your food processor run for several minutes. The longer it processes, the creamier and lighter your hummus will become.\n*   **Taste and Adjust:** Always taste your hummus before serving and adjust the salt, lemon, or garlic to your preference. Hummus improves with a little resting time, allowing the flavors to meld.\n*   **Finishing Oil:** Use a distinct, flavorful extra virgin olive oil for the final drizzle. This isn't just for aesthetics; it adds a layer of rich, peppery flavor that completes the dish.\n\n## Serving Suggestions\n\nOnce you've perfected your batch of Classic Hummus Tahini Olive Oil, the possibilities for enjoyment are endless. It's incredibly versatile and pairs well with a myriad of foods.\n\n*   **Pita Bread and Vegetables:** This is the most classic way to enjoy hummus. Warm pita bread (or pita chips) and an assortment of fresh crudités like cucumber slices, carrot sticks, bell pepper strips, and cherry tomatoes are perfect for scooping.\n*   **Mezze Platter:** Hummus is a star on any Middle Eastern mezze (appetizer) platter. Serve it alongside falafel, tabbouleh, baba ghanoush, olives, and stuffed grape leaves for a feast of flavors.\n*   **Sandwich Spread:** Ditch the mayonnaise! Hummus makes a delicious and healthy spread for sandwiches and wraps, adding moisture and a savory depth. It's particularly good with grilled vegetables or chicken.\n*   **With Grilled Meats:** A dollop of hummus is a fantastic accompaniment to grilled lamb, chicken, or kebabs, adding a creamy contrast to the smoky flavors.\n*   **Breakfast or Brunch:** Enjoy hummus with eggs, feta cheese, and fresh herbs for a hearty and nutritious Middle Eastern-inspired breakfast.\n*   **Salad Topping:** A spoonful of hummus can add creaminess and protein to green salads or grain bowls.\n\n## Variations and Substitutions\n\nWhile the traditional Classic Hummus Tahini Olive Oil is a masterpiece in itself, its versatility lends itself to wonderful variations.\n\n*   **Roasted Red Pepper Hummus:** Roast 1-2 red bell peppers until charred, peel, deseed, and blend them into your hummus for a sweet and smoky flavor.\n*   **Beet Hummus:** Roast or boil a small beet, peel it, and blend it into the hummus for a vibrant pink hue and earthy sweetness.\n*   **Spinach or Kale Hummus:** Lightly sauté some spinach or kale, cool it, and blend it in for a green, nutrient-packed version.\n*   **Spicy Hummus:** Add a pinch of cayenne pepper, red pepper flakes, or a dash of your favorite hot sauce to the food processor for a kick.\n*   **Herb Hummus:** Incorporate fresh parsley, cilantro, or mint into the blend for an aromatic twist.\n*   **Sun-Dried Tomato Hummus:** Add a few rehydrated sun-dried tomatoes for a concentrated umami flavor.\n*   **Gluten-Free:** Hummus is naturally gluten-free, making it an excellent option for those with dietary restrictions. Just ensure your serving accompaniments are also gluten-free.\n*   **Nut-Free (beyond tahini):** While tahini is a key ingredient, if sesame is an issue, some recipes experiment with sunflower seed butter or even white bean paste, though the flavor profile will significantly change from Classic Hummus Tahini Olive Oil.\n\nIn conclusion, Classic Hummus Tahini Olive Oil is far more than just a dip; it's a culinary experience steeped in history and flavor. Its simple ingredients belie a complex and satisfying taste that can be enjoyed in countless ways. Whether as a healthy snack, a centerpiece for a mezze platter, or a versatile spread, this iconic Middle Eastern appetizer truly stands the test of time, offering a delicious and nutritious option for any occasion. Don't hesitate to embark on your own journey to master this essential dish.",
+  "article": "Transport your taste buds straight to the sun-drenched coasts of the Mediterranean with a culinary masterpiece that has stood the test of time. Whether you are hosting a lively dinner party or simply looking for a wholesome, protein-packed snack, nothing quite compares to the rich, velvety comfort of a traditional Middle Eastern spread. At the heart of this ancient food tradition lies the beloved **Classic Hummus Tahini Olive Oil** combination. \n\nFar more than just a dip, this dish is a harmonious blend of textures and earthy flavors that has anchored Middle Eastern mezze platters for centuries. Let us dive into the simple yet transformative ingredients, the foolproof preparation method, and how you can elevate this humble snack to restaurant-quality status right in your own kitchen.\n\n## What is Classic Hummus Tahini Olive Oil?\n\nAt its core, **Classic Hummus Tahini Olive Oil** is a luscious puree of cooked chickpeas, creamy sesame paste (tahini), fresh lemon juice, and garlic, generously topped with a pool of fruity extra virgin olive oil. The word \"hummus\" actually translates to chickpea in Arabic, while \"tahini\" refers to the ground sesame paste that gives the dip its signature nutty depth and silky mouthfeel. \n\nUnlike store-bought varieties that often rely on thickeners or excessive preservatives, homemade versions are remarkably light, fluffy, and vibrant. The addition of high-quality olive oil does not just serve as a garnish; it adds a peppery, grassy note that balances the richness of the tahini and the bright tang of the fresh lemon juice.\n\n## Ingredients You Need\n\nAchieving the ultimate Middle Eastern appetizer requires only a handful of wholesome, pantry-staple ingredients. Because the list is so short, the quality of each component truly matters.\n\nFor the base, you will need:\n- 1 can (15 oz) of chickpeas, or 1.5 cups of freshly cooked chickpeas from dried beans.\n- 1/4 cup of good quality tahini (stir well before measuring).\n- 1 to 2 tablespoons of fresh lemon juice, adjusted to taste.\n- 1 small clove of garlic, roughly chopped (remove the green germ for a milder flavor).\n- 1/2 teaspoon of sea salt, plus more to taste.\n- 2 to 4 tablespoons of ice-cold water or ice cubes.\n\nFor the finishing touch:\n- A generous drizzle of **Classic Hummus Tahini Olive Oil** goodness—meaning your absolute best extra virgin olive oil.\n- Optional garnishes: A dusting of sumac or ground cumin, whole chickpeas, chopped fresh parsley, and a pinch of toasted pine nuts.\n\n## Step-by-Step Instructions\n\nMaking authentic **Classic Hummus Tahini Olive Oil** from scratch is surprisingly easy, and once you taste the homemade version, you will never want to go back to plastic tubs from the grocery store.\n\n1. Whip the Tahini and Lemon: In a food processor, combine the tahini and fresh lemon juice. Process for about 1 minute. Whipping the tahini beforehand incorporates air, creating a pale, super-creamy base that prevents a heavy, dense texture.\n2. Add Aromatics and Seasoning: Add the garlic, salt, and ground cumin (if using). Pulse until well combined and fragrant.\n3. Incorporate the Chickpeas: Add half of the chickpeas to the food processor. Process for about 1 minute, scraping down the sides as needed. Add the remaining chickpeas and process until the mixture is thick and mostly smooth.\n4. The Ice Water Secret: With the food processor running, slowly drizzle in the ice-cold water tablespoon by tablespoon. The cold temperature combined with the agitation fluffs up the fats, turning your **Classic Hummus Tahini Olive Oil** dip into an impossibly smooth, cloud-like emulsion. Continue processing for 2 full minutes until completely silky.\n5. Plate and Garnish: Spoon the dip into a shallow serving bowl. Use the back of a spoon to create sweeping, circular wells in the surface. Generously fill those wells with extra virgin olive oil, and top with your favorite garnishes.\n\n## Pro Tips for the Best Results\n\nWhile the recipe is straightforward, a few culinary secrets can take your Middle Eastern appetizer from good to unforgettable. \n\nIf you have a little extra time, peel the skins off your canned chickpeas. While not strictly mandatory, removing the skins eliminates any grit and yields the smoothest texture imaginable. Additionally, always use fresh garlic rather than bottled minced garlic, as fresh provides a clean, vibrant bite that elevates the entire dish. Finally, do not skip the ice water step. It is the definitive trick used by professional Middle Eastern chefs to achieve that signature melt-in-your-mouth lightness.\n\n## Serving Suggestions\n\nA traditional plate of **Classic Hummus Tahini Olive Oil** is best served at room temperature, never straight out of the refrigerator. Pair it with warm, fluffy pita bread, soft flatbreads, or toasted pita chips for the ultimate dipping experience. \n\nTo round out your spread into a complete Mediterranean feast, serve your dip alongside crisp cucumber slices, cherry tomatoes, briny Kalamata olives, pickled turnips, and stuffed grape leaves. It also makes a fantastic spread for wraps, sandwiches, or as a bed for roasted lamb and grilled vegetables.\n\n## Variations and Substitutions\n\nWhile the traditional preparation is a timeless masterpiece, you can easily customize your platter to suit different palates and dietary preferences. \n\nFor a punch of vibrant color and earthy flavor, swirl in a spoonful of roasted beet puree or vibrant green herb oil made from blended parsley and cilantro. If you enjoy heat, dust the top with smoked paprika or a drizzle of spicy chili oil. For those avoiding garlic, simply omit it and substitute a pinch of asafoetida or roasted shallots for a different aromatic profile. No matter how you choose to adapt it, keeping the core elements intact ensures your homemade creation remains a crowd-pleasing classic.",
   "jsonLdSchema": {
     "@context": "https://schema.org",
     "@type": "Recipe",
     "name": "Classic Hummus Tahini Olive Oil",
     "description": "Learn how to make authentic Classic Hummus Tahini Olive Oil. This easy Middle Eastern recipe includes step-by-step instructions, tips, and serving ideas.",
     "image": [
-      "https://images.unsplash.com/photo-1786573407437-743e7f7b2b1b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBDbGFzc2ljJTIwSHVtbXVzJTIwVGFoaW5pJTIwTWlkZGxlJTIwRWFzdGVybiUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk1NTE4MDgxfDA&ixlib=rb-4.1.0&q=85",
-      "https://images.unsplash.com/photo-1786174045075-84f111fa4314?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxhdXRoZW50aWMlMjBDbGFzc2ljJTIwSHVtbXVzJTIwVGFoaW5pJTIwTWlkZGxlJTIwRWFzdGVybiUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk1NTE4MDgxfDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1786573407437-743e7f7b2b1b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBDbGFzc2ljJTIwSHVtbXVzJTIwVGFoaW5pJTIwTWlkZGxlJTIwRWFzdGVybiUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk4NjYyNjEzfDA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1786174045075-84f111fa4314?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxhdXRoZW50aWMlMjBDbGFzc2ljJTIwSHVtbXVzJTIwVGFoaW5pJTIwTWlkZGxlJTIwRWFzdGVybiUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk4NjYyNjEzfDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "author": {
       "@type": "Organization",
       "name": "FoodHive World"
     },
-    "datePublished": "2026-11-24T11:02:02.839Z",
+    "datePublished": "2026-12-30T20:30:24.591Z",
     "prepTime": "PT20M",
     "cookTime": "PT35M",
     "totalTime": "PT55M",
@@ -205,49 +190,47 @@
       "calories": "380 kcal"
     },
     "recipeIngredient": [
-      "1 cup Dried chickpeas",
-      "1/2 cup Tahini",
-      "1/4 cup Fresh lemon juice",
-      "2-3 Garlic cloves",
-      "1/2 teaspoon Salt",
-      "1/4 teaspoon Ground cumin",
-      "2-4 tablespoons Cold water or ice water",
-      "for drizzling Extra virgin olive oil",
-      "for garnish Paprika or sumac",
-      "2 tablespoons Fresh parsley"
+      "1 cup dried chickpeas",
+      "1/2 tsp baking soda",
+      "1/2 cup tahini paste",
+      "1/4 cup lemon juice",
+      "2 cloves garlic cloves",
+      "3 tbsp ice water",
+      "1/4 cup extra virgin olive oil",
+      "1 tsp salt"
     ],
     "recipeInstructions": [
       {
         "@type": "HowToStep",
-        "name": "Soak Chickpeas (if using dried)",
-        "text": "Rinse 1 cup of dried chickpeas thoroughly. Place them in a large bowl, cover with plenty of cold water (at least 3 inches above chickpeas), and let them soak overnight for 8-12 hours. Drain and rinse well before cooking."
+        "name": "Soak and Boil",
+        "text": "Drain soaked chickpeas and place them in a pot with fresh water and baking soda. Simmer until the chickpeas are extremely tender and the skins begin to shed."
       },
       {
         "@type": "HowToStep",
-        "name": "Cook Chickpeas",
-        "text": "Transfer the soaked and drained chickpeas to a large pot. Cover with fresh water by about 2 inches. Bring to a boil, then reduce heat to a simmer. Cook for 30-45 minutes, or until the chickpeas are very tender and easily crushed between your fingers. Skim off any foam that rises. Drain, reserving about 1/2 cup of the cooking liquid."
+        "name": "Drain and Cool",
+        "text": "Drain the cooked chickpeas thoroughly, reserving a small amount of cooking water just in case you need to adjust the consistency later."
       },
       {
         "@type": "HowToStep",
-        "name": "Prepare Tahini Paste",
-        "text": "In a food processor, combine the tahini, fresh lemon juice, and minced garlic. Process for 1-2 minutes until the mixture becomes pale and thick. This step is crucial for a smooth and creamy hummus."
+        "name": "Blend Tahini and Lemon",
+        "text": "In a food processor, whip the tahini paste and fresh lemon juice together for a couple of minutes until the mixture turns pale and creamy."
       },
       {
         "@type": "HowToStep",
-        "name": "Blend Hummus",
-        "text": "Add the cooked, tender chickpeas, salt, and cumin (if using) to the tahini mixture in the food processor. Process for 3-5 minutes, scraping down the sides occasionally, until very smooth. If the mixture is too thick, gradually add 1-2 tablespoons of the reserved chickpea cooking liquid (or ice water) until desired consistency is reached."
+        "name": "Add Garlic and Salt",
+        "text": "Add the minced garlic cloves and salt into the whipped tahini and lemon mixture, blending continuously until fully incorporated."
       },
       {
         "@type": "HowToStep",
-        "name": "Adjust Seasoning and Chill",
-        "text": "Taste the hummus and adjust salt or lemon juice as needed. For the best flavor and texture, transfer the hummus to a serving bowl, cover, and refrigerate for at least 30 minutes to allow the flavors to meld and the hummus to firm up slightly."
+        "name": "Incorporate Chickpeas",
+        "text": "Add the warm, tender chickpeas to the food processor and blend on high speed until completely smooth and velvety."
       },
       {
         "@type": "HowToStep",
-        "name": "Serve and Garnish",
-        "text": "Before serving, give the hummus a final stir. Spread it onto a shallow dish, creating a swirl with the back of a spoon. Drizzle generously with extra virgin olive oil and sprinkle with paprika or sumac and fresh chopped parsley, if desired. Serve with warm pita bread or fresh vegetables."
+        "name": "Fluff and Serve",
+        "text": "With the processor running, slowly drizzle in the ice water to aerate and fluff the hummus. Transfer to a shallow bowl, create a well in the center, and generously drizzle with extra virgin olive oil."
       }
     ]
   },
-  "publishedAt": "2026-11-24T11:02:02.839Z"
+  "publishedAt": "2026-12-30T20:30:24.591Z"
 }
