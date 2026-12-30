@@ -51,87 +51,92 @@
   "servings": 4,
   "difficulty": "Medium",
   "cuisine": "Japanese",
-  "image1": "https://images.unsplash.com/photo-1765295218809-784d6c2fe39c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBBZ2VkYXNoaSUyMFRvZnUlMjBDcmlzcHklMjBKYXBhbmVzZSUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk3ODQ1NDA3fDA&ixlib=rb-4.1.0&q=85",
-  "image2": "https://images.unsplash.com/photo-1713810979944-89e547134dc0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxBZ2VkYXNoaSUyMFRvZnUlMjBDcmlzcHklMjBKYXBhbmVzZSUyMGRpc2glMjB0cmFkaXRpb25hbHxlbnwwfDB8fHwxNzk3ODQ1NDA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-  "description": "Experience the delicate balance of silky silken tofu encased in a light, crispy potato starch coating, swimming in a savory umami-rich broth. Agedashi Tofu Crispy Dashi is a comforting traditional Japanese dish that delights the senses with every warm bite.",
+  "image1": "https://images.unsplash.com/photo-1765295218809-784d6c2fe39c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBBZ2VkYXNoaSUyMFRvZnUlMjBDcmlzcHklMjBKYXBhbmVzZSUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk4NjEyMjA3fDA&ixlib=rb-4.1.0&q=85",
+  "image2": "https://images.unsplash.com/photo-1713810979944-89e547134dc0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxBZ2VkYXNoaSUyMFRvZnUlMjBDcmlzcHklMjBKYXBhbmVzZSUyMGRpc2glMjB0cmFkaXRpb25hbHxlbnwwfDB8fHwxNzk4NjEyMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "description": "Experience the delicate balance of textures with Agedashi Tofu Crispy Dashi. Golden brown tofu cubes are submerged in a savory vegetarian dashi broth, creating an unforgettable culinary experience.",
   "ingredients": [
     {
-      "item": "Firm silken tofu",
-      "amount": "1 block",
-      "notes": "drained and cut into bite-sized cubes"
+      "item": "firm tofu",
+      "amount": "2 blocks",
+      "notes": "drained and pressed"
     },
     {
-      "item": "Potato starch",
-      "amount": "4 tablespoons",
-      "notes": "for coating the tofu"
+      "item": "potato starch",
+      "amount": "half cup",
+      "notes": "for coating"
     },
     {
-      "item": "Vegetarian dashi broth",
-      "amount": "2 cups",
-      "notes": "made from kombu and shiitake mushrooms"
-    },
-    {
-      "item": "Soy sauce",
-      "amount": "3 tablespoons",
-      "notes": "japanese shoyu preferred"
-    },
-    {
-      "item": "Mirin",
-      "amount": "3 tablespoons",
-      "notes": "sweet Japanese rice wine"
-    },
-    {
-      "item": "Daikon radish",
-      "amount": "1/2 cup",
-      "notes": "finely grated"
-    },
-    {
-      "item": "Green onion",
-      "amount": "2 stalks",
-      "notes": "thinly sliced"
-    },
-    {
-      "item": "Vegetable oil",
+      "item": "vegetable oil",
       "amount": "for frying",
-      "notes": "neutral oil like canola"
+      "notes": "neutral flavor"
+    },
+    {
+      "item": "vegetarian dashi stock",
+      "amount": "2 cups",
+      "notes": "kelp and shiitake base"
+    },
+    {
+      "item": "soy sauce",
+      "amount": "3 tablespoons",
+      "notes": "japanese shoyu"
+    },
+    {
+      "item": "mirin",
+      "amount": "2 tablespoons",
+      "notes": "sweet rice wine"
+    },
+    {
+      "item": "daikon radish",
+      "amount": "half cup",
+      "notes": "freshly grated"
+    },
+    {
+      "item": "ginger",
+      "amount": "1 tablespoon",
+      "notes": "grated"
+    },
+    {
+      "item": "scallions",
+      "amount": "2 stalks",
+      "notes": "finely chopped"
     }
   ],
   "instructions": [
     {
       "step": 1,
-      "title": "Prepare the Dashi Broth",
-      "text": "Combine vegetarian dashi, soy sauce, and mirin in a small saucepan and bring to a gentle simmer. Keep warm on low heat.",
-      "time": "10 min"
+      "title": "Press the Tofu",
+      "text": "Wrap the firm tofu blocks in paper towels and place a heavy weight on top for fifteen minutes to remove excess moisture.",
+      "time": "15 min"
     },
     {
       "step": 2,
-      "title": "Drain the Tofu",
-      "text": "Wrap the block of silken tofu gently in clean paper towels to remove excess moisture without breaking it.",
-      "time": "10 min"
+      "title": "Prepare Dashi Broth",
+      "text": "In a small saucepan combine the vegetarian dashi stock, soy sauce, and mirin. Bring to a gentle simmer and keep warm.",
+      "time": "5 min"
     },
     {
       "step": 3,
       "title": "Cut and Coat",
-      "text": "Cut the drained tofu into even cubes and lightly dust each piece with potato starch until fully coated.",
-      "time": "5 min"
+      "text": "Cut each block of pressed tofu into bite sized cubes. Lightly dredge each cube in potato starch, shaking off any excess.",
+      "time": "10 min"
     },
     {
       "step": 4,
-      "title": "Fry the Tofu",
-      "text": "Heat vegetable oil to 375 degrees Fahrenheit and fry the coated tofu cubes in batches until lightly golden and crispy.",
-      "time": "6 min"
+      "title": "Heat Oil",
+      "text": "Heat neutral vegetable oil in a deep frying pan to 180 degrees Celsius.",
+      "time": "5 min"
     },
     {
       "step": 5,
-      "title": "Drain Excess Oil",
-      "text": "Remove the fried tofu with a slotted spoon and drain thoroughly on a wire rack or paper towel-lined plate.",
-      "time": "2 min"
+      "title": "Fry the Tofu",
+      "text": "Carefully place the coated tofu cubes into the hot oil in small batches. Fry until golden and crispy, about three minutes per batch.",
+      "time": "12 min"
     },
     {
       "step": 6,
-      "title": "Plate and Serve",
-      "text": "Place warm crispy tofu in a shallow bowl, pour the hot dashi broth around it, and garnish with grated daikon and sliced green onions.",
-      "time": "2 min"
+      "title": "Assemble and Serve",
+      "text": "Place the crispy tofu in shallow bowls. Pour the warm dashi broth around the base, and top with grated daikon, ginger, and chopped scallions.",
+      "time": "5 min"
     }
   ],
   "nutritionTable": {
@@ -153,27 +158,27 @@
     "tofu"
   ],
   "tips": [
-    "Use potato starch rather than cornstarch for a much lighter and crisper Japanese frying texture.",
-    "Make sure the dashi broth is kept hot so it contrasts nicely with the freshly fried warm tofu.",
-    "Serve immediately after assembly to prevent the crispy coating from becoming soggy in the broth."
+    "Always use potato starch instead of cornstarch for an authentic crispier crust that absorbs the dashi broth better.",
+    "Make sure the tofu is completely dry before coating to prevent oil splatters and ensure an even crunch.",
+    "Serve immediately after assembling so the tofu remains crispy on the outside while soaking up the rich broth."
   ],
-  "rating": 4.8,
-  "reviews": 312,
-  "article": "If you are looking for a comforting, restaurant-quality Japanese appetizer that you can easily recreate at home, look no further than Agedashi Tofu Crispy Dashi. This classic dish features silky cubes of silken tofu, coated in a delicate layer of starch, fried to golden-perfection, and served in a warm, savory umami-rich broth. Best of all, it is naturally vegetarian and vegan-friendly, making it a wonderful crowd-pleaser for dinner parties or a cozy weeknight treat. \n\n## What is Agedashi Tofu Crispy Dashi?\n\nAgedashi Tofu is a staple of Japanese izakayas (pubs) and traditional kaiseki meals. The name literally translates to \"agedashi,\" where \"age\" refers to deep-frying and \"dashi\" refers to the broth. When you prepare Agedashi Tofu Crispy Dashi, the magic happens in the textural contrast. The exterior of the tofu offers a delicate, satisfying crunch, while the inside remains meltingly tender and custard-like. \n\nTraditionally, the dashi broth for this dish is made with katsuobushi (bonito flakes), which contains fish. However, by substituting traditional dashi with a robust kombu (kelp) and shiitake mushroom broth, you get an equally flavorful, plant-based version. This Japanese vegetarian adaptation retains all the deep, savory notes of the original without compromising on flavor or authenticity.\n\n## Ingredients You Need\n\nTo make authentic Agedashi Tofu Crispy Dashi at home, you will need a few simple, high-quality ingredients that are easy to find at your local Asian supermarket or well-stocked grocery store.\n\nFor the Tofu:\n- 1 block (14 oz) firm silken tofu or regular silken tofu (avoid extra firm, as silken gives the best texture)\n- Cornstarch or potato starch (katakuriko) for dredging\n- Neutral oil for frying (such as canola, vegetable, or grapeseed oil)\n\nFor the Vegetarian Dashi Broth:\n- 2 cups water\n- 1 strip of dried kombu (about 4 inches)\n- 3-4 dried shiitake mushrooms (adds incredible depth and umami)\n- 2 tablespoons soy sauce (or tamari for a gluten-free option)\n- 1 tablespoon mirin (Japanese sweet rice wine)\n- A pinch of salt\n\nFor the Garnishes:\n- Grated daikon radish\n- Fresh grated ginger\n- Finely sliced scallions (green onions)\n- Nori strips (kizami nori) or bonito flakes (skip bonito flakes to keep it strictly vegetarian/vegan)\n\n## Step-by-Step Instructions\n\nCreating this exquisite dish is surprisingly simple. Follow these steps to master Agedashi Tofu Crispy Dashi in your own kitchen.\n\nStep 1: Drain and Press the Tofu Gently\nSilken tofu contains a lot of moisture. Gently remove the tofu from its package and wrap it in clean paper towels or a lint-free kitchen towel. Place a small, flat cutting board on top for about 15 to 20 minutes to draw out excess water. Be careful not to press too hard, or the delicate tofu will crumble.\n\nStep 2: Make the Vegetarian Dashi\nWhile the tofu is resting, prepare the broth. In a small saucepan, combine the water, dried kombu, and dried shiitake mushrooms. Let them soak for 15 minutes. Place the pot over medium-low heat. Just before the water comes to a boil (around 15 minutes), remove the kombu to prevent bitterness. Let the shiitakes simmer for another 5 minutes. Remove the mushrooms (slice them to use in another dish), then stir in the soy sauce, mirin, and a pinch of salt. Keep the broth warm on low heat.\n\nStep 3: Cut and Coat the Tofu\nCut the drained block of tofu into bite-sized cubes, usually about 6 to 8 pieces. Pour a generous amount of cornstarch or potato starch onto a plate. Gently roll each cube of tofu in the starch, ensuring it is evenly coated on all sides. Shake off any excess starch. \n\nStep 4: Fry to Golden Perfection\nHeat about 1 to 2 inches of neutral oil in a deep skillet or pot to 350 degrees Fahrenheit (175 degrees Celsius). Carefully slide the coated tofu cubes into the hot oil. Do not overcrowd the pan; fry in batches if necessary. Fry for about 2 to 3 minutes, turning occasionally, until the coating is light golden and crisp. Remove the tofu with a slotted spoon and drain on a wire rack or paper towels.\n\nStep 5: Assemble and Serve\nTo serve your homemade Agedashi Tofu Crispy Dashi, place 3 to 4 warm, crispy tofu cubes into a shallow serving bowl. Carefully ladle the warm dashi broth around the base of the tofu (avoid pouring it directly over the crispy top, so it stays crunchy longer). Top with a dollop of grated daikon, a tiny pinch of grated ginger, and a generous sprinkle of sliced scallions. Enjoy immediately!\n\n## Pro Tips for the Best Results\n\nAchieving restaurant-quality results comes down to a few culinary secrets. First, always opt for potato starch (katakuriko) if you can find it. Potato starch yields a crispier, lighter crust than cornstarch and holds up better against the warm broth. \n\nSecond, fry the tofu just before serving. Agedashi Tofu Crispy Dashi is a dish meant to be eaten right away. If it sits too long, the steam from the broth will soften the crispy coating. Finally, make sure your oil is at the correct temperature. If the oil is too cool, the tofu will absorb too much oil and become soggy; if it is too hot, the exterior will burn before the inside heats through.\n\n## Serving Suggestions\n\nThis dish makes a fantastic appetizer for a Japanese-inspired dinner party, alongside edamame, miso soup, and vegetable gyoza. If you want to turn your Agedashi Tofu Crispy Dashi into a more substantial meal, serve it over a bed of steamed Japanese short-grain rice or udon noodles. The flavorful dashi broth doubles as a wonderful sauce that seasons the rice or noodles deliciously. \n\n## Variations and Substitutions\n\nWhile the traditional recipe is deeply cherished, you can easily customize this dish to fit your dietary needs and pantry staples. \n\nIf you are gluten-free, simply ensure you use tamari instead of regular soy sauce, and double-check that your starch of choice is certified gluten-free. For a spicy kick, you can add a pinch of shichimi togarashi (Japanese seven-spice blend) or a drizzle of chili oil to the broth before serving. You can also experiment with different garnishes, such as finely shredded negi (Japanese leek) or toasted sesame seeds for an extra layer of nutty flavor.\n\nBy mastering this simple recipe, you can bring the authentic flavors of a Japanese izakaya straight to your dining table. Whip up a batch of Agedashi Tofu Crispy Dashi tonight and impress your family and friends with this comforting, umami-packed vegetarian masterpiece.",
+  "rating": 4.9,
+  "reviews": 345,
+  "article": "If you are looking for a comforting, restaurant-quality Japanese appetizer that you can easily recreate at home, look no further than Agedashi Tofu Crispy Dashi. This classic dish features silky cubes of soft tofu coated in a delicate, starch-based crust, fried to a golden crisp, and served in a hot, savory Japanese broth. It is a stunning example of how simple ingredients can come together to create complex, deeply satisfying flavors. Best of all, traditional recipes are naturally plant-based, making this an incredible option for vegetarians and vegans who want to experience authentic Japanese comfort food.\n\n## What is Agedashi Tofu Crispy Dashi?\n\nAgedashi Tofu literally translates to \"lightly fried tofu\" (age meaning deep-fried, and dashi referring to the broth). When you prepare Agedashi Tofu Crispy Dashi, you are aiming for a delightful contrast of textures and temperatures. The exterior of the tofu offers a delicate, shatteringly crisp crust, while the inside remains meltingly tender and warm. \n\nTraditionally, the dashi broth is made using katsuobushi (bonito flakes), which means standard restaurant versions are not vegetarian. However, by substituting the fish flakes with a rich kelp (kombu) and shiitake mushroom broth, you get an equally umami-packed, plant-based foundation. Pouring this hot, savory liquid over the freshly fried tofu creates a magical culinary experience: the bottom of the crust softens slightly to absorb the delicious broth, while the top stays wonderfully crunchy. \n\n## Ingredients You Need\n\nTo make this incredible dish at home, you will need a few simple components split between the broth and the tofu itself. \n\nFor the Crispy Tofu:\n- 1 block (about 14 oz) of firm or soft tofu (silken tofu yields the creamiest center, but extra-firm is easier to handle for beginners).\n- Potato starch or cornstarch (potato starch gives the crispiest, most authentic restaurant texture).\n- Neutral oil for frying (such as canola, vegetable, or grapeseed oil).\n\nFor the Vegetarian Dashi Broth:\n- 2 cups of water\n- A 4-inch strip of dried kelp (kombu)\n- 3-4 dried shiitake mushrooms (for deep umami flavor)\n- 2 tablespoons soy sauce (or tamari for a gluten-free option)\n- 1 tablespoon mirin (Japanese sweet rice wine)\n- A pinch of salt\n\nFor the Garnishes:\n- Grated daikon radish\n- Grated fresh ginger\n- Finely sliced green onions (scallions)\n- Nori strips (kizami nori) or bonito-style vegan flakes (optional)\n\n## Step-by-Step Instructions\n\nMastering Agedashi Tofu Crispy Dashi is all about proper preparation and timing. Follow these steps for foolproof results:\n\nStep 1: Make the Vegetarian Dashi Broth\nIn a medium saucepan, combine the water, dried kombu, and dried shiitake mushrooms. Let them soak for about 20 to 30 minutes. Place the pot over medium heat and bring it just to a gentle simmer (remove the kombu right before it starts boiling to prevent bitterness). Let the shiitake mushrooms simmer for another 5 minutes. Remove from heat, strain the broth, and stir in the soy sauce, mirin, and a pinch of salt. Keep this broth warm on the stove while you prepare the tofu.\n\nStep 2: Press and Prep the Tofu\nDrain your block of tofu and gently pat it completely dry using clean paper towels. Excess moisture is the enemy of crispiness! Cut the block into bite-sized cubes—usually about 6 to 8 pieces per block. \n\nStep 3: Coat the Tofu\nPlace a generous amount of potato starch in a shallow bowl. Gently roll each cube of tofu in the starch, ensuring every side is evenly coated. Shake off any excess starch. Crucial tip: coat the tofu right before frying. If the starch sits on the wet tofu for too long, it will absorb the moisture and become gummy.\n\nStep 4: Fry to Perfection\nHeat about an inch of neutral oil in a small skillet or frying pan to 350°F (175°C). Carefully place the starch-coated tofu cubes into the hot oil, leaving space between them so they do not stick together. Fry for 2 to 3 minutes on each side until the coating is pale golden and crisp. Remove the tofu with a slotted spoon and drain on a wire rack or paper towels.\n\nStep 5: Assemble and Serve\nTo serve your homemade Agedashi Tofu Crispy Dashi, place 3 or 4 warm tofu cubes into a shallow serving bowl. Carefully pour the hot vegetarian dashi broth into the bottom of the bowl—be careful not to pour it directly over the top of the tofu, as you want to preserve that wonderful crunch. Top with a small mound of grated daikon radish, a tiny dollop of freshly grated ginger, and a generous sprinkle of chopped green onions. Serve immediately while piping hot!\n\n## Pro Tips for the Best Results\n\nAchieving restaurant-quality results at home is easier than you think when you keep these expert tips in mind:\n\nChoose the Right Tofu: While silken tofu provides the most authentic melt-in-your-mouth texture, it breaks easily. If you are worried about handling it, firm tofu is much more forgiving and still tastes fantastic.\n\nNever Skip the Starch: Potato starch is superior to cornstarch for this specific recipe because it creates a crispier, more durable crust that holds up better when exposed to the hot broth.\n\nManage the Oil Temperature: If your oil is too cold, the tofu will absorb grease and become soggy. If it is too hot, the exterior will burn before the inside heats through. Maintain a steady medium-high heat throughout the frying process.\n\n## Serving Suggestions\n\nAgedashi Tofu Crispy Dashi is typically served as an izakaya-style appetizer or as a side dish to a larger Japanese meal. Pair it with a steaming bowl of steamed rice, a simple cucumber sunomono salad, or a plate of edamame to create a wholesome, comforting vegetarian feast. Because the dish is light yet deeply flavorful, it makes an ideal starter for dinner parties or a cozy weeknight meal.\n\n## Variations and Substitutions\n\nWhile the traditional flavor profile relies on soy sauce and mirin, you can easily adapt this dish to suit your pantry. If you cannot find potato starch, cornstarch or arrowroot powder will work in a pinch. To add a slight kick of heat, you can dust the finished dish with a pinch of shichimi togarashi (Japanese seven-spice blend) alongside the grated ginger and green onions. \n\nBy mastering this recipe for Agedashi Tofu Crispy Dashi, you bring the refined art of Japanese vegetarian cooking right into your own kitchen. Enjoy the comforting warmth, the rich umami broth, and the irresistible crunch!",
   "jsonLdSchema": {
     "@context": "https://schema.org",
     "@type": "Recipe",
     "name": "Agedashi Tofu Crispy Dashi",
     "description": "Learn how to make authentic Agedashi Tofu Crispy Dashi. This easy Japanese recipe includes step-by-step instructions, tips, and serving ideas.",
     "image": [
-      "https://images.unsplash.com/photo-1765295218809-784d6c2fe39c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBBZ2VkYXNoaSUyMFRvZnUlMjBDcmlzcHklMjBKYXBhbmVzZSUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk3ODQ1NDA3fDA&ixlib=rb-4.1.0&q=85",
-      "https://images.unsplash.com/photo-1713810979944-89e547134dc0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxBZ2VkYXNoaSUyMFRvZnUlMjBDcmlzcHklMjBKYXBhbmVzZSUyMGRpc2glMjB0cmFkaXRpb25hbHxlbnwwfDB8fHwxNzk3ODQ1NDA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1765295218809-784d6c2fe39c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBBZ2VkYXNoaSUyMFRvZnUlMjBDcmlzcHklMjBKYXBhbmVzZSUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk4NjEyMjA3fDA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1713810979944-89e547134dc0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxBZ2VkYXNoaSUyMFRvZnUlMjBDcmlzcHklMjBKYXBhbmVzZSUyMGRpc2glMjB0cmFkaXRpb25hbHxlbnwwfDB8fHwxNzk4NjEyMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "author": {
       "@type": "Organization",
       "name": "FoodHive World"
     },
-    "datePublished": "2026-12-21T09:30:22.355Z",
+    "datePublished": "2026-12-30T06:30:26.559Z",
     "prepTime": "PT20M",
     "cookTime": "PT35M",
     "totalTime": "PT55M",
@@ -191,47 +196,48 @@
       "calories": "380 kcal"
     },
     "recipeIngredient": [
-      "1 block Firm silken tofu",
-      "4 tablespoons Potato starch",
-      "2 cups Vegetarian dashi broth",
-      "3 tablespoons Soy sauce",
-      "3 tablespoons Mirin",
-      "1/2 cup Daikon radish",
-      "2 stalks Green onion",
-      "for frying Vegetable oil"
+      "2 blocks firm tofu",
+      "half cup potato starch",
+      "for frying vegetable oil",
+      "2 cups vegetarian dashi stock",
+      "3 tablespoons soy sauce",
+      "2 tablespoons mirin",
+      "half cup daikon radish",
+      "1 tablespoon ginger",
+      "2 stalks scallions"
     ],
     "recipeInstructions": [
       {
         "@type": "HowToStep",
-        "name": "Prepare the Dashi Broth",
-        "text": "Combine vegetarian dashi, soy sauce, and mirin in a small saucepan and bring to a gentle simmer. Keep warm on low heat."
+        "name": "Press the Tofu",
+        "text": "Wrap the firm tofu blocks in paper towels and place a heavy weight on top for fifteen minutes to remove excess moisture."
       },
       {
         "@type": "HowToStep",
-        "name": "Drain the Tofu",
-        "text": "Wrap the block of silken tofu gently in clean paper towels to remove excess moisture without breaking it."
+        "name": "Prepare Dashi Broth",
+        "text": "In a small saucepan combine the vegetarian dashi stock, soy sauce, and mirin. Bring to a gentle simmer and keep warm."
       },
       {
         "@type": "HowToStep",
         "name": "Cut and Coat",
-        "text": "Cut the drained tofu into even cubes and lightly dust each piece with potato starch until fully coated."
+        "text": "Cut each block of pressed tofu into bite sized cubes. Lightly dredge each cube in potato starch, shaking off any excess."
+      },
+      {
+        "@type": "HowToStep",
+        "name": "Heat Oil",
+        "text": "Heat neutral vegetable oil in a deep frying pan to 180 degrees Celsius."
       },
       {
         "@type": "HowToStep",
         "name": "Fry the Tofu",
-        "text": "Heat vegetable oil to 375 degrees Fahrenheit and fry the coated tofu cubes in batches until lightly golden and crispy."
+        "text": "Carefully place the coated tofu cubes into the hot oil in small batches. Fry until golden and crispy, about three minutes per batch."
       },
       {
         "@type": "HowToStep",
-        "name": "Drain Excess Oil",
-        "text": "Remove the fried tofu with a slotted spoon and drain thoroughly on a wire rack or paper towel-lined plate."
-      },
-      {
-        "@type": "HowToStep",
-        "name": "Plate and Serve",
-        "text": "Place warm crispy tofu in a shallow bowl, pour the hot dashi broth around it, and garnish with grated daikon and sliced green onions."
+        "name": "Assemble and Serve",
+        "text": "Place the crispy tofu in shallow bowls. Pour the warm dashi broth around the base, and top with grated daikon, ginger, and chopped scallions."
       }
     ]
   },
-  "publishedAt": "2026-12-21T09:30:22.355Z"
+  "publishedAt": "2026-12-30T06:30:26.559Z"
 }
