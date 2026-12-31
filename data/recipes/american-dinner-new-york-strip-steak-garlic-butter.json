@@ -51,9 +51,9 @@
   "servings": 4,
   "difficulty": "Medium",
   "cuisine": "American",
-  "image1": "https://images.unsplash.com/photo-1644704265419-96ddaf628e71?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBOZXclMjBZb3JrJTIwU3RyaXAlMjBBbWVyaWNhbiUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk4MTc0ODM4fDA&ixlib=rb-4.1.0&q=85",
-  "image2": "https://images.unsplash.com/photo-1602627284175-895a1fcfd8b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxOZXclMjBZb3JrJTIwZGlubmVyJTIwZm9vZCUyMGNsb3NldXB8ZW58MHwwfHx8MTc5ODE3NDgzOXww&ixlib=rb-4.1.0&q=80&w=1080",
-  "description": "Experience the ultimate steakhouse flavor right at home with our New York Strip Steak Garlic Butter recipe. Perfectly seared to a golden crust and basted with aromatic garlic and herb butter, this classic American favorite delivers mouthwatering tenderness in every bite.",
+  "image1": "https://images.unsplash.com/photo-1644704265419-96ddaf628e71?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBOZXclMjBZb3JrJTIwU3RyaXAlMjBBbWVyaWNhbiUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk4NjgwNjExfDA&ixlib=rb-4.1.0&q=85",
+  "image2": "https://images.unsplash.com/photo-1602627284175-895a1fcfd8b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxOZXclMjBZb3JrJTIwZGlubmVyJTIwZm9vZCUyMGNsb3NldXB8ZW58MHwwfHx8MTc5ODY4MDYxMnww&ixlib=rb-4.1.0&q=80&w=1080",
+  "description": "Indulge in a restaurant-quality New York Strip Steak Garlic Butter made right in your own kitchen. Perfectly seared to a juicy medium-rare and bathed in rich garlic herb butter, this classic American dinner never fails to impress.",
   "ingredients": [
     {
       "item": "New York strip steaks",
@@ -72,103 +72,108 @@
     },
     {
       "item": "fresh rosemary",
-      "amount": "2 sprigs",
-      "notes": "chopped"
+      "amount": "1 tbsp",
+      "notes": "finely chopped"
     },
     {
-      "item": "olive oil",
-      "amount": "2 tablespoons",
-      "notes": "for searing"
+      "item": "fresh thyme",
+      "amount": "1 tbsp",
+      "notes": "finely chopped"
     },
     {
       "item": "kosher salt",
-      "amount": "1 teaspoon",
+      "amount": "1 tsp",
       "notes": "to taste"
     },
     {
       "item": "black pepper",
-      "amount": "1 teaspoon",
-      "notes": "freshly ground"
+      "amount": "1 tsp",
+      "notes": "freshly cracked"
+    },
+    {
+      "item": "olive oil",
+      "amount": "2 tbsp",
+      "notes": "for searing"
     }
   ],
   "instructions": [
     {
       "step": 1,
-      "title": "Prepare the Steaks",
-      "text": "Take the steaks out of the refrigerator and let them sit at room temperature for 20 minutes before cooking. Season generously with kosher salt and freshly ground black pepper on both sides.",
-      "time": "20 min"
+      "title": "Prep the Steaks",
+      "text": "Remove the New York strip steaks from the refrigerator and let them sit at room temperature for about thirty minutes to ensure even cooking.",
+      "time": "30 min"
     },
     {
       "step": 2,
-      "title": "Make the Garlic Butter",
-      "text": "In a small mixing bowl, combine the softened unsalted butter, minced garlic, and chopped fresh rosemary. Mix well until fully incorporated and set aside.",
+      "title": "Make Garlic Butter",
+      "text": "In a small bowl, mix the softened butter with the minced garlic, chopped rosemary, chopped thyme, a pinch of salt, and pepper until well combined.",
       "time": "5 min"
     },
     {
       "step": 3,
-      "title": "Preheat the Skillet",
-      "text": "Place a heavy cast iron skillet over high heat and add the olive oil. Allow the skillet to get extremely hot until a light wisp of smoke appears.",
+      "title": "Season the Meat",
+      "text": "Pat the steaks completely dry with paper towels. Season both sides generously with kosher salt and freshly cracked black pepper.",
       "time": "5 min"
     },
     {
       "step": 4,
       "title": "Sear the Steaks",
-      "text": "Carefully place the steaks into the hot skillet. Sear without moving them for about 4 minutes to develop a rich, golden-brown crust.",
-      "time": "4 min"
+      "text": "Heat olive oil in a heavy cast-iron skillet over high heat until smoking hot. Add the steaks and sear without moving them until a deep brown crust forms.",
+      "time": "8 min"
     },
     {
       "step": 5,
       "title": "Baste with Butter",
-      "text": "Flip the steaks and immediately add the prepared garlic herb butter into the skillet. Spoon the melted foaming butter continuously over the top of the steaks as they finish cooking.",
-      "time": "3 min"
+      "text": "Turn the steaks over and immediately add the garlic herb butter mixture to the skillet. Use a large spoon to continuously scoop and pour the melted butter over the steaks.",
+      "time": "5 min"
     },
     {
       "step": 6,
       "title": "Rest and Serve",
-      "text": "Remove the steaks from the skillet and transfer them to a warm cutting board. Let them rest for 8 minutes before slicing, then spoon extra garlic butter over top.",
-      "time": "8 min"
+      "text": "Transfer the steaks to a warm cutting board and let them rest for at least ten minutes before slicing and serving with pan juices.",
+      "time": "10 min"
     }
   ],
   "nutritionTable": {
-    "calories": "620 kcal",
-    "protein": "48g",
+    "calories": "580 kcal",
+    "protein": "42g",
     "carbs": "2g",
-    "fat": "46g",
+    "fat": "44g",
     "fiber": "0g",
     "sugar": "0g",
-    "sodium": "580mg",
-    "cholesterol": "165mg"
+    "sodium": "650mg",
+    "cholesterol": "140mg"
   },
   "tags": [
     "American",
-    "classic",
+    "American",
+    "authentic",
+    "traditional",
     "dinner",
-    "steak",
-    "New York Strip Steak Garlic Butter",
-    "beef"
+    "New York Strip Steak Garlic Butter"
   ],
   "tips": [
-    "Always bring your steaks to room temperature before cooking to ensure even heat penetration and a proper sear.",
-    "Use a cast iron skillet for the best possible crust and heat retention.",
-    "Letting the cooked steak rest is crucial to allow the natural juices to redistribute evenly throughout the meat."
+    "Always let your steaks come to room temperature before cooking to guarantee an even cook throughout.",
+    "Use a heavy cast-iron skillet for the absolute best steak crust.",
+    "Do not skip the resting step, as it allows the juices to redistribute evenly inside the meat."
   ],
   "rating": 4.9,
-  "reviews": 384,
-  "article": "Title: Sizzle Up Dinner: The Ultimate New York Strip Steak Garlic Butter Recipe\n\nWhen it comes to classic American dinner recipes, few dishes command as much respect and culinary excitement as a perfectly cooked steak. Whether you are celebrating a special milestone, hosting a weekend dinner party, or simply treating yourself after a long week, nothing beats the savory satisfaction of a premium cut of beef. If you want to elevate your home cooking to steakhouse quality without leaving your kitchen, you need to master the art of making New York Strip Steak Garlic Butter. \n\nThis iconic dish combines the robust, beefy flavor of a premium strip loin with the rich, aromatic decadence of homemade garlic and herb butter. It is a foolproof method that delivers a golden-brown, caramelized crust on the outside while keeping the inside juicy, tender, and mouthwateringly pink. Ready to impress your family and friends? Let us dive into the ultimate guide to crafting this American dinner favorite.\n\n## What is New York Strip Steak Garlic Butter?\n\nAt its core, a New York strip steak is cut from the short loin section of the cow, just behind the ribs. Because this muscle does not work very hard, the meat is exceptionally tender, yet it retains a generous amount of marbling. This internal fat melts during cooking, infusing the meat with deep, rich flavor and a buttery texture. \n\nWhen you pair this magnificent cut with New York Strip Steak Garlic Butter, magic happens. As the steak finishes searing in a hot skillet, fresh garlic cloves, whole sprigs of rosemary or thyme, and a generous pat of unsalted butter are added to the pan. The butter melts into a foaming, aromatic bath, which is then continuously spooned over the top of the steak in a technique known in the culinary world as \"basting.\" The result is a steak enveloped in a savory, garlicky, herb-infused glaze that takes the flavor profile to entirely new heights.\n\n## Ingredients You Need\n\nTo create a restaurant-quality meal at home, the ingredient list is remarkably short and simple. The secret lies in using high-quality components. Here is what you will need to make this delectable New York Strip Steak Garlic Butter:\n\n- 2 New York strip steaks (about 1 to 1.5 inches thick)\n- 2 tablespoons high-smoke-point oil (such as canola, avocado, or grapeseed oil)\n- 4 tablespoons unsalted butter\n- 4 to 5 cloves of garlic, smashed and peeled\n- 3 to 4 fresh sprigs of rosemary or thyme (or a combination of both)\n- Coarse sea salt or Kosher salt\n- Freshly cracked black pepper\n\nFor the best results, look for steaks that feature heavy marbling—those white flecks of fat distributed throughout the red meat. This marbling is your best friend when it comes to flavor and tenderness.\n\n## Step-by-Step Instructions\n\nCooking the perfect steak is an art, but with the right technique, anyone can master it. Follow these step-by-step instructions to create an unforgettable New York Strip Steak Garlic Butter dinner:\n\nStep 1: Prep the Meat\nRemove your steaks from the refrigerator about 30 to 45 minutes before you plan to cook them. Letting the meat come to room temperature ensures even cooking throughout. Pat the steaks thoroughly dry with paper towels. Removing surface moisture is the secret to achieving that coveted, deep-brown crust. Season both sides generously with coarse salt and freshly cracked black pepper right before it goes into the pan.\n\nStep 2: Sear to Perfection\nPlace a heavy-bottomed skillet—preferably cast iron—over high heat and let it get smoking hot. Add your high-smoke-point oil, swirling to coat the bottom of the pan. Carefully lay the steaks in the skillet away from you so the oil does not splash. Sear undisturbed for about 2 to 3 minutes until a rich, golden-brown crust develops. Flip the steaks.\n\nStep 3: Butter Basting\nOnce you flip the steaks, turn the heat down to medium. Add the unsalted butter, smashed garlic cloves, and fresh herb sprigs directly into the skillet. As the butter melts and foams up, tilt the pan slightly and use a large spoon to scoop up the melted garlic butter, continuously pouring it over the top of the steaks. This infuses the meat with incredible flavor and helps cook it evenly. \n\nStep 4: Check the Temperature\nContinue basting for about 2 minutes for medium-rare (an internal temperature of 130 degrees Fahrenheit to 135 degrees Fahrenheit). Use a digital meat thermometer inserted into the thickest part of the meat to check for accuracy.\n\nStep 5: Rest and Serve\nTransfer the steaks to a warm cutting board or a plate. Pour any remaining pan juices and melted garlic butter from the skillet directly over the steaks. Let them rest for 5 to 8 minutes. Resting allows the muscle fibers to relax and the juices to redistribute throughout the meat, ensuring every bite is exceptionally tender. Slice against the grain and serve immediately.\n\n## Pro Tips for the Best Results\n\nEven with a simple recipe, a few professional tricks can elevate your cooking:\n- Do not crowd the pan: If you are cooking more than two steaks, use two separate skillets or cook them in batches. Overcrowding lowers the pan temperature and causes the meat to steam instead of sear.\n- Invest in a meat thermometer: Guesswork is the enemy of a great steak. A digital instant-read thermometer takes the anxiety out of cooking.\n- Use a cast-iron skillet: Cast iron retains and distributes heat better than almost any other cookware, making it the ultimate tool for achieving a steakhouse-style crust.\n\n## Serving Suggestions\n\nA rich and savory New York Strip Steak Garlic Butter deserves side dishes that complement its bold flavors without overpowering them. Consider pairing your main course with classic American steakhouse sides such as creamy garlic mashed potatoes, roasted asparagus with parmesan, a crisp wedge salad with blue cheese dressing, or crusty artisanal bread to soak up the leftover pan drippings. \n\n## Variations and Substitutions\n\nWhile the classic recipe is unbeatable, you can easily customize your meal to suit your taste preferences. If you love heat, toss a pinch of red pepper flakes into the butter as it melts. For an earthy, umami twist, throw in a handful of sliced mushrooms when you add the garlic and herbs. You can also experiment with different herbs like tarragon or chives. \n\nBy following these simple steps, you can bring the ultimate American steakhouse experience right into your own dining room. Enjoy your homemade New York Strip Steak Garlic Butter!",
+  "reviews": 418,
+  "article": "Title: The Ultimate New York Strip Steak Garlic Butter Recipe for an American Classic Dinner\n\nThere is nothing quite like a classic American dinner featuring a perfectly cooked steak. When it comes to choosing the ideal cut, the New York strip is a perennial favorite among meat lovers. Known for its rich marbling, robust beefy flavor, and tender bite, it holds up exceptionally well to a variety of cooking methods. However, to elevate this cut from a standard weeknight meal to a restaurant-quality feast, you need the right finishing touch. Enter **New York Strip Steak Garlic Butter**, a mouthwatering combination of savory, juicy beef drenched in a rich, aromatic herb and garlic sauce.\n\nWhether you are celebrating a special occasion or simply want to treat yourself and your family after a long week, this recipe delivers maximum flavor with minimal effort. Here is everything you need to know to master this American dinner staple right in your own kitchen.\n\n## What is New York Strip Steak Garlic Butter?\n\nAt its core, New York Strip Steak Garlic Butter is a traditional steakhouse preparation brought home. The New York strip cut is taken from the short loin section of the cow, an area that does not work very hard, resulting in a naturally tender piece of meat. It is characterized by a strip of fat running along one side, which melts during the cooking process and infuses the meat with incredible juiciness. \n\nTo complement this naturally savory profile, the steak is basted during cooking—or topped just before serving—with a generous spoonful of garlic herb butter. As the hot butter melts over the seared crust of the meat, it softens the exterior while locking in the natural juices. The result is a harmonious blend of rich beef, pungent garlic, fresh herbs, and creamy butter that defines the gold standard of American comfort food.\n\n## Ingredients You Need\n\nTo make an unforgettable **New York Strip Steak Garlic Butter**, quality ingredients are key. Because the recipe relies on simplicity, each component plays a starring role.\n\nFor the Steak:\n- 2 thick-cut New York strip steaks (about 1 to 1.5 inches thick)\n- Coarse salt (Kosher salt or flaky sea salt) and freshly cracked black pepper\n- 1 tablespoon high-smoke-point oil (such as avocado, canola, or grapeseed oil)\n\nFor the Garlic Butter:\n- 4 tablespoons unsalted butter (softened or cut into cubes)\n- 3 cloves fresh garlic, minced or pressed\n- 1 tablespoon fresh herbs (such as rosemary, thyme, and parsley, finely chopped)\n- A pinch of red pepper flakes (optional, for a slight kick)\n\nChoosing the right cut at the butcher counter makes all the difference. Look for steaks with a bright red color and plenty of white flecks of fat distributed evenly throughout the meat, known as marbling. This marbling is what guarantees a tender and flavorful outcome.\n\n## Step-by-Step Instructions\n\nCooking the ultimate **New York Strip Steak Garlic Butter** dinner is surprisingly fast, taking less than twenty minutes from pan to plate. Follow these simple steps for success:\n\n1. Bring the Meat to Temperature: Remove your steaks from the refrigerator about 30 to 45 minutes before cooking. Pat them completely dry with paper towels. This is a crucial step for achieving a proper, golden-brown crust. Season both sides generously with coarse salt and black pepper.\n\n2. Make the Garlic Butter: In a small bowl, combine the softened butter, minced garlic, chopped herbs, and a pinch of salt. Set this aside, or if you prefer a traditional pan-basting method, keep the butter, garlic, and herbs ready by the stove.\n\n3. Heat the Skillet: Place a heavy cast-iron skillet over high heat. Allow the pan to get piping hot—this takes about 3 to 5 minutes. Add your high-smoke-point oil, swirling it to coat the bottom of the pan.\n\n4. Sear the Steaks: Carefully lay the steaks in the hot skillet, placing them away from you so the oil doesn't splash. Sear without moving them for about 3 to 4 minutes to develop a deep, caramelized crust. \n\n5. Baste with Butter: Flip the steaks. Immediately drop the garlic butter mixture into the pan along with any extra herb sprigs. As the butter melts and begins to foam, use a large spoon to continuously scoop the hot, fragrant liquid over the top of the steaks. This technique, known as arrosé, infuses the meat with flavor and helps cook it evenly. Cook for another 2 to 3 minutes for medium-rare (an internal temperature of 130°F to 135°F).\n\n6. Rest and Serve: Transfer the steaks to a warm cutting board or plate. Let them rest undisturbed for 5 to 10 minutes. This allows the muscle fibers to relax and the juices to redistribute throughout the meat. Slice against the grain and top with any remaining pan juices before serving your **New York Strip Steak Garlic Butter** masterpiece.\n\n## Pro Tips for the Best Results\n\nEven with a simple recipe, a few professional tricks can elevate your cooking:\n- Don't Skip the Dry-Brining: If time permits, salt your steaks a few hours in advance and leave them uncovered in the fridge. This draws out surface moisture and seasons the meat deep inside.\n- Use Cast Iron: A heavy cast-iron skillet retains heat better than stainless steel or non-stick pans, ensuring a superior crust.\n- Invest in a Meat Thermometer: Guessing doneness can ruin an expensive cut of meat. Use an instant-read digital thermometer inserted into the thickest part of the steak to guarantee perfection every time.\n\n## Serving Suggestions\n\nA rich cut of beef deserves equally comforting side dishes to complete your American dinner experience. Classic accompaniments include creamy garlic mashed potatoes, roasted asparagus drizzled with lemon juice, a crisp wedge salad with blue cheese dressing, or crusty French bread to soak up the leftover garlic butter. A bold glass of Cabernet Sauvignon or Merlot pairs wonderfully with the bold flavors on the plate.\n\n## Variations and Substitutions\n\nWhile the classic recipe is timeless, you can easily customize your **New York Strip Steak Garlic Butter** to suit your preferences. If you enjoy a bit of heat, add a dash of Worcestershire sauce and hot sauce to the butter mixture. For a cheese-lover's twist, melt a tablespoon of blue cheese or gorgonzola directly onto the steak during the resting phase. No matter how you choose to adapt it, this classic American dinner recipe is guaranteed to become a permanent fixture in your cooking rotation.",
   "jsonLdSchema": {
     "@context": "https://schema.org",
     "@type": "Recipe",
     "name": "New York Strip Steak Garlic Butter",
     "description": "Learn how to make authentic New York Strip Steak Garlic Butter. This easy American recipe includes step-by-step instructions, tips, and serving ideas.",
     "image": [
-      "https://images.unsplash.com/photo-1644704265419-96ddaf628e71?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBOZXclMjBZb3JrJTIwU3RyaXAlMjBBbWVyaWNhbiUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk4MTc0ODM4fDA&ixlib=rb-4.1.0&q=85",
-      "https://images.unsplash.com/photo-1602627284175-895a1fcfd8b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxOZXclMjBZb3JrJTIwZGlubmVyJTIwZm9vZCUyMGNsb3NldXB8ZW58MHwwfHx8MTc5ODE3NDgzOXww&ixlib=rb-4.1.0&q=80&w=1080"
+      "https://images.unsplash.com/photo-1644704265419-96ddaf628e71?crop=entropy&cs=srgb&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwxfHxhdXRoZW50aWMlMjBOZXclMjBZb3JrJTIwU3RyaXAlMjBBbWVyaWNhbiUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfDB8fHwxNzk4NjgwNjExfDA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1602627284175-895a1fcfd8b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTg3MDd8MHwxfHNlYXJjaHwyfHxOZXclMjBZb3JrJTIwZGlubmVyJTIwZm9vZCUyMGNsb3NldXB8ZW58MHwwfHx8MTc5ODY4MDYxMnww&ixlib=rb-4.1.0&q=80&w=1080"
     ],
     "author": {
       "@type": "Organization",
       "name": "FoodHive World"
     },
-    "datePublished": "2026-12-25T05:00:54.654Z",
+    "datePublished": "2026-12-31T01:30:22.653Z",
     "prepTime": "PT20M",
     "cookTime": "PT35M",
     "totalTime": "PT55M",
@@ -183,49 +188,50 @@
     },
     "nutrition": {
       "@type": "NutritionInformation",
-      "calories": "620 kcal"
+      "calories": "580 kcal"
     },
     "recipeIngredient": [
       "4 steaks New York strip steaks",
       "1/2 cup unsalted butter",
       "4 cloves garlic cloves",
-      "2 sprigs fresh rosemary",
-      "2 tablespoons olive oil",
-      "1 teaspoon kosher salt",
-      "1 teaspoon black pepper"
+      "1 tbsp fresh rosemary",
+      "1 tbsp fresh thyme",
+      "1 tsp kosher salt",
+      "1 tsp black pepper",
+      "2 tbsp olive oil"
     ],
     "recipeInstructions": [
       {
         "@type": "HowToStep",
-        "name": "Prepare the Steaks",
-        "text": "Take the steaks out of the refrigerator and let them sit at room temperature for 20 minutes before cooking. Season generously with kosher salt and freshly ground black pepper on both sides."
+        "name": "Prep the Steaks",
+        "text": "Remove the New York strip steaks from the refrigerator and let them sit at room temperature for about thirty minutes to ensure even cooking."
       },
       {
         "@type": "HowToStep",
-        "name": "Make the Garlic Butter",
-        "text": "In a small mixing bowl, combine the softened unsalted butter, minced garlic, and chopped fresh rosemary. Mix well until fully incorporated and set aside."
+        "name": "Make Garlic Butter",
+        "text": "In a small bowl, mix the softened butter with the minced garlic, chopped rosemary, chopped thyme, a pinch of salt, and pepper until well combined."
       },
       {
         "@type": "HowToStep",
-        "name": "Preheat the Skillet",
-        "text": "Place a heavy cast iron skillet over high heat and add the olive oil. Allow the skillet to get extremely hot until a light wisp of smoke appears."
+        "name": "Season the Meat",
+        "text": "Pat the steaks completely dry with paper towels. Season both sides generously with kosher salt and freshly cracked black pepper."
       },
       {
         "@type": "HowToStep",
         "name": "Sear the Steaks",
-        "text": "Carefully place the steaks into the hot skillet. Sear without moving them for about 4 minutes to develop a rich, golden-brown crust."
+        "text": "Heat olive oil in a heavy cast-iron skillet over high heat until smoking hot. Add the steaks and sear without moving them until a deep brown crust forms."
       },
       {
         "@type": "HowToStep",
         "name": "Baste with Butter",
-        "text": "Flip the steaks and immediately add the prepared garlic herb butter into the skillet. Spoon the melted foaming butter continuously over the top of the steaks as they finish cooking."
+        "text": "Turn the steaks over and immediately add the garlic herb butter mixture to the skillet. Use a large spoon to continuously scoop and pour the melted butter over the steaks."
       },
       {
         "@type": "HowToStep",
         "name": "Rest and Serve",
-        "text": "Remove the steaks from the skillet and transfer them to a warm cutting board. Let them rest for 8 minutes before slicing, then spoon extra garlic butter over top."
+        "text": "Transfer the steaks to a warm cutting board and let them rest for at least ten minutes before slicing and serving with pan juices."
       }
     ]
   },
-  "publishedAt": "2026-12-25T05:00:54.655Z"
+  "publishedAt": "2026-12-31T01:30:22.654Z"
 }
